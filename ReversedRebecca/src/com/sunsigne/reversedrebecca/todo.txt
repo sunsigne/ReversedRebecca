@@ -42,6 +42,7 @@
 	lvl002 :
 		- finir sarah :
 			- si on abandonne Sarah au commisariat, on retourne forcement chez soi. Quel est la suite, puisqu'on a les documents ?
+			(direction le workshop seule, puis blast-X, puis chez soit : comme pour psychopath)
 	 
 	puzzle : 
 		- créer le combat de pelle
@@ -55,8 +56,9 @@
 		- rr002 : sarah envoye un appel à l'aide sur l'ordi ?
 		- commisariat :
 			sarah : 
-				- comment se passe la fusillade si sarah était enfermée ?
-		- rr de fin :
+				- comment se passe la fusillade si sarah était : enfermée chez soi ? en garde à vue ?
+		- workshop seule, puis blast-X, puis chez soit
+		- rr-XXX de fin :
 			- version sarah
 			- version delta
 		- vérifier la présence de pancake dans la poubelle pour les niveaux rr : rr002_home ? rr003 (après home ET sans home), etc.
@@ -64,6 +66,8 @@
 	dave :
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
 	- dans les dave lvl, il pourrait éventuellement courrir lorsque le joueur fait une speedrun
+	- lorsqu'on lance le jeu pour la 1ère fois, Dave doit prévenir que le jeu sauvegarde tout seul
+	- vérifier la cohgérence de sa présence dans les différentes variantes : exeple: n'est pas présent en sadique (ni après le labo, ni avant le commissariat)
 		nom :
 			- dessin (dave chaise)
 			- hard reset (dave n'oublie jamais)
@@ -72,9 +76,6 @@
 	- BD (+ relier au hard reset)
 
 	retirer le panneau "coming soon" ?
-	
-	retravailler l'intro de dave lorsqu'on lance le jeu (dave 000 ?) :
-		- lorsqu'on lance le jeu pour la 1ère fois, Dave doit prévenir que le jeu sauvegarde tout seul
 	
 	bug : 
 		- military_after : le pause preventeur reste actif après le niveau (peut-être seulement si on a tenté de mettre sur pause avant de changer de map ? ou tout court ? faut tester, j'ai un peu la flemme de faire ça mtn)
@@ -100,6 +101,15 @@
 	mettre à jour les succès (réorganiser, supprimer ceux en trop, etc.) + vérifier si pssobielde mettre succès sur démo
 	
 	note : puzzle : cliquer = impact
+
+	////////// BOSS ////////////
+
+	60h à vérifier le boss et tout ce qui est lié à lui
+	30h00 - retravailer le système de boss :
+	18h00 - relire et revoir TOUT le code qui regit les boss et les patterns (faire du clean code, ça a été écrit vite)
+	5h00 - InterruptBossRequest n'est probablement pas compatbile avec les "double patterns simulés". A corriger
+	2h00 - augmenter la difficulté du boss Blast X pour difficile (2 patterns de bass, 3 patterns en même temps après 2 loop)
+	5h00 - créer d'autres patterns de boss pour blast-x
 
 	////////// RRXXX générique ////////////
 	
@@ -141,14 +151,6 @@
 	en inquery :
 	- l'angelic, c'est les 2 dernier + le 3ème
 	- sadique : la totale sans traumatiser Jospeh (avec les 12h), ou le traumatiser sans moquer alicia, mais avec la totale (sans les 12h).
-
-	////////// PSYCHO ////////////
-
-	à supprimer : map "dave_psychopathe", succès "NOTHING_NEXT"
-	LVL001 - "abandon_everyone" ne devrait pas envoyer le joueur vers WS001
-	note : en "sarah angry really hard" ou "abadonner tt le monde", Rebecca ne va pas au commissariat (elle s'en fiche). Elle rentre chez elle directement ?
-	WS001 - angry_var & psychopath : directement au commisariat à la palce ? chez elle ?
-	LVL002 - angry_var & psychopath : tout + si le joueur essaie de partir, rebecca affirme qu'elle a dit à Sarah qu'elles allaient s'infilter (qu'elle l'est dit ou non, vérifier le psycho)
 
 	////////// RR002_athome ////////////
 
@@ -195,15 +197,6 @@
 	Dans le cas où Dave ne sauve pas Rebecca de Mika, Camille se réveille et lui met une balle dans la tête (bien fait! Connard!)
 
 	Le lendemain, le niveau d'alcool doit être visible à 1 (bière)
-
-	////////// BOSS ////////////
-
-	60h à vérifier le boss et tout ce qui est lié à lui
-	30h00 - retravailer le système de boss :
-	18h00 - relire et revoir TOUT le code qui regit les boss et les patterns (faire du clean code, ça a été écrit vite)
-	5h00 - InterruptBossRequest n'est probablement pas compatbile avec les "double patterns simulés". A corriger
-	2h00 - augmenter la difficulté du boss Blast X pour difficile (2 patterns de bass, 3 patterns en même temps après 2 loop)
-	5h00 - créer d'autres patterns de boss pour blast-x
 
 	////////// LVL003-X ////////////
 
