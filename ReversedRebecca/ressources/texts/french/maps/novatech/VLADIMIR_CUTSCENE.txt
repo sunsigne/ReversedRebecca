@@ -25,7 +25,20 @@ sarah = RIGHT = happy = Rebecca, à toi de choisir.@Qu'est-ce que tu préfères 
 % MIKA_WHAT_HAPPENED_NEXT_ANGRY
 sarah = DOWN = determined = Alors, on va enquêter !
 sarah = RIGHT = worry = Rebecca, oublions notre petit différent, d'accord ?@Il va falloir qu'on règle cette situation.
+
+
+% MIKA_WHAT_HAPPENED_NEXT_ANGRY_ALRIGHT
 sarah = RIGHT = happy = Qu'est-ce que tu préfères faire ?
+
+
+% MIKA_WHAT_HAPPENED_NEXT_ANGRY_ONLY_IF_YOU_APOLOGIZE
+sarah = RIGHT = angry = Et puis quoi encore ?@C'est toi qui t'es mal comporter !
+sarah = RIGHT = angry = Tu sais quoi ? Débrouille-toi toute seule.
+
+
+% MIKA_WHAT_HAPPENED_NEXT_ANGRY_ONLY_IF_YOU_APOLOGIZE_NEXT
+player = DOWN = worry = Ne t'en fais pas, Mika. Je vais me trouver une sortie.
+player = DOWN = you_silly = Enfin… "Nous" trouver une sortie, bien sûr…
 
 
 % MIKA_WHAT_HAPPENED_SADISTIC

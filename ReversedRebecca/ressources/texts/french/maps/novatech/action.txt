@@ -8,6 +8,8 @@ EXIT = Key1 % sortie ?
 EXIT_END = Key1 % sortie
 CHAT = Key1 % bavarder
 INQUIRE = Key1 % enquêter
+ALRIGHT = Key1 % d'accord
+ONLY_IF_YOU_APOLOGIZE = Key2 % seulement si tu t'excuses
 
 ///// DOWN DESKS /////
 

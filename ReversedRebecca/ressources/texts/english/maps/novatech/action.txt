@@ -8,6 +8,8 @@ EXIT = Key1 % exit?
 EXIT_END = Key1 % exit
 CHAT = Key1 % chat
 INQUIRE = Key1 % inquire
+ALRIGHT = Key1 % alright
+ONLY_IF_YOU_APOLOGIZE = Key2 % only if you apologize
 
 ///// DOWN DESKS /////
 
