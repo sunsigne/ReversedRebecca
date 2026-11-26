@@ -11,6 +11,14 @@ player = DOWN = fake_smile = Well… That settles that.
 player = DOWN = you_silly = I'll try not to do that again. Turns out, surprise@shovel kisses aren't exactly socially acceptable.
 
 
+% CUSHION
+player = DOWN = worry = I don't have one, but…@It's the thought that counts, isn't it?
+
+
+% REAL_CUSHION
+player = DOWN = laugh = There we go, that's one thing taken care of!
+
+
 % PLAYER_SUSPECTED
 policegrade = DOWN = giovanni = What's this for?
 player = UP = unhappy_var = Uh…

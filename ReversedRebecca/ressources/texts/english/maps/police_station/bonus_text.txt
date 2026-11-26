@@ -16,3 +16,6 @@ RESULTS_IN_3 = search … 3
 RESULTS_IN_2 = search … 2
 RESULTS_IN_1 = search … 1
 RESULTS_OBTAINED = found!
+PAF = PAF
+KICK = KICK
+BONK = BONK

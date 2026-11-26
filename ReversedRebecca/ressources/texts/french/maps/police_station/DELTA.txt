@@ -60,6 +60,10 @@ delta = UP = no_sens = Le chef ?
 delta = UP = smile = Très bien. Merci !
 
 
+% SEEING_KICK
+delta = UP = no_sens = Rebecca, pas cool…
+
+
 % KO_CHIEF_IN_DESK
 delta = player = worry = C'est toi qui a fait ça ?
 player = delta = fake_smile = Non, c'est pas moi… Il s'est fait ça tout seul.

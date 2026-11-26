@@ -25,6 +25,9 @@ MILK_COFFEE = Key2 % milk coffee
 
 ///// UP /////
 
+GIVE_HIM_A_CUSHION = Key1 % give him a cushion
+GIVE_HIM_A_KICK = Key2 % give him a kick
+TAKE_A_CUSHION = Key2 % take a cushion
 ASK_FOR_COFFEE = Key3 % ask for coffee
 STEAL_THE_COFFEE = Key3 % steal the coffee
 LEAVE_A_LITTLE_NOTE = Key1 % leave a little note

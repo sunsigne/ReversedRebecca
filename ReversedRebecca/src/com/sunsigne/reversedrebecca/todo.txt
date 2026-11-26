@@ -46,10 +46,11 @@
 	lvl002 :
 		- finir sarah :
 			- si on abandonne Sarah au commisariat, on retourne forcement chez soi. Quel est la suite, puisqu'on a les documents ?
-		- variante delta :
-			- finir le coup de pelle
-	 		- deeds (assomer policier)
-	 		
+	 
+	puzzle : 
+		- créer le combat de pelle
+		- le relier correctement au lvl002
+	 
 	nightclub variante delta :
 	 	- Il faudrait qu'elle gravisse les échelons ? A trouver.
 

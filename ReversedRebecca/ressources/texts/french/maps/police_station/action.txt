@@ -25,6 +25,9 @@ MILK_COFFEE = Key2 % café au lait
 
 ///// UP /////
 
+GIVE_HIM_A_CUSHION = Key1 % lui donner un coussin
+GIVE_HIM_A_KICK = Key2 % lui donner un coup de pied
+TAKE_A_CUSHION = Key2 % prendre un coussin
 ASK_FOR_COFFEE = Key3 % demander le café
 STEAL_THE_COFFEE = Key3 % voler le café
 LEAVE_A_LITTLE_NOTE = Key1 % laisser un petit mot

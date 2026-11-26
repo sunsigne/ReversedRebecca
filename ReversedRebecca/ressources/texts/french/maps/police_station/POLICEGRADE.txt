@@ -11,6 +11,14 @@ player = DOWN = fake_smile = Bon… Voilà qui règle la question.
 player = DOWN = you_silly = Je vais éviter de recommencer. Rouler des pelles@sans prévenir, ça risquerait d'attirer l'attention.
 
 
+% CUSHION
+player = DOWN = worry = Je n'en ai pas, mais…@C'est l'intention qui compte, pas vrai ?
+
+
+% REAL_CUSHION
+player = DOWN = laugh = Voilà, une bonne chose de faite !
+
+
 % PLAYER_SUSPECTED
 policegrade = DOWN = giovanni = C'est pour quoi ?
 player = UP = unhappy_var = Heu…
