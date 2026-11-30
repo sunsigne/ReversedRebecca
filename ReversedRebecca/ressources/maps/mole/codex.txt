@@ -1,15 +1,16 @@
 ///// WORLD /////
 
 OBJ-01 = Entrance
+OBJ-02 = Leaver Preventer
 
 ///// DOWN /////
 
 NPC-01 = Blast-X
-OBJ-02 = World Setup
+OBJ-03 = World Setup
+OBJ-04 = Exit
 
 
-
-OBJ-04 = Cyan Bomb Box Left
+OBJ-54 = Cyan Bomb Box Left
 OBJ-05 = Cyan Bomb Box Right
 OBJ-06 = Down Barrel
 OBJ-07 = Up Barrel
