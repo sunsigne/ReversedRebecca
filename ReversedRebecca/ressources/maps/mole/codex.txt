@@ -1,10 +1,14 @@
 ///// WORLD /////
 
+OBJ-01 = Entrance
 
 ///// DOWN /////
 
-NPC-01 = The Mole
-OBJ-01 = World Setup
+NPC-01 = Blast-X
+OBJ-02 = World Setup
+
+
+
 OBJ-04 = Cyan Bomb Box Left
 OBJ-05 = Cyan Bomb Box Right
 OBJ-06 = Down Barrel
@@ -24,7 +28,7 @@ OBJ-30 = Collapse Checker
 
 ///// DOWNER /////
 
-OBJ-02 = Down Setup
+OBJ-52 = Down Setup
 OBJ-08 = Rock
 OBJ-20 = Poop Bucket
 OBJ-21 = Barrel
@@ -37,7 +41,7 @@ OBJ-31 = Collapse Checker
 
 NPC-02 = The Mole Boss
 NPC-03 = Dig Animation Helper
-OBJ-03 = Downer Setup
+OBJ-53 = Downer Setup
 OBJ-24 = Tool Box Up
 OBJ-25 = Tool Box Left
 OBJ-26 = Tool Box Down
