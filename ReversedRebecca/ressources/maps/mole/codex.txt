@@ -1,5 +1,8 @@
 ///// WORLD /////
 
+
+///// DOWN /////
+
 NPC-01 = The Mole
 OBJ-01 = World Setup
 OBJ-04 = Cyan Bomb Box Left
@@ -19,7 +22,7 @@ OBJ-18 = Geode Room
 OBJ-19 = Geodes Pieces
 OBJ-30 = Collapse Checker
 
-///// DOWN /////
+///// DOWNER /////
 
 OBJ-02 = Down Setup
 OBJ-08 = Rock
@@ -30,7 +33,7 @@ OBJ-23 = Green Shovel Box
 OBJ-29 = Mush Room
 OBJ-31 = Collapse Checker
 
-///// DOWNER /////
+///// DOWNEST /////
 
 NPC-02 = The Mole Boss
 NPC-03 = Dig Animation Helper
