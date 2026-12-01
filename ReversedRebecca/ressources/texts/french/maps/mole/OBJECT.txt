@@ -1,2 +1,6 @@
 % LEAVING
 player = DOWN = laugh = Et partir sans visiter cette grotte ? Jamais !
+
+
+% TAKE_A_DIP
+player = DOWN = angry_var2 = Même. Pas. En. Rêve.
