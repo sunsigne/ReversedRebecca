@@ -63,6 +63,9 @@
 			- version delta
 		- vérifier la présence de pancake dans la poubelle pour les niveaux rr : rr002_home ? rr003 (après home ET sans home), etc.
 
+	lvl003-x :
+		- à sauvegarder : la prise de la geode
+
 	dave :
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
 	- dans les dave lvl, il pourrait éventuellement courrir lorsque le joueur fait une speedrun

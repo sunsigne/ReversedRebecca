@@ -16,3 +16,7 @@ lunchbox=7
 orange_sock=8
 green_sock=9
 trash=10
+
+////// MOLE //////
+
+geode=11

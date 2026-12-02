@@ -11,10 +11,10 @@ OBJ-04 = Exit
 OBJ-05 = Cyan Bomb Box
 OBJ-06 = Yellow Bomb Box
 OBJ-07 = Lake
-
-OBJ-18 = Geode Room
-OBJ-19 = Geodes Pieces
-OBJ-30 = Collapse Checker
+OBJ-08 = Cyan Shveol Box
+OBJ-09 = Geode Room
+OBJ-10 = Geodes Pieces
+OBJ-11 = Geodes Pieces Right Side
 
 ///// DOWNER /////
 
