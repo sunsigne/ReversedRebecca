@@ -1,0 +1,11 @@
+% TAUNT
+object = LEFT = happy = Tiens, je me demandais justement d'où@venaient tout ces bruits dans mes galeries.
+player = RIGHT = determinated = Tu dois être Blast-X.@J'ai une ou deux questions à te poser.
+object = LEFT = happy = J'ai une meilleure idée… J'ai de nouveaux@jouets à tester, tu vas servir de cobaille !
+player = RIGHT = no_sens_var = Pardon ?
+
+
+% WELL_PLAYED
+object = DOWN = happy = Bien joué, wesh. T'es une petite futée, toi.@Je ne peux plus t'attaquer d'ici.
+player = RIGHT = determinated = Et donc, tu vas répondre à mes questions.
+player = RIGHT = angry = Où est Vladimir et qu'est-ce qu'il compte@faire avec les plans qu'il a volé ?

@@ -23,17 +23,11 @@ OBJ-13 = Poop Bucket
 OBJ-14 = Straw Bed
 OBJ-15 = Mush Room
 OBJ-16 = Rock
-
-OBJ-23 = Green Shovel Box
-OBJ-31 = Collapse Checker
+OBJ-17 = Green Shovel Box
 
 ///// DOWNEST /////
 
-NPC-02 = The Mole Boss
+NPC-02 = Blast-X Boss
 NPC-03 = Dig Animation Helper
-OBJ-53 = Downer Setup
-OBJ-24 = Tool Box Up
-OBJ-25 = Tool Box Left
-OBJ-26 = Tool Box Down
-OBJ-27 = Tool Box Middle
-OBJ-28 = Box
+OBJ-18 = Downer Setup
+OBJ-19 = Tool Box
