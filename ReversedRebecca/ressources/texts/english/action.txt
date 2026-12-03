@@ -14,6 +14,7 @@ TAKE_STOCK = Key3 % take stock
 
 TAKE = Key2 % take
 DRINK = Key2 % drink
+EAT = Key2 % eat
 EMPTY = Key2 % empty
 
 ///// PUZZLER /////

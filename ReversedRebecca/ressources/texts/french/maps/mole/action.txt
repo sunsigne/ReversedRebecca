@@ -1,9 +1,13 @@
 ///// WORLD /////
 
-TAKE_A_DIP = Key2 % se baigner
-
 ///// DOWN /////
 
+TAKE_A_DIP = Key2 % se baigner
+
 ///// DOWNER /////
+
+REST_UP = Key2 % se reposer
+
+///// DOWNEST /////
 
 FILL_UP = Key2 % faire le plein

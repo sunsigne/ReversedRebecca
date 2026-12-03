@@ -8,3 +8,16 @@ player = DOWN = angry_var2 = Même. Pas. En. Rêve.
 
 % GEODE_ROOM
 player = LEFT = excited = Waouh ! Ça brille !
+
+
+% REST_UP
+player = keep = laugh = Ça ira, je me sens en pleine forme !
+
+
+% POOP_BUCKET
+player = LEFT = sad = Vu l'odeur… Je préfère ne pas rester@trop longtemps à côté de ce sceau…
+
+
+% MUSH_ROOM
+player = UP = laugh = Ho ! J'ai compris ! C'est la "mush room".
+player = DOWN = you_silly = Ce jeu de mot est intraduisible en français.

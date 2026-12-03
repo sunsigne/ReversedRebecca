@@ -14,6 +14,7 @@ TAKE_STOCK = Key3 % faire le point
 
 TAKE = Key2 % prendre
 DRINK = Key2 % boire
+EAT = Key2 % manger
 EMPTY = Key2 % vider
 
 ///// PUZZLER /////

@@ -18,12 +18,13 @@ OBJ-11 = Geodes Pieces Right Side
 
 ///// DOWNER /////
 
-OBJ-52 = Down Setup
-OBJ-08 = Rock
-OBJ-20 = Poop Bucket
-OBJ-22 = Straw Bed
+OBJ-12 = Down Setup
+OBJ-13 = Poop Bucket
+OBJ-14 = Straw Bed
+OBJ-15 = Mush Room
+OBJ-16 = Rock
+
 OBJ-23 = Green Shovel Box
-OBJ-29 = Mush Room
 OBJ-31 = Collapse Checker
 
 ///// DOWNEST /////
