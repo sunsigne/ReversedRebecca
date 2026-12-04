@@ -1,0 +1,10 @@
+% HERE_WE_ARE
+object = player = happy = On y est. C'est là que Blast-X se terre.
+player = object = laugh = Génial ! J'adore les grottes !
+object = player = smile = Il parait… Je t'ai même apporté un petit quelque@chose pour l'occasion.
+
+
+% GOODBYE
+object = player = happy_var = Bon, amuse-toi bien là-dedans.@On se voit demain.
+player = object = happy = Tu es certaine de ne pas vouloir venir ?
+object = player = wink = Tu sais bien que c'est les constructions urbaines@mon truc. À plus, ma grande.

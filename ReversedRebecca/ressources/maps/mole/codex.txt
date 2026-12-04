@@ -2,6 +2,7 @@
 
 OBJ-01 = Entrance
 OBJ-02 = Leaver Preventer
+NPC-04 = Delta
 
 ///// DOWN /////
 

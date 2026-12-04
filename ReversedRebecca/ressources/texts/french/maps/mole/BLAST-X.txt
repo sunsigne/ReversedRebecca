@@ -1,5 +1,5 @@
 % TAUNT
-object = LEFT = happy = Tiens, je me demandais justement d'où@venaient tout ces bruits dans mes galeries.
+object = LEFT = happy = Tiens, je me demandais justement d'où@venaient tous ces bruits dans mes galeries.
 player = RIGHT = determined = Tu dois être Blast-X.@J'ai une ou deux questions à te poser.
 object = LEFT = happy = J'ai une meilleure idée… J'ai de nouveaux@jouets à tester, tu vas servir de cobaille !
 player = RIGHT = no_sens_var = Pardon ?
