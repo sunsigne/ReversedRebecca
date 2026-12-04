@@ -32,7 +32,7 @@ public class AlcoholToolPlayer extends ToolPlayer {
 	///// max /////
 
 	@Override
-	protected String getDefaultMaxDifficulty() {
+	public String getDefaultMaxDifficulty() {
 		return LVL.YELLOW.getName().toUpperCase();
 	}
 

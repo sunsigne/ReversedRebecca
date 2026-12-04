@@ -62,7 +62,7 @@ public abstract class ToolPlayer implements Difficulty {
 
 	private LVL max_difficulty = LVL.NULL;
 
-	protected String getDefaultMaxDifficulty() {
+	public String getDefaultMaxDifficulty() {
 		return LVL.CYAN.getName().toUpperCase();
 	}
 
@@ -103,7 +103,7 @@ public abstract class ToolPlayer implements Difficulty {
 
 	private LVL start_difficulty;
 
-	protected String getDefaultStartDifficulty() {
+	public String getDefaultStartDifficulty() {
 		return LVL.NULL.getName().toUpperCase();
 	}
 

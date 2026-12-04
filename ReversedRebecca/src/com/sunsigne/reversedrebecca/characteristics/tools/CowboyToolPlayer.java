@@ -32,14 +32,14 @@ public class CowboyToolPlayer extends ToolPlayer {
 	///// max /////
 
 	@Override
-	protected String getDefaultMaxDifficulty() {
+	public String getDefaultMaxDifficulty() {
 		return LVL.RED.getName().toUpperCase();
 	}
 
 	///// start /////
 
 	@Override
-	protected String getDefaultStartDifficulty() {
+	public String getDefaultStartDifficulty() {
 		return LVL.RED.getName().toUpperCase();
 	}
 

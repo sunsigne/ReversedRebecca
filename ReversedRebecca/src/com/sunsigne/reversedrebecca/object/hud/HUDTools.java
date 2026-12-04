@@ -5,6 +5,7 @@ import java.awt.image.BufferedImage;
 import java.util.HashMap;
 import java.util.Map;
 
+import com.sunsigne.reversedrebecca.characteristics.tools.CowboyToolPlayer;
 import com.sunsigne.reversedrebecca.characteristics.tools.ToolList;
 import com.sunsigne.reversedrebecca.characteristics.tools.ToolPlayer;
 import com.sunsigne.reversedrebecca.object.GameObject;
@@ -34,7 +35,7 @@ public class HUDTools extends GameObject implements HUD, Blinking {
 	private boolean isNumberSettings() {
 		return ActionOption.getDesign() == ACTION_DESIGN.NUMBER;
 	}
-	
+
 	////////// NAME ////////////
 
 	@Override
@@ -64,7 +65,7 @@ public class HUDTools extends GameObject implements HUD, Blinking {
 	}
 
 	private boolean visible;
-	
+
 	@Override
 	public boolean isVisible() {
 		return visible;
@@ -81,7 +82,7 @@ public class HUDTools extends GameObject implements HUD, Blinking {
 	public PhysicLaw[] getPhysicLinker() {
 		return PhysicLinker.HUD;
 	}
-	
+
 	////////// BLINKING ////////////
 
 	@Override
@@ -123,23 +124,24 @@ public class HUDTools extends GameObject implements HUD, Blinking {
 	public int getSheetRowCriterion() {
 		return -1;
 	}
-	
+
 	@Override
 	public int getSheetSize() {
 		return 32;
 	}
-	
+
 	private BufferedImage loadBatteryImage(LVL maxDifficulty, LVL difficulty) {
-		if(MultiToolMode.debugMode.getDebugMode().getState())
+		if (MultiToolMode.debugMode.getDebugMode().getState())
 			difficulty = maxDifficulty = LVL.RED;
-		
+
 		String number = isNumberSettings() ? "_number" : "";
 		BufferedImage sheet = new ImageTask().loadImage("textures/hud/" + "batteries" + number);
-		BufferedImage image = getSheetSubImage(sheet, difficulty.ordinal(), maxDifficulty.ordinal(), getSheetWidth(), getSheetHeight());
-		
+		BufferedImage image = getSheetSubImage(sheet, difficulty.ordinal() + 1, maxDifficulty.ordinal(),
+				getSheetWidth(), getSheetHeight());
+
 		return image;
 	}
-	
+
 	public void loadImages(ToolPlayer tool) {
 		map.clear();
 		images.clear();
@@ -148,17 +150,14 @@ public class HUDTools extends GameObject implements HUD, Blinking {
 		ImageTask task = new ImageTask();
 
 		for (ToolPlayer tempTool : list.getList()) {
-			if (tempTool.getDifficulty() == LVL.NULL && MultiToolMode.debugMode.getDebugMode().getState() == false)
-				continue;
-			
-			if(tempTool.getNum() <= 0)
+			if (isHiddenTool(tempTool))
 				continue;
 
 			BufferedImage sheet = null;
 			String number = isNumberSettings() ? "_number" : "";
 			int col = isNumberSettings() ? 1 + tempTool.getDifficulty().ordinal() : 1;
 			sheet = task.loadImage("textures/tools/" + "tool" + number);
-			BufferedImage tool_image = getSheetSubImage(sheet, col, tempTool.getNum(), 16, 16);			
+			BufferedImage tool_image = getSheetSubImage(sheet, col, tempTool.getNum(), 16, 16);
 			BufferedImage battery_image = loadBatteryImage(tempTool.getMaxDifficulty(), tempTool.getDifficulty());
 
 			images.addObject(tool_image);
@@ -177,13 +176,31 @@ public class HUDTools extends GameObject implements HUD, Blinking {
 		}
 	}
 
+	private boolean isHiddenTool(ToolPlayer tool) {
+		if (MultiToolMode.debugMode.getDebugMode().getState() && tool instanceof CowboyToolPlayer == false)
+			return false;
+		
+		String cur = tool.getDifficulty().getName().toUpperCase();
+		String d_cur = tool.getDefaultStartDifficulty().toUpperCase();
+		String max = tool.getMaxDifficulty().getName().toUpperCase();
+		String d_max = tool.getDefaultMaxDifficulty().toUpperCase();
+
+		if (cur.equalsIgnoreCase(d_cur) && max.equalsIgnoreCase(d_max))
+			return true;
+
+		if (tool.getNum() <= 0)
+			return true;
+
+		return false;
+	}
+	
 	////////// RENDER ////////////
 
 	@Override
 	public void render(Graphics g) {
-		if(isVisible() == false)
+		if (isVisible() == false)
 			return;
-		
+
 		int size = images.getList().size();
 
 		for (int index = 0; index < size; index += 2) {
