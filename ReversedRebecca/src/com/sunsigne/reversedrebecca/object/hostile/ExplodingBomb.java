@@ -11,11 +11,12 @@ import com.sunsigne.reversedrebecca.pattern.player.PlayerFinder;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.ressources.images.ImageTask;
+import com.sunsigne.reversedrebecca.ressources.images.SheetableImage;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
 import com.sunsigne.reversedrebecca.system.Size;
 
-public abstract class ExplodingBomb extends GameObject implements CollisionReactor {
+public abstract class ExplodingBomb extends GameObject implements SheetableImage, CollisionReactor {
 
 	public ExplodingBomb(int x, int y) {
 		super(x, y, Size.XL / 2, Size.XL / 2);
@@ -54,7 +55,7 @@ public abstract class ExplodingBomb extends GameObject implements CollisionReact
 	public PhysicLaw[] getPhysicLinker() {
 		return PhysicLinker.PROJECTILE;
 	}
-	
+
 	////////// TICK ////////////
 
 	public abstract int getExplodingTime();
@@ -81,11 +82,23 @@ public abstract class ExplodingBomb extends GameObject implements CollisionReact
 
 	////////// TEXTURE ////////////
 
-	private BufferedImage image;
+	private static BufferedImage image;
+
+	@Override
+	public int getSheetColCriterion() {
+		return 1;
+	}
+
+	@Override
+	public int getSheetRowCriterion() {
+		return 2;
+	}
 
 	public BufferedImage getImage() {
-		if (image == null)
-			image = new ImageTask().loadImage("textures/tools/bomb_null");
+		if (image == null) {
+			BufferedImage sheet = new ImageTask().loadImage("textures/tools/" + "tool");
+			image = getSheetSubImage(sheet);
+		}
 		return image;
 	}
 

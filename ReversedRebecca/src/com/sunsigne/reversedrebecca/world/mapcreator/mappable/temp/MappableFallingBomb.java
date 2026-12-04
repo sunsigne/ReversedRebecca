@@ -28,7 +28,7 @@ public class MappableFallingBomb implements Mappable {
 
 	@Override
 	public int[] rgbCode() {
-		int[] rgb = { 255, 128, 0 };
+		int[] rgb = { 255, 128, 10 };
 		return rgb;
 	}
 

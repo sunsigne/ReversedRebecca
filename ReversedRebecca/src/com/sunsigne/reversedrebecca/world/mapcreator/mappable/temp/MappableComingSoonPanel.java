@@ -1,8 +1,9 @@
-package com.sunsigne.reversedrebecca.world.mapcreator.mappable;
+package com.sunsigne.reversedrebecca.world.mapcreator.mappable.temp;
 
 import com.sunsigne.reversedrebecca.object.GameObject;
 import com.sunsigne.reversedrebecca.object.other.ComingSoonPanel;
 import com.sunsigne.reversedrebecca.world.mapcreator.MapCreator;
+import com.sunsigne.reversedrebecca.world.mapcreator.mappable.Mappable;
 
 public class MappableComingSoonPanel implements Mappable {
 

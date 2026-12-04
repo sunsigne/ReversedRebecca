@@ -1,7 +1,7 @@
 
 KARMA=-2
 
-MaxHp=2
+MaxHp=20
 
 
 BombingDoor=FALSE
