@@ -1,18 +1,17 @@
 ///// WORLD /////
 
+NPC-01 = Delta
 OBJ-01 = Entrance
 OBJ-02 = Leaver Preventer
-NPC-04 = Delta
 
 ///// DOWN /////
 
-NPC-01 = Blast-X
 OBJ-03 = Down Setup
 OBJ-04 = Exit
 OBJ-05 = Cyan Bomb Box
 OBJ-06 = Yellow Bomb Box
 OBJ-07 = Lake
-OBJ-08 = Cyan Shveol Box
+OBJ-08 = Green Bomb Box
 OBJ-09 = Geode Room
 OBJ-10 = Geodes Pieces
 OBJ-11 = Geodes Pieces Right Side

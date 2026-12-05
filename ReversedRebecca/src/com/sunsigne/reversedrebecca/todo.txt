@@ -66,16 +66,18 @@
 	lvl003-x :
 		- à faire :
 			- lit en paille : se reposer ("exit" à traduire par "get up" specifiquement en anglais, comme dans RR000 pour le leaiving room) + vérifier si la boucle marche correctement quand on a plusieurs PV manquants
-			- ajouter des coffres avec des coeurs
+			- ajouter les coffres avec des coeurs
+			- rendre cohérent les visuels des layers (c'est acteulelment un peu n'importe quoi)
 		- à sauvegarder : la prise de la geode
 		- chekpoint : 
 			à faire :
-				- fast start
 				- boss
 			à refaire :
 				- geode (est dépendant d'arriver devant le boss, ne devrait pas)
-			à vérifier :
 				- mushroom (en cohérence avec les autres)
+			à vérifier :
+				- fast start
+				
 
 	dave :
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
