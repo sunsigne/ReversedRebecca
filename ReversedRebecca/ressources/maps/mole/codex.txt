@@ -1,3 +1,8 @@
+///// SAVES /////
+
+// world
+REGISTER = MOLE*GEODE
+
 ///// WORLD /////
 
 NPC-01 = Delta
@@ -18,7 +23,7 @@ OBJ-11 = Geodes Pieces Right Side
 
 ///// DOWNER /////
 
-OBJ-12 = Down Setup
+OBJ-12 = Downer Setup
 OBJ-13 = Poop Bucket
 OBJ-14 = Straw Bed
 OBJ-15 = Mush Room

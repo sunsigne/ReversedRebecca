@@ -1,6 +1,7 @@
 package com.sunsigne.reversedrebecca.piranha.request.memory;
 
 import com.sunsigne.reversedrebecca.Infos;
+import com.sunsigne.reversedrebecca.characteristics.tools.AlcoholToolPlayer;
 import com.sunsigne.reversedrebecca.characteristics.tools.ToolList;
 import com.sunsigne.reversedrebecca.characteristics.tools.ToolPlayer;
 import com.sunsigne.reversedrebecca.characteristics.upgrade.UpgradeList;
@@ -103,6 +104,9 @@ public class SavedCharacteristicsRequest implements Request {
 		for (ToolPlayer tempTool : toolList.getList()) {
 			SavedCharacteristic savedTool = save.get(tempTool);
 			if (savedTool == null)
+				continue;
+
+			if (tempTool instanceof AlcoholToolPlayer)
 				continue;
 
 			tempTool.setStartDifficulty(savedTool.getStartDifficulty());
