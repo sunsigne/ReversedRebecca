@@ -62,9 +62,6 @@ Lorsque la Condition sera vérifiée, sera créé un visuel :
 
 Par définition, les visuels n'ont pas de collisions. Si vous avez besoin que votre objet soit un « interactif » (objet interactif), il faudra créer un objet Piranha au même emplacement et en définir les propriétés.
 
-Note : si le programmeur Piranha peut préciser les dimensions de l'objet à afficher là où le programme Java serait en mesure de les estimer correctement à partir des dimensions du fichier de référence, c'est pour permettre au programmeur de "mentir" et d'afficher – de façons situationnelles – des textures hautes définitions (par exemple, pour un effet comique).
-
-
 
 ////// CREATE_ANIMATION //////
 

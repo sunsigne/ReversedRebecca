@@ -4,6 +4,8 @@ import java.awt.Rectangle;
 
 import com.sunsigne.reversedrebecca.object.animation.ExplosionAnimationObject;
 import com.sunsigne.reversedrebecca.object.characteristics.CollisionReactor;
+import com.sunsigne.reversedrebecca.object.piranha.living.player.Player;
+import com.sunsigne.reversedrebecca.pattern.player.PlayerFinder;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
 import com.sunsigne.reversedrebecca.system.Size;
@@ -26,8 +28,9 @@ public class BigRollingBomb extends RollingBomb implements CollisionReactor {
 
 	@Override
 	protected void removeHp() {
-		super.removeHp();
-		super.removeHp();
+		Player player = new PlayerFinder().getPlayer();
+		if (player != null)
+			player.removeHp(2);
 	}
 
 	////////// TICK ////////////
