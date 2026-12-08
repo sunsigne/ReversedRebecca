@@ -4,7 +4,7 @@ import com.sunsigne.reversedrebecca.object.piranha.living.animation.DoubleYAnima
 import com.sunsigne.reversedrebecca.object.piranha.living.animation.LivingAnimationHandler;
 import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossObject;
 import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossPattern;
-import com.sunsigne.reversedrebecca.object.piranha.living.bosses.DoubleYRestPattern;
+import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossRestPattern;
 import com.sunsigne.reversedrebecca.pattern.ArrayCombiner;
 import com.sunsigne.reversedrebecca.pattern.RandomGenerator;
 import com.sunsigne.reversedrebecca.pattern.cycloid.Cycloid;
@@ -120,6 +120,11 @@ public class DoubleYBoss extends BossObject implements DoubleYFeeling {
 		return 40;
 	}
 
+	@Override
+	public BossRestPattern getRestPattern() {
+		return new DoubleYRestPattern(this);
+	}
+
 	// unused
 	@Override
 	public BossPattern getRandomPattern() {
@@ -138,7 +143,7 @@ public class DoubleYBoss extends BossObject implements DoubleYFeeling {
 		BossPattern fastPunch = new DoubleYFastPunchPattern(this);
 		BossPattern tornado = new DoubleYTornadoPattern(this);
 		BossPattern ssj2Uppercut = new DoubleYSSJ2UppercutPattern(this);
-		BossPattern rest = new DoubleYRestPattern(this);
+		BossPattern rest = getRestPattern();
 		BossPattern poseOne = new DoubleYPosePattern(this, 5, 100, DOUBLE_Y_CONDITION.FLEX_1, 2, -2);
 		BossPattern poseTwo = new DoubleYPosePattern(this, 3, 40, DOUBLE_Y_CONDITION.FLEX_2, -2, -2);
 		BossPattern poseThree = new DoubleYPosePattern(this, 3, 40, DOUBLE_Y_CONDITION.FLEX_3, -2, 1);

@@ -1,6 +1,7 @@
-package com.sunsigne.reversedrebecca.object.piranha.living.bosses;
+package com.sunsigne.reversedrebecca.object.piranha.living.bosses.doubley;
 
-import com.sunsigne.reversedrebecca.object.piranha.living.bosses.doubley.DoubleYFeeling;
+import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossObject;
+import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossRestPattern;
 import com.sunsigne.reversedrebecca.object.piranha.living.bosses.doubley.DoubleYFeeling.DOUBLE_Y_CONDITION;
 import com.sunsigne.reversedrebecca.pattern.GameTimer;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;

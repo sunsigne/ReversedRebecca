@@ -78,21 +78,14 @@ public abstract class BossObject extends LivingObject {
 
 	public abstract BossPattern getRandomPattern();
 
-	public BossPattern getDifferentRandomPattern(BossPattern pattern) {
-		BossPattern rad_pattern = getRandomPattern();
-
-		while (rad_pattern.getClass() == pattern.getClass())
-			rad_pattern = getRandomPattern();
-
-		rad_pattern.setPatternTimeInSec(pattern.getPatternTimeInSec());
-		rad_pattern.setActionWhenFinished(null);
-		return rad_pattern;
-	}
-
 	public abstract int get_num_of_patterns_before_resting();
 
 	public abstract int get_recovery_time_betweem_two_single_patterns();
 
+	public BossRestPattern getRestPattern() {
+		return new BossRestPattern(this);
+	}
+	
 	public void nextPattern() {
 		if (patterns == null)
 			return;
@@ -164,7 +157,7 @@ public abstract class BossObject extends LivingObject {
 			pattern_array = new ArrayCombiner<BossPattern>().combine(BossPattern.class, pattern_array, pattern);
 		}
 
-		var rest = new BossRestPattern(this);
+		var rest = getRestPattern();
 		pattern_array = new ArrayCombiner<BossPattern>().combine(BossPattern.class, pattern_array, rest);
 
 		patterns = new Cycloid<>(pattern_array);

@@ -36,38 +36,33 @@ public class BlastXBoss extends BossObject {
 	public boolean updateFacingPlayer() {
 		return true;
 	}
-	
+
 	////////// EVOLUTION ////////////
 
 	@Override
 	protected void start(BossPattern pattern, int delay) {
-		
+		super.start(pattern, delay);
+
 		// first patterns
-		if (getEvolution() <= 1) {
-			super.start(pattern, delay);
+		if (getEvolution() <= 1)
 			return;
-		}
-		
+
 		// game is set to easy
-		if (DifficultyOption.getDifficulty() == GAME_DIFFICULTY.EASY) {
-			super.start(pattern, delay);
+		if (DifficultyOption.getDifficulty() == GAME_DIFFICULTY.EASY)
 			return;
-		}
 
 		// boss is resting
-		if (pattern instanceof BossRestPattern) {
-			super.start(pattern, delay);
+		if (pattern instanceof BossRestPattern)
 			return;
-		}
 
 		// no handler found
 		var handler = getHandler();
 		if (handler == null)
 			return;
 
-		BossPattern dual_pattern = getDifferentRandomPattern(pattern);
-		new GameTimer(delay, () -> handler.addObject(pattern));
-		new GameTimer(delay, () -> handler.addObject(dual_pattern));
+		BossPattern secondPattern = getRandomPattern();
+		secondPattern.setActionWhenFinished(null);
+		new GameTimer(delay, () -> handler.addObject(secondPattern));
 	}
 
 	////////// PATTERN ////////////
@@ -78,16 +73,28 @@ public class BlastXBoss extends BossObject {
 	}
 
 	@Override
+	public BossRestPattern getRestPattern() {
+		return new BlastXRestPattern(this);
+	}
+
+	private GameList<BossPattern> list;
+
+	@Override
 	public BossPattern getRandomPattern() {
-		var list = new GameList<BossPattern>(LISTTYPE.ARRAY);
+		if (list == null)
+			list = new GameList<BossPattern>(LISTTYPE.ARRAY);
 
-		list.addObject(new BlastXBombFromSkyPattern(this));
-		list.addObject(new BlastXThrowingBombPattern(this));
-		//list.addObject(new BlastXThrowingCurvedBombPattern(this));
-		list.addObject(new BlastXThrowingBigBombPattern(this));
-		list.addObject(new BlastXThrowingGhostBombPattern(this));
+		if (list.getList().isEmpty()) {
+			list.addObject(new BlastXBombFromSkyPattern(this));
+			list.addObject(new BlastXThrowingBombPattern(this));
+			// list.addObject(new BlastXThrowingCurvedBombPattern(this));
+			list.addObject(new BlastXThrowingBigBombPattern(this));
+			list.addObject(new BlastXThrowingGhostBombPattern(this));
+		}
 
-		return new RandomGenerator().getElementFromList(list);
+		BossPattern pattern = new RandomGenerator().getElementFromList(list);
+		list.removeObject(pattern);
+		return pattern;
 	}
 
 }

@@ -70,8 +70,18 @@
 			- dialogues de blast-X + trad
 			- lit en paille : se reposer ("exit" à traduire par "get up" specifiquement en anglais, comme dans RR000 pour le leaiving room) + vérifier si la boucle marche correctement quand on a plusieurs PV manquants
 			- boss : 
+				bug :	
+					- battre le boss ne le fait pas disparaitre, il devient supperposé à blaxt-X le NPC
+				- la big bomb devrait retirer 2 PV (un coeur entier)
 				- revoir son système de patern et les mappables
-			
+				0h10 - mettre à jour le mappable pour les boss
+				60h à vérifier le boss et tout ce qui est lié à lui
+				30h00 - retravailer le système de boss :
+				18h00 - relire et revoir TOUT le code qui regit les boss et les patterns (faire du clean code, ça a été écrit vite)
+				5h00 - InterruptBossRequest n'est probablement pas compatbile avec les "double patterns simulés". A corriger
+				2h00 - augmenter la difficulté du boss Blast X pour difficile (2 patterns de bass, 3 patterns en même temps après 2 loop)
+				5h00 - créer d'autres patterns de boss pour blast-x
+	
 
 	dave :
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
@@ -103,7 +113,6 @@
 
 	console et computer pas encore daltonien
 	mettre à jour les metadata des musiques (woman of steel par exemple, n'a pas le bon titre)
-	3h00 - mettre à jour le mappable pour les boss et les hostille, nottamment la bombe qui tombe !
 	10h - faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux
 	LifeAndDeathLaw -> changer l'écran de game over en HARD pour remplacer le calin de Rebecca sarah par sarah qui pleure devant une pierre tombale
 	succès : (hidden=true) débloquer le niveau test sur l'écran titre + mettres à jours les succès
@@ -111,15 +120,6 @@
 	mettre à jour les succès (réorganiser, supprimer ceux en trop, etc.) + vérifier si pssobielde mettre succès sur démo
 	
 	note : puzzle : cliquer = impact
-
-	////////// BOSS ////////////
-
-	60h à vérifier le boss et tout ce qui est lié à lui
-	30h00 - retravailer le système de boss :
-	18h00 - relire et revoir TOUT le code qui regit les boss et les patterns (faire du clean code, ça a été écrit vite)
-	5h00 - InterruptBossRequest n'est probablement pas compatbile avec les "double patterns simulés". A corriger
-	2h00 - augmenter la difficulté du boss Blast X pour difficile (2 patterns de bass, 3 patterns en même temps après 2 loop)
-	5h00 - créer d'autres patterns de boss pour blast-x
 
 	////////// RRXXX générique ////////////
 	
