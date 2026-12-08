@@ -66,9 +66,10 @@
 	lvl003-x :
 		- sauvegardé, à utiliser : geode
 		- à faire :
+			- relier le niveau à avant + créer un après
+			- dialogues de blast-X + trad
 			- lit en paille : se reposer ("exit" à traduire par "get up" specifiquement en anglais, comme dans RR000 pour le leaiving room) + vérifier si la boucle marche correctement quand on a plusieurs PV manquants
 			- boss : 
-				- rajouter des coeurs bonus en cas d'echec
 				- revoir son système de patern et les mappables
 			
 
