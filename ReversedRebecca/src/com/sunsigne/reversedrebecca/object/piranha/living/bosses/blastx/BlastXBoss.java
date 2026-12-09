@@ -44,10 +44,6 @@ public class BlastXBoss extends BossObject {
 	protected void start(BossPattern pattern, int delay) {
 		super.start(pattern, delay);
 
-		// first patterns
-		if (getEvolution() <= 1)
-			return;
-
 		// game is set to easy
 		if (DifficultyOption.getDifficulty() == GAME_DIFFICULTY.EASY)
 			return;
@@ -61,9 +57,29 @@ public class BlastXBoss extends BossObject {
 		if (handler == null)
 			return;
 
-		BossPattern secondPattern = getRandomPattern();
-		secondPattern.setActionWhenFinished(null);
-		new GameTimer(delay, () -> handler.addObject(secondPattern));
+		BossPattern secondPattern = null;
+
+		// double pattern case
+		if (getEvolution() > 1 || DifficultyOption.getDifficulty() == GAME_DIFFICULTY.HARD) {
+			do {
+				secondPattern = getRandomPattern();
+			} while (secondPattern.getClass() == pattern.getClass());
+			BossPattern finalSecondPattern = secondPattern;
+			finalSecondPattern.setActionWhenFinished(null);
+			new GameTimer(delay, () -> handler.addObject(finalSecondPattern));
+		}
+
+		BossPattern thirdPattern = null;
+		
+		// triple pattern case
+		if (getEvolution() > 1 && DifficultyOption.getDifficulty() == GAME_DIFFICULTY.HARD) {
+			do {
+				thirdPattern = getRandomPattern();
+			} while (thirdPattern.getClass() == pattern.getClass() || thirdPattern.getClass() == secondPattern.getClass());
+			BossPattern finalThirdPattern = thirdPattern;
+			finalThirdPattern.setActionWhenFinished(null);
+			new GameTimer(delay, () -> handler.addObject(finalThirdPattern));
+		}
 	}
 
 	////////// PATTERN ////////////
