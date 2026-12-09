@@ -7,6 +7,7 @@ import com.sunsigne.reversedrebecca.pattern.GameTimer;
 import com.sunsigne.reversedrebecca.pattern.RandomGenerator;
 import com.sunsigne.reversedrebecca.pattern.list.GameList;
 import com.sunsigne.reversedrebecca.pattern.list.LISTTYPE;
+import com.sunsigne.reversedrebecca.pattern.list.ListCloner;
 import com.sunsigne.reversedrebecca.system.DifficultyOption;
 import com.sunsigne.reversedrebecca.system.DifficultyOption.GAME_DIFFICULTY;
 
@@ -95,6 +96,14 @@ public class BlastXBoss extends BossObject {
 		BossPattern pattern = new RandomGenerator().getElementFromList(list);
 		list.removeObject(pattern);
 		return pattern;
+	}
+
+	////////// TICK ////////////
+
+	@Override
+	public void interrupt() {
+		var list = new ListCloner().deepCloneByClass(getHandler(), BossPattern.class);
+		list.getList().forEach(tempPattern -> tempPattern.interrupt());
 	}
 
 }

@@ -36,7 +36,7 @@
 	////////// EN COURS ////////////
 	
 	patreon :
-		musique : bourré, erika
+		musique : bourré, erika, blast-X
 		prochain dessin en décembre
 
 	lvl002 :
@@ -70,9 +70,7 @@
 			- dialogues de blast-X + trad
 			- lit en paille : se reposer ("exit" à traduire par "get up" specifiquement en anglais, comme dans RR000 pour le leaiving room) + vérifier si la boucle marche correctement quand on a plusieurs PV manquants
 			- boss : 
-				- les ghoste bombs devrait avoir une trajectoire un petit peu plus propre
 				0h10 - mettre à jour le mappable pour les boss
-				5h00 - InterruptBossRequest n'est probablement pas compatbile avec les "double patterns simulés". A corriger
 				2h00 - augmenter la difficulté du boss Blast X pour difficile (2 patterns de bass, 3 patterns en même temps après 2 loop)
 				5h00 - créer d'autres patterns de boss pour blast-x
 	
