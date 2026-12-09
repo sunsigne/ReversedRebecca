@@ -4,6 +4,7 @@ import java.awt.Graphics;
 import java.awt.image.BufferedImage;
 
 import com.sunsigne.reversedrebecca.object.GameObject;
+import com.sunsigne.reversedrebecca.object.animation.AnimationObject;
 import com.sunsigne.reversedrebecca.object.animation.ExplosionAnimationObject;
 import com.sunsigne.reversedrebecca.object.characteristics.CollisionReactor;
 import com.sunsigne.reversedrebecca.object.piranha.living.player.Player;
@@ -20,10 +21,12 @@ public abstract class ExplodingBomb extends GameObject implements SheetableImage
 
 	public ExplodingBomb(int x, int y) {
 		super(x, y, Size.XL / 2, Size.XL / 2);
+		explosionAnimation = new ExplosionAnimationObject(0, 0, false);
 	}
 
 	public ExplodingBomb(int x, int y, int w, int h) {
 		super(x, y, w, h);
+		explosionAnimation = new ExplosionAnimationObject(0, 0, false);
 	}
 
 	////////// MOUVEMENT ////////////
@@ -70,6 +73,8 @@ public abstract class ExplodingBomb extends GameObject implements SheetableImage
 			explode();
 	}
 
+	private AnimationObject explosionAnimation;
+	
 	protected void explode() {
 		var handler = getHandler();
 		if (handler == null)
@@ -77,7 +82,9 @@ public abstract class ExplodingBomb extends GameObject implements SheetableImage
 
 		new SoundTask().playSound(SOUNDTYPE.SOUND, "explosion_small");
 		handler.removeObject(this);
-		handler.addObject(new ExplosionAnimationObject(getX(), getY(), false));
+		explosionAnimation.setX(getX() - getWidth() / 2);
+		explosionAnimation.setY(getY() - getHeight() / 2);		
+		handler.addObject(explosionAnimation);
 	}
 
 	////////// TEXTURE ////////////
