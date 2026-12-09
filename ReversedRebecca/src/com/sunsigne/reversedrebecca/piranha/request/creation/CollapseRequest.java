@@ -67,6 +67,8 @@ public class CollapseRequest implements IndexRequest {
 			return;
 
 		CollapseObject collapse = new CollapseObject(x, y, (RubbleObject) rubble, pushingDirection);
+		if (target.toUpperCase().contains("LOWSOUND"))
+			collapse.setLowSound(true);
 		object.getHandler().addObject(collapse);
 	}
 

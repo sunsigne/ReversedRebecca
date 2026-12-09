@@ -181,6 +181,7 @@ Lorsque la Condition sera vérifiée :
 - durant cet éboulement, les objets "poussables" (NPC inclus) se trouvant sur les lieux perdront 1 PV, et (s'ils y survivent) seront poussés vers le haut (UP),
 - à l'issue de cet éboulement, un objet "Gravas horizontales bleus cyan" (2-255-1) sera créé.
 
+Note : la Cible « LOWSOUND » peut être rajouté à la fin. L'éboulement jouera alors un son plus discret.
 
 
 ////// DELETE //////

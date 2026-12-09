@@ -9,11 +9,14 @@ import com.sunsigne.reversedrebecca.object.puzzler.rubble.RubbleObject;
 import com.sunsigne.reversedrebecca.pattern.RandomGenerator;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
+import com.sunsigne.reversedrebecca.physic.natural.correlated.CameraShaker;
+import com.sunsigne.reversedrebecca.physic.natural.correlated.CameraShaker.SHAKE;
 import com.sunsigne.reversedrebecca.ressources.FilePath;
 import com.sunsigne.reversedrebecca.ressources.lang.Translatable;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
+import com.sunsigne.reversedrebecca.ressources.sound.VolumeSound;
 import com.sunsigne.reversedrebecca.system.mainloop.Handler;
 import com.sunsigne.reversedrebecca.system.mainloop.RenderFree;
 
@@ -43,7 +46,7 @@ public class CollapseObject extends GameObject implements RenderFree, Pusher {
 	public PhysicLaw[] getPhysicLinker() {
 		return PhysicLinker.COLLISIONNER;
 	}
-	
+
 	////////// TICK ////////////
 
 	private final int COLLAPSE_TIME = 180;
@@ -62,11 +65,20 @@ public class CollapseObject extends GameObject implements RenderFree, Pusher {
 			removeObject();
 	}
 
+	private boolean lowSound;
+
+	public void setLowSound(boolean lowSound) {
+		this.lowSound = lowSound;
+	}
+
 	private void playSound() {
 		if (time != COLLAPSE_TIME)
 			return;
 
-		new SoundTask().playSound(SOUNDTYPE.SOUND, "collapse");
+		if (lowSound)
+			new SoundTask().play(SOUNDTYPE.SOUND, VolumeSound.getVolume() / 2, "collapse", false, false);
+		else
+			new SoundTask().playSound(SOUNDTYPE.SOUND, "collapse");
 	}
 
 	private String text = new Translatable().getTranslatedText("COLLAPSE", FilePath.BONUS_TEXT);
@@ -97,10 +109,11 @@ public class CollapseObject extends GameObject implements RenderFree, Pusher {
 		mustPush = false;
 		var handler = getHandler();
 		if (handler != null) {
-			handler.getList().add(0, rubble);	
+			handler.getList().add(0, rubble);
 			Handler.updateHandlerMap(handler, rubble);
+			new CameraShaker().shaking(SHAKE.LITTLE);
 		}
-			
+
 	}
 
 	////////// STUNNABLE ////////////
