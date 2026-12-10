@@ -98,7 +98,8 @@
 		- succès : avec des amies comme ça... : abadonner sarah en garde à vue
 
 	fins : trouver un moyen de tuyauter le joueur sur le moyen d'obtenir les différentes fins (succés ? pas convaincu que c'est une bonne idée d'utiliser ce système. Peut-être Dave ?)
-
+	
+	sur l'écran de fin de démo, rajouter blast-x (rencontré ? tué ?)
 	faire les "expérience utilisateur"
 
 	////////// EXPERIENCE UTILISATEUR ////////////

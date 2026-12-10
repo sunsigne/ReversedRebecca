@@ -64,12 +64,12 @@ public class LivingAnimationHandler {
 		walkingGlassAnimation = new LivingAnimation(living, 15, true, 5, 6);
 		walkingCupAnimation = new LivingAnimation(living, 15, true, 8, 9);
 		standingSickAnimation = new LivingAnimation(living, 30, true, 10, 11);
-//		walkingSickAnimation = new LivingAnimation(living, 15, true, X, Y); // to create ?
+		walkingSickAnimation = new LivingAnimation(living, 30, true, 10, 12);
 
 		standingGoodAnimation = new LivingAnimation(living, -1, true, 1);
 		standingGlassAnimation = new LivingAnimation(living, -1, true, 4);
 		standingCupAnimation = new LivingAnimation(living, -1, true, 7);
-		sitAnimation = new LivingAnimation(living, -1, true, 12);
+		sitAnimation = new LivingAnimation(living, -1, true, 13);
 
 		bedAnimation = new LivingAnimation(living, 59, false, 1, 2);
 		cryAnimation = new LivingAnimation(living, 50, false, 3, 4);
