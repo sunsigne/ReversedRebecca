@@ -16,3 +16,17 @@ object = LEFT = happy = Pour moi ? assurément !
 object = DOWN = happy = Bien joué, wesh. T'es une petite futée, toi.@Je ne peux plus t'attaquer d'ici.
 player = RIGHT = determined = Et donc, tu vas répondre à mes questions.
 player = RIGHT = angry = Où est Vladimir et qu'est-ce qu'il compte@faire avec les plans qu'il a volé ?
+object = DOWN = happy = Quelle question… Il va s'en servir pour créer@un casque, et l'utiliser sur lui-même.
+
+
+% WELL_PLAYED_NEXT
+player = RIGHT = surprised = Il ne va pas faire ça…@Il ne PEUT PAS faire ça !
+object = DOWN = happy = Comme je t'ai dit, binoclarde.@Ça t'pose un problème ?
+player = RIGHT = surprised = Mais c'est une technologique instable !@Son cerveau va griller ! Il va se tuer !
+object = DOWN = worry = Tu exagères… Tu mens.
+player = RIGHT = unhappy_var = Crois-moi, j'aimerais.
+player = DOWN = sad = Je dois prévenir Erika. Elle saura quoi faire…
+
+
+% HOW_DO_I_GET_OUT
+player = DOWN = no_sens_var = … Et je sors comment ?
