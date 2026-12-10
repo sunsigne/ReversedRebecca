@@ -5,6 +5,13 @@ object = LEFT = happy = J'ai une meilleure idée… J'ai de nouveaux@jouets à t
 player = RIGHT = no_sens_var = Pardon ?
 
 
+% REBECCA_INTOXICATED
+object = LEFT = happy = Tiens, je me demandais justement d'où@venaient tous ces bruits dans mes galeries.
+object = LEFT = worry = Une seconde… Je rêve ou tu es intoxiquée ?
+player = RIGHT = drunk = J'ai mangé des champignons.@J'ai pensé que ça rendrait le combat plus facile…
+object = LEFT = happy = Pour moi ? assurément !
+
+
 % WELL_PLAYED
 object = DOWN = happy = Bien joué, wesh. T'es une petite futée, toi.@Je ne peux plus t'attaquer d'ici.
 player = RIGHT = determined = Et donc, tu vas répondre à mes questions.
