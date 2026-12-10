@@ -8,7 +8,7 @@ AlcoholMaxLvl=YELLOW
 AlcoholStartLvl=NULL
 AlcoholCriticalChance=10%
 
-BombMaxLvl=GREEN
+BombMaxLvl=YELLOW
 BombStartLvl=NULL
 BombCriticalChance=10%
 
@@ -24,7 +24,7 @@ MicrochipMaxLvl=CYAN
 MicrochipStartLvl=NULL
 MicrochipCriticalChance=10%
 
-ShovelMaxLvl=GREEN
+ShovelMaxLvl=YELLOW
 ShovelStartLvl=NULL
 ShovelCriticalChance=10%
 

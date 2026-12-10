@@ -36,7 +36,7 @@
 	////////// EN COURS ////////////
 	
 	patreon :
-		musique : bourré, erika, blast-X
+		musique : bourré, erika, blast-X, madman
 		prochain dessin en décembre
 
 	lvl002 :
