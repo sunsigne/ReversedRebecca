@@ -67,12 +67,15 @@
 		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix
 
 	lvl003-x :
-		- sauvegardé, à utiliser : geode
 		- attention incohérence : pourquoi, lors de mole, passer de rr003-XY à rr005 quand on a fini le niveau ?
 		- à faire :
 			- genderswap blast-X (tester le dialogue dans le commisariat)
 			- créer counter et deeds
-			- variante bourée (dialogue de fin en hard différent), elle pourrait vomir à la toute fin et se plaindre que c'est mtn que ça marche
+			- variante bourée à tester :
+				- cas de victoire en normal
+				- cas de vomi en normal
+				- cas de victorie en difficile
+				- cas de vomi en difficile (vérifier si c'est seulement dans ce cas de figure que la scène spéciale se lance)
 			- variante psycho + le dialogue du début pourrait être un genre de "c'est un labyrinthe, il va falloir que je me débrouille comme je peux"
 			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
 			rr005 : 
@@ -187,7 +190,7 @@
 
 	////////// LVL003-X ////////////
 
-	- rajouter des pattern d'attaque à Blast-X ?
+	note : la géode a été ramassée. Elle peut servir dans le futur.
 
 	////////// RR005 ////////////
 	
