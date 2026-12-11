@@ -161,6 +161,7 @@ public class DemoScreen extends SubMenuScreen {
 		String marichel = male ? "marichel_michel" : "marichel_marie";
 		String dougly = female ? "dougly_dolly" : "dougly_doug";
 
+		// load loadDemo("blast-x", 0, 0, "Met", "ANTAGONIST*BLAST-X", "GetPukedOn", "BLAST-X*GET_PUKED_ON", "Killed", "PSYCHOPATH*BLAST-X_KILLED*);
 		loadDemo("sarah", 0, 0, "Sequester", "PSYCHOPATH*SARAH_SEQUESTRATION");
 		loadDemo("camille", 1, 0, "AboutToKillYou", "ANTAGONIST*DOUBLE-Y");
 		loadDemo("delta", 2, 0, "Princess", "STEPHAN*MET", "Killed", "PSYCHOPATH*DELTA_KILLED");

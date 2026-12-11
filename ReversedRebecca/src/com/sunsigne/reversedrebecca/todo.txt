@@ -68,15 +68,15 @@
 
 	lvl003-x :
 		- sauvegardé, à utiliser : geode
+		- attention incohérence : pourquoi, lors de mole, passer de rr003-XY à rr005 quand on a fini le niveau ?
 		- à faire :
 			- genderswap blast-X (tester le dialogue dans le commisariat)
 			- créer counter et deeds
-			- variante speedrun
 			- variante bourée (dialogue de fin en hard différent), elle pourrait vomir à la toute fin et se plaindre que c'est mtn que ça marche
 			- variante psycho + le dialogue du début pourrait être un genre de "c'est un labyrinthe, il va falloir que je me débrouille comme je peux"
 			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
 			rr005 : 
-				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? tué ?)
+				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? vomi dessus ? tué ?)
 				- sauvegardé, à utiliser : geode
 	
 	dave :
@@ -98,6 +98,8 @@
 		- military_after : le pause preventeur reste actif après le niveau (peut-être seulement si on a tenté de mettre sur pause avant de changer de map ? ou tout court ? faut tester, j'ai un peu la flemme de faire ça mtn)
 	
 	succès : 
+		- germaphobique : trouver le point faible secret de blast-X
+		- alergies : trouver le point faible secret de double-Y
 		- avoir dévérouillé tous les pixel art de la démo
 		- avoir dévérouillé tous les dessins de la démo	
 		- succès : avec des amies comme ça... : abadonner sarah en garde à vue

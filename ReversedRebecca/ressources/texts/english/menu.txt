@@ -165,6 +165,7 @@ DemoSleptWith = sleeping with
 DemoKilled = killed
 DemoAboutToKillYou = will kill you
 DemoHelpedToKill = helped to kill
+DemoGetPukedOn = get puked on
 DemoStrong = strong
 DemoSmart = smart
 DemoGoodLooking = handsome

@@ -15,8 +15,16 @@ object = LEFT = happy = Pour moi ? assurément !
 % WELL_PLAYED
 object = DOWN = happy = Bien joué, wesh. T'es une petite futée, toi.@Je ne peux plus t'attaquer d'ici.
 player = RIGHT = determined = Et donc, tu vas répondre à mes questions.
-player = RIGHT = angry = Où est Vladimir et qu'est-ce qu'il compte@faire avec les plans qu'il a volé ?
+player = RIGHT = angry = Où est Vladimir et qu'est-ce qu'il compte@faire avec les plans qu'il a volés ?
 object = DOWN = happy = Quelle question… Il va s'en servir pour créer@un casque, et l'utiliser sur lui-même.
+
+
+% PUKED
+object = DOWN = worry = T'es une sacrée dégueulasse !@T'as vomi sur moi !
+player = RIGHT = angry = Où est Vladimir et qu'est-ce qu'il compte@faire avec les plans qu'il a volés ?
+object = DOWN = worry = Espèce de tarée…
+player = RIGHT = angry = Tu veux que je recommence ? Réponds !
+object = DOWN = worry = Ok, ok… Il va s'en servir pour créer un casque,@et l'utiliser sur lui-même.
 
 
 % WELL_PLAYED_NEXT
