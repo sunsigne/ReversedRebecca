@@ -10,6 +10,12 @@ object = DOWN = asleep = …
 player = object = you_silly = It was worth a try.
 
 
+% THE_HELMET
+player = object = surprised = Vladimir is going to use the blueprints for the@helmet to build it and try it out on himself!
+object = DOWN = asleep = …
+player = DOWN = sad = I expected a reaction like this.@I'll talk to her about it, tomorrow morning.
+
+
 % NOW_YOU_DIE
 object = player = killer = HUMAN DESTRUCTION: ACTIVATED
 

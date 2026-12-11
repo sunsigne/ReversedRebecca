@@ -105,6 +105,7 @@ public class BlastXBoss extends BossObject {
 			list.addObject(new BlastXBombFromSkyPattern(this));
 			list.addObject(new BlastXThrowingBombPattern(this));
 			// list.addObject(new BlastXThrowingCurvedBombPattern(this));
+			// list.addObject(new BlastXThrowingBigBangBombPattern(this));
 			list.addObject(new BlastXThrowingBigBombPattern(this));
 			list.addObject(new BlastXThrowingGhostBombPattern(this));
 		}

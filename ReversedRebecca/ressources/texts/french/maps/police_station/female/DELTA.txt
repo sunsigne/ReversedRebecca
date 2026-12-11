@@ -1,0 +1,8 @@
+% ARCHIVE
+delta = UP = surprised = Wow ! Il y a un gros X sur ce dossier !@C'est forcément important ! On le prend !
+player = delta = worry = Mais, c'est pas comme ça que ça marche…
+delta = UP = laugh_var = Mais si ! X ! C'est secret ! On prend !
+delta = player = excited = Regarde ! Ça dit que Blast-X connaît Vladimir !@On doit aller voir cette personne !
+player = delta = happy = Et… Il vit où ton monsieur ?
+delta = player = happy_var = C'est une madame, et… Je ne veux pas te gâcher@la surprise, mais tu vas adorer.
+delta = player = wink = Bon. Sortons d'ici avant de se faire attraper.

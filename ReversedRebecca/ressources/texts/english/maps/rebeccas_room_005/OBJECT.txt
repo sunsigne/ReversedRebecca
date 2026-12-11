@@ -1,3 +1,8 @@
+% NO_ERIKA
+player = RIGHT = unhappy_var = It looks like Erika has already gone home…
+player = DOWN = sad = Oh well, never mind. I'll talk to her tomorrow.@It's late, anyway.
+
+
 % CANDLE
 player = object = happy_var = I love scented candles,@it helps me fall asleep.
 

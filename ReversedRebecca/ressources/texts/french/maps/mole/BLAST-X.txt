@@ -29,4 +29,4 @@ player = DOWN = sad = Je dois prévenir Erika. Elle saura quoi faire…
 
 
 % HOW_DO_I_GET_OUT
-player = DOWN = no_sens_var = … Et je sors comment ?
+player = DOWN = no_sens_var = … Et… Je sors comment ?

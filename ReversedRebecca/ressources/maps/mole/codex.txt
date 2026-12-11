@@ -3,6 +3,9 @@
 // world
 REGISTER = MOLE*GEODE
 
+// long term consequences
+REGISTER = ANTAGONIST*BLAST-X
+
 ///// WORLD /////
 
 NPC-01 = Delta

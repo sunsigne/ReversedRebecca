@@ -1,0 +1,8 @@
+% ARCHIVE
+delta = UP = surprised = Wow! There's a big 'X' on this file!@It's bound to be important! Let's take it!
+player = delta = worry = But… that's not how it works…
+delta = UP = laugh_var = Sure it is! An 'X'!@That means it's top secret! We're taking it!
+delta = player = excited = Look! It says here that Blast-X knows Vladimir!@We've got to go see this person!
+player = delta = happy = And… where does this guy live?
+delta = player = happy_var = That's a girl, and… I don't want to spoil@the surprise, but you're going to love it.
+delta = player = wink = Well. Let's get out of here before we get caught.

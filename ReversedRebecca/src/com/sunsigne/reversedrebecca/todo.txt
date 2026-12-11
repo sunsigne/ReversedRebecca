@@ -63,17 +63,24 @@
 			- version delta
 		- vérifier la présence de pancake dans la poubelle pour les niveaux rr : rr002_home ? rr003 (après home ET sans home), etc.
 
+	ws003 :
+		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix
+
 	lvl003-x :
 		- sauvegardé, à utiliser : geode
 		- à faire :
-			- le dialogue du début pourrait être un genre de "c'est un labyrinthe, il va falloir que je me débrouille comme je peux"
-			- relier le niveau à avant + créer un après
-			- dialogues de blast-X + trad
-			- lit en paille : se reposer ("exit" à traduire par "get up" specifiquement en anglais, comme dans RR000 pour le leaiving room) + vérifier si la boucle marche correctement quand on a plusieurs PV manquants
-			- relier la fin du combat au dialogue de fin
-			- relier le raccourci de biss à la fin
+			- genderswap blast-X (tester le dialogue dans le commisariat)
+			- créer counter et deeds
+			- variante speedrun
+			- variante bourée (dialogue de fin en hard différent), elle pourrait vomir à la toute fin et se plaindre que c'est mtn que ça marche
+			- variante psycho + le dialogue du début pourrait être un genre de "c'est un labyrinthe, il va falloir que je me débrouille comme je peux"
+			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
+			rr005 : 
+				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? tué ?)
+				- sauvegardé, à utiliser : geode
 	
 	dave :
+	- devraity informer le joueur que 'il en a marre de sarah, il peut se faire accomapgner par delta. Il suffit de se disputer avec elle dans le tout premier niveau.
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
 	- dans les dave lvl, il pourrait éventuellement courrir lorsque le joueur fait une speedrun
 	- lorsqu'on lance le jeu pour la 1ère fois, Dave doit prévenir que le jeu sauvegarde tout seul
@@ -97,7 +104,6 @@
 
 	fins : trouver un moyen de tuyauter le joueur sur le moyen d'obtenir les différentes fins (succés ? pas convaincu que c'est une bonne idée d'utiliser ce système. Peut-être Dave ?)
 	
-	sur l'écran de fin de démo, rajouter blast-x (rencontré ? tué ?)
 	faire les "expérience utilisateur"
 
 	////////// EXPERIENCE UTILISATEUR ////////////

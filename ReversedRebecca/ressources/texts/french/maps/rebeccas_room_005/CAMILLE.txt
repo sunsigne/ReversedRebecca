@@ -10,6 +10,12 @@ object = DOWN = asleep = …
 player = object = you_silly = Ça valait le coup de tenter.
 
 
+% THE_HELMET
+player = object = surprised = Vladimir va se servir des plans du casque pour@le fabriquer et l'utiliser sur lui-même !
+object = DOWN = asleep = …
+player = DOWN = sad = Je m'attendais à ce genre de réaction.@Je lui en parlerai, demain matin.
+
+
 % NOW_YOU_DIE
 object = UP = killer = DESTRUCTION D'ÊTRE HUMAIN : ACTIVÉE
 

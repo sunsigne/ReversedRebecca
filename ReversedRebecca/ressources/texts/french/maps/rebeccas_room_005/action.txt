@@ -7,6 +7,7 @@ GO_TO_BED = Key2 % se coucher
 
 MISSION_ACCOMPLISHED = Key1 % mission accomplie !
 TAPE = Key1 % cassette
+THE_HELMET = Key1 % le casque
 PUT_AWAY = Key2 % ranger
 
 

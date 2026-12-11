@@ -1,14 +1,16 @@
 
-MaxHp=2
+KARMA=-1
 
-KARMA=0
+MaxHp=4
 
+
+BombingDoor=FALSE
 
 AlcoholMaxLvl=YELLOW
 AlcoholStartLvl=NULL
 AlcoholCriticalChance=10%
 
-BombMaxLvl=YELLOW
+BombMaxLvl=CYAN
 BombStartLvl=NULL
 BombCriticalChance=10%
 
@@ -16,7 +18,7 @@ CowboyMaxLvl=RED
 CowboyStartLvl=RED
 CowboyCriticalChance=0%
 
-KeyMaxLvl=CYAN
+KeyMaxLvl=YELLOW
 KeyStartLvl=NULL
 KeyCriticalChance=10%
 
@@ -25,7 +27,5 @@ MicrochipStartLvl=NULL
 MicrochipCriticalChance=10%
 
 ShovelMaxLvl=YELLOW
-ShovelStartLvl=NULL
+ShovelStartLvl=CYAN
 ShovelCriticalChance=10%
-
-BombingDoor=FALSE
