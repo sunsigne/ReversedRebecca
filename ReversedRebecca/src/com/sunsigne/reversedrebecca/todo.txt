@@ -68,14 +68,10 @@
 
 	lvl003-x :
 		- attention incohérence : pourquoi, lors de mole, passer de rr003-XY à rr005 quand on a fini le niveau ?
+		- à retirer : le message 'botter le cul' quand le boss est déjà battu
 		- à faire :
 			- genderswap blast-X (tester le dialogue dans le commisariat)
 			- créer counter et deeds
-			- variante bourée à tester :
-				- cas de victoire en normal
-				- cas de vomi en normal
-				- cas de victorie en difficile
-				- cas de vomi en difficile (vérifier si c'est seulement dans ce cas de figure que la scène spéciale se lance)
 			- variante psycho + le dialogue du début pourrait être un genre de "c'est un labyrinthe, il va falloir que je me débrouille comme je peux"
 			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
 			rr005 : 
