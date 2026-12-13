@@ -37,7 +37,7 @@ OBJ-17 = Green Shovel Box
 
 ///// DOWNEST /////
 
-NPC-02 = Blast-X Boss
+NPC-02 = Blast-X
 NPC-03 = Dig Animation Helper
 OBJ-18 = Downer Setup
 OBJ-19 = Tool Box

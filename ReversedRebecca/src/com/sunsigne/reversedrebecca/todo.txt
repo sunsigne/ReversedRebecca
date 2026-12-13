@@ -57,14 +57,23 @@
 		- commisariat :
 			sarah : 
 				- comment se passe la fusillade si sarah était : enfermée chez soi ? en garde à vue ?
-		- workshop seule, puis blast-X, puis chez soit
+		- workshop seule, puis blast-X (le dialogue du début pourrait être un genre de "c'est un labyrinthe, il va falloir que je me débrouille comme je peux), puis chez soit
 		- rr-XXX de fin :
 			- version sarah
 			- version delta
 		- vérifier la présence de pancake dans la poubelle pour les niveaux rr : rr002_home ? rr003 (après home ET sans home), etc.
 
 	ws003 :
-		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix
+		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix -> rajouter le choix blast-X, et préciser au joueur par dave au niveau d'après que s'il vaut le voir, il doit se disputer avec sarah
+
+	REFAIRE LES HIGHLIGHT (depuis l'ajout du sick walking)
+
+	lors d'un gender swap, penser à :
+		- adaptation piranha (pas la peine ?)
+		- voix !!
+		- dialogues (vérifier lvl003 + faire lvl003-X)
+		- fichier visuel, évidemment (à tester)
+		- les animations (à tester)
 
 	lvl003-x :
 		- attention incohérence : pourquoi, lors de mole, passer de rr003-XY à rr005 quand on a fini le niveau ?
@@ -72,14 +81,12 @@
 		- à faire :
 			- genderswap blast-X (tester le dialogue dans le commisariat)
 			- créer counter et deeds
-			- variante psycho + le dialogue du début pourrait être un genre de "c'est un labyrinthe, il va falloir que je me débrouille comme je peux"
 			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
 			rr005 : 
 				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? vomi dessus ? tué ?)
 				- sauvegardé, à utiliser : geode
 	
 	dave :
-	- devraity informer le joueur que 'il en a marre de sarah, il peut se faire accomapgner par delta. Il suffit de se disputer avec elle dans le tout premier niveau.
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
 	- dans les dave lvl, il pourrait éventuellement courrir lorsque le joueur fait une speedrun
 	- lorsqu'on lance le jeu pour la 1ère fois, Dave doit prévenir que le jeu sauvegarde tout seul
@@ -285,6 +292,8 @@
 		- Julomeo = Roméo / Juliette
 		- Nolancy = Nancy / Nolan
 		- (Jamessy)
+	lvl003-X :
+		- Blast-X
 	lvl005_drunk :
 		- (Miaka)
 

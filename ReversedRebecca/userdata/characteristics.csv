@@ -26,6 +26,6 @@ MicrochipMaxLvl=CYAN
 MicrochipStartLvl=NULL
 MicrochipCriticalChance=10%
 
-ShovelMaxLvl=ORANGE
+ShovelMaxLvl=RED
 ShovelStartLvl=CYAN
 ShovelCriticalChance=10%
