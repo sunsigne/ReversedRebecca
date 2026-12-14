@@ -66,8 +66,6 @@
 	ws003 :
 		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix -> rajouter le choix blast-X, et préciser au joueur par dave au niveau d'après que s'il vaut le voir, il doit se disputer avec sarah
 
-	REFAIRE LES HIGHLIGHT (depuis l'ajout du sick walking)
-
 	lors d'un gender swap, penser à :
 		- adaptation piranha (pas la peine ?)
 		- voix !!
