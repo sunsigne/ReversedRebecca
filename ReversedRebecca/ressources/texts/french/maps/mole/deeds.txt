@@ -1,0 +1,9 @@
+///// GOOD /////
+
+GOOD_INTENTION = 1 % bonne intention
+CLEAN_THE_POOP_BUCKET = 6 % nettoyer le seau (vraiment ?)
+
+///// BAD /////
+
+PUKE_ON_A_DAWG = 1 % vomir sur un mec
+MAKE_A_BED_DISGUSTING = 9 % dégueulasser un lit

@@ -48,6 +48,8 @@ TerminatedTitle = EXTERMINATION !
 TerminatedText = Mort definitive sur un terminator
 InvisibleWallTitle = Pas de mur invisible ?
 InvisibleWallText = Redecouvrir la gravite...
+PoopBucketTitle = ... Pourquoi ?
+PoopBucketText = Vider le seau sur le lit...
 
 ///// ORANGE /////
 

@@ -14,10 +14,37 @@ player = LEFT = excited = Waouh ! Ça brille !
 player = keep = laugh = Ça ira, je me sens en pleine forme !
 
 
-% POOP_BUCKET
-player = LEFT = sad = Vu l'odeur… Je préfère ne pas rester@trop longtemps à côté de ce sceau…
+% REST_UP_NOPE
+player = DOWN = you_silly = Bien sûr ! Tous les jours…
 
 
 % MUSH_ROOM
 player = UP = laugh = Ho ! J'ai compris ! C'est la "mush room".
 player = DOWN = you_silly = Ce jeu de mot est intraduisible en français.
+
+
+% POOP_BUCKET
+player = object = despair = … Je préfère ne pas décrire ce qu'il y a dedans…
+
+
+
+
+
+
+
+% CLEAN_BUCKET
+player = object = pain = Rien que d'y penser, ça me dégoute !
+player = DOWN = worry = C'est… L'intention qui compte, non ?
+
+
+% CLEAN_BUCKET_AGAIN
+player = DOWN = sad_var = On va faire un marché : tu sors de ta chaise@et tu va nettoyer tes toilettes.
+player = DOWN = sad_var = Quand ça sera fait, je nettoierai le seau.
+
+
+% CLEAN_BUCKET_LIE
+player = DOWN = angry_var2 = Tu crois que je n'ai aucune notion du temps ?@Tu as nettoyé tes chiottes en 3 secondes ?
+
+
+% CLEAN_BUCKET_LAST
+player = object = sad_var = Bon, j'imagine que je n'ai pas vraiment le choix…

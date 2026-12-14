@@ -7,6 +7,8 @@ TAKE_A_DIP = Key2 % se baigner
 ///// DOWNER /////
 
 REST_UP = Key2 % se reposer
+CLEAN_THE_BUCKET = Key2 % nettoyer le seau
+DUMP_THE_BUCKET_ON_THE_BED = Key3 % vider le seau sur le lit
 
 ///// DOWNEST /////
 

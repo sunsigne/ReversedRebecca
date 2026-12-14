@@ -68,7 +68,10 @@
 
 	lvl003-x :
 		- à faire :
-			- créer deeds
+			- créer deeds :
+				- bon : 
+					- bonne intention
+					- nettoyer un seau
 			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
 			rr005 : 
 				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? vomi dessus ? tué ?)
@@ -182,6 +185,10 @@
 	////////// LVL003-X ////////////
 
 	note : la géode a été ramassée. Elle peut servir dans le futur.
+
+	karma :
+	- l'angelic, nettoyer le seau
+	- le sadique, renverser le seau sur le lit
 
 	////////// RR005 ////////////
 	

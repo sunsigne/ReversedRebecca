@@ -1,0 +1,3 @@
+///// BAD /////
+
+PUKE_ON_A_DAWG = 1 % vomir sur une meuf
