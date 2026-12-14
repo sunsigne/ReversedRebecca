@@ -69,12 +69,10 @@
 	lors d'un gender swap, penser à :
 		- adaptation piranha (pas la peine ?)
 		- voix !!
-		- dialogues (vérifier lvl003 + faire lvl003-X)
 		- fichier visuel, évidemment (à tester)
 		- les animations (à tester)
 
 	lvl003-x :
-		- attention incohérence : pourquoi, lors de mole, passer de rr003-XY à rr005 quand on a fini le niveau ?
 		- à retirer : le message 'botter le cul' quand le boss est déjà battu
 		- à faire :
 			- genderswap blast-X (tester le dialogue dans le commisariat)

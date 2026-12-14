@@ -1,7 +1,7 @@
 
 KARMA=-1
 
-MaxHp=4
+MaxHp=2
 
 
 BombingDoor=FALSE
@@ -18,7 +18,7 @@ CowboyMaxLvl=RED
 CowboyStartLvl=RED
 CowboyCriticalChance=0%
 
-KeyMaxLvl=YELLOW
+KeyMaxLvl=CYAN
 KeyStartLvl=NULL
 KeyCriticalChance=10%
 
@@ -26,6 +26,6 @@ MicrochipMaxLvl=CYAN
 MicrochipStartLvl=NULL
 MicrochipCriticalChance=10%
 
-ShovelMaxLvl=RED
+ShovelMaxLvl=CYAN
 ShovelStartLvl=CYAN
 ShovelCriticalChance=10%
