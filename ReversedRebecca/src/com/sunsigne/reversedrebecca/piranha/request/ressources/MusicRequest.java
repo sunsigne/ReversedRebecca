@@ -8,6 +8,7 @@ import com.sunsigne.reversedrebecca.piranha.request.Request;
 import com.sunsigne.reversedrebecca.piranha.request.RequestList;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
+import com.sunsigne.reversedrebecca.system.PausePreventer;
 
 public class MusicRequest implements Request {
 
@@ -43,8 +44,11 @@ public class MusicRequest implements Request {
 
 		GenericListener generic;
 
-		if (target.equalsIgnoreCase("null"))
+		if (target.equalsIgnoreCase("null")) {
 			generic = () -> new SoundTask().stopMusic(getTransition());
+			PausePreventer.state = null;
+		}
+
 		else
 			generic = () -> new SoundTask().playMusic(target.toLowerCase(), getTransition(), true);
 
@@ -62,17 +66,17 @@ public class MusicRequest implements Request {
 		return new ConditionalListener() {
 
 			boolean flag;
-			
+
 			@Override
 			public boolean canDoAction() {
 				boolean noMenu = LAYER.MENU.getHandler().getList().isEmpty();
 				boolean noLoading = LAYER.LOADING.getHandler().getList().isEmpty();
-				
-				if(noMenu && noLoading)
-					new GameTimer(1, true, () -> flag =true);
+
+				if (noMenu && noLoading)
+					new GameTimer(1, true, () -> flag = true);
 				else
 					flag = false;
-				
+
 				return flag;
 			}
 

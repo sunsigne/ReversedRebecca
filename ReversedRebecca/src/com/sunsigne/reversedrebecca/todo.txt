@@ -67,10 +67,12 @@
 		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix -> rajouter le choix blast-X, et préciser au joueur par dave au niveau d'après que s'il vaut le voir, il doit se disputer avec sarah
 
 	lvl003-x :
-		- à retirer : le message 'botter le cul' quand le boss est déjà battu
 		- à faire :
-			- genderswap blast-X (tester le dialogue dans le commisariat)
-			- créer counter et deeds
+			- créer counter et deeds :
+				- trous creusés
+				- bombe boufées
+				- champignon vomi
+
 			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
 			rr005 : 
 				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? vomi dessus ? tué ?)
