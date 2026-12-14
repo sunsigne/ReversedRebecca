@@ -68,11 +68,7 @@
 
 	lvl003-x :
 		- à faire :
-			- créer counter et deeds :
-				- trous creusés
-				- bombe boufées
-				- champignon vomi
-
+			- créer deeds
 			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
 			rr005 : 
 				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? vomi dessus ? tué ?)

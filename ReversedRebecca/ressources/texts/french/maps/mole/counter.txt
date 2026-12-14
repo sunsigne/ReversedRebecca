@@ -1,0 +1,3 @@
+HOLES_DUG = trous creusés
+BOMBES_EATEN = bombes bouffées
+SHROOM_PUKED = champignon vomi

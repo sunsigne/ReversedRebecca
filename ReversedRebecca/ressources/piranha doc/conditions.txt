@@ -113,6 +113,23 @@ ATTENTION ! Une Instruction comportant ce Type de Condition sera déclenché à 
 ATTENTION ! Le Type de Condition PUSHED ne permet pas d'utiliser les mots PLAYER et OBJECT pour faire référence respectivement au joueur et à l'objet actuel.
 
 
+
+////// HURT //////
+
+
+Le Type de Condition HURT est vérifié à chaque fois que l'objet, dont le nom (voir « NAME » dans la partie « Requêtes state ») correspondant à la Valeur, est blessé.
+
+Exemple :
+HURT -> REBECCA = "Requête"
+
+"Requête" sera appelé lorsque « Rebecca » est blessé.
+
+ATTENTION ! Une Instruction comportant ce Type de Condition sera déclenché à chaque blessure de l'objet ! Soyez précis lors de son utilisation, par exemple en l'encadrant de conditions supplémentaires (voir la partie « Écriture Conditionnelle »).
+
+ATTENTION ! Le Type de Condition HURT ne permet pas d'utiliser les mots PLAYER et OBJECT pour faire référence respectivement au joueur et à l'objet actuel.
+
+
+
 ////// TALKED //////
 
 Le Type de Condition TALKED est vérifié lorsqu'un dialogue est terminé.
