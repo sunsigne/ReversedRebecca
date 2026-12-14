@@ -2,6 +2,7 @@ package com.sunsigne.reversedrebecca.object.piranha.living.characteristics;
 
 import com.sunsigne.reversedrebecca.object.characteristics.LayerSendable;
 import com.sunsigne.reversedrebecca.pattern.GameTimer;
+import com.sunsigne.reversedrebecca.piranha.condition.global.HurtCondition;
 
 public interface Health extends Feeling, LayerSendable {
 
@@ -57,6 +58,7 @@ public interface Health extends Feeling, LayerSendable {
 		setHp(getHp() - amount);
 		setRecovering(true);
 		new GameTimer(30, () -> setRecovering(false));
+		new HurtCondition().registerValue(this);
 	}
 
 	////////// DEATH ////////////
