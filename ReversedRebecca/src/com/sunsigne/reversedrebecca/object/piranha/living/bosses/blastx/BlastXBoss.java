@@ -1,5 +1,7 @@
 package com.sunsigne.reversedrebecca.object.piranha.living.bosses.blastx;
 
+import com.sunsigne.reversedrebecca.object.piranha.living.LivingOption;
+import com.sunsigne.reversedrebecca.object.piranha.living.LivingOption.LIVING_TYPE;
 import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossObject;
 import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossPattern;
 import com.sunsigne.reversedrebecca.object.piranha.living.bosses.BossRestPattern;
@@ -14,7 +16,7 @@ import com.sunsigne.reversedrebecca.system.DifficultyOption.GAME_DIFFICULTY;
 public class BlastXBoss extends BossObject {
 
 	public BlastXBoss(int x, int y) {
-		super("blast-x", x, y);
+		super("blast-x" + (LivingOption.getType() == LIVING_TYPE.FEMALE ? "_x" : ""), x, y);
 	}
 
 	////////// STATE ////////////
@@ -70,12 +72,13 @@ public class BlastXBoss extends BossObject {
 		}
 
 		BossPattern thirdPattern = null;
-		
+
 		// triple pattern case
 		if (getEvolution() > 1 && DifficultyOption.getDifficulty() == GAME_DIFFICULTY.HARD) {
 			do {
 				thirdPattern = getRandomPattern();
-			} while (thirdPattern.getClass() == pattern.getClass() || thirdPattern.getClass() == secondPattern.getClass());
+			} while (thirdPattern.getClass() == pattern.getClass()
+					|| thirdPattern.getClass() == secondPattern.getClass());
 			BossPattern finalThirdPattern = thirdPattern;
 			finalThirdPattern.setActionWhenFinished(null);
 			new GameTimer(delay, () -> handler.addObject(finalThirdPattern));

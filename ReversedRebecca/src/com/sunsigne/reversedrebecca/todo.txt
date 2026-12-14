@@ -66,12 +66,6 @@
 	ws003 :
 		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix -> rajouter le choix blast-X, et préciser au joueur par dave au niveau d'après que s'il vaut le voir, il doit se disputer avec sarah
 
-	lors d'un gender swap, penser à :
-		- adaptation piranha (pas la peine ?)
-		- voix !!
-		- fichier visuel, évidemment (à tester)
-		- les animations (à tester)
-
 	lvl003-x :
 		- à retirer : le message 'botter le cul' quand le boss est déjà battu
 		- à faire :
