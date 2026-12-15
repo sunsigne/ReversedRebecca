@@ -55,7 +55,7 @@ public class DemoObject extends GameObject implements TickFree {
 		String[] data = new FileTask().read(userData, file).split(System.getProperty("line.separator"));
 
 		for (String tempDatum : data) {
-			if (tempDatum.equalsIgnoreCase(parameter))
+			if (tempDatum.contains(parameter))
 				return yes;
 		}
 

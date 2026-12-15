@@ -88,12 +88,9 @@ public class DemoScreen extends SubMenuScreen {
 			text[1] = text[1].concat(translate("Demo" + "DestinyDream"));
 			break;
 		case 5:
-			text[1] = text[1].concat(translate("Demo" + "NewBestFriend"));
-			break;
-		case 6:
 			text[1] = text[1].concat(translate("Demo" + "Psychopath"));
 			break;
-		case 7:
+		case 6:
 			text[1] = text[1].concat(translate("Demo" + "ForeverAndEver"));
 			break;
 		default:
@@ -109,7 +106,6 @@ public class DemoScreen extends SubMenuScreen {
 
 		boolean forever = false;
 		boolean psychopath = false;
-		boolean bestie = false;
 		boolean dream = false;
 		boolean doublee = false;
 		boolean hot = false;
@@ -120,23 +116,19 @@ public class DemoScreen extends SubMenuScreen {
 				forever = true;
 			if (tempDatum.equalsIgnoreCase("PSYCHOPATH*SHOOTOUT"))
 				psychopath = true;
-			if (tempDatum.equalsIgnoreCase("POLICE_STATION*DELTA"))
-				bestie = true;
 			if (tempDatum.equalsIgnoreCase("REBECCA*HAS_BEEN_DRUNK"))
 				dream = true;
 			if (tempDatum.equalsIgnoreCase("STEPHAN*MET"))
 				doublee = true;
 			if (tempDatum.equalsIgnoreCase("NANCY*SLEPT_WITH_REBECCA"))
 				hot = true;
-			if (tempDatum.equalsIgnoreCase("ANTAGONIST*DOUBLE-Y"))
+			if (tempDatum.contains("ANTAGONIST"))
 				killer = true;
 		}
 
 		if (forever)
-			return 7;
-		if (psychopath)
 			return 6;
-		if (bestie)
+		if (psychopath)
 			return 5;
 		if (dream)
 			return 4;
@@ -156,20 +148,20 @@ public class DemoScreen extends SubMenuScreen {
 		boolean female = LivingOption.getType() == LIVING_TYPE.FEMALE;
 		boolean male = LivingOption.getType() == LIVING_TYPE.MALE;
 
-		// String blast = female ? "blast-x_x" : "blast-x";
+		String blast = female ? "blast-x_x" : "blast-x";
 		String alexia = male ? "alexia_alexis" : "alexia_alicia";
 		String nolancy = male ? "nolancy_nolan" : "nolancy_nancy";
 		String marichel = male ? "marichel_michel" : "marichel_marie";
 		String dougly = female ? "dougly_dolly" : "dougly_doug";
-
-		// load loadDemo(blast, 0, 0, "Met", "ANTAGONIST*BLAST-X", "GetPukedOn", "BLAST-X*GET_PUKED_ON", "Killed", "PSYCHOPATH*BLAST-X_KILLED*);
-		loadDemo("sarah", 0, 0, "Sequester", "PSYCHOPATH*SARAH_SEQUESTRATION");
-		loadDemo("camille", 1, 0, "AboutToKillYou", "ANTAGONIST*DOUBLE-Y");
-		loadDemo("delta", 2, 0, "Princess", "STEPHAN*MET", "Killed", "PSYCHOPATH*DELTA_KILLED");
-		loadDemo(alexia, 0, 1, "Abandoned", "ALICIA*NOBODY_FREED_HER", "Killed", "PSYCHOPATH*ALICIA_KILLED");
-		loadDemo(marichel, 1, 1, "Dated", "MARIE*START_DATING");
-		loadDemo(dougly, 2, 1, "Met", "DOUG*MET", "Dated", "PSYCHOPATH*SHOOTOUT", "HelpedToKill",
+		
+		loadDemo("camille", 0, 0, "AboutToKillYou", "ANTAGONIST");
+		loadDemo("delta", 1, 0, "Princess", "STEPHAN*MET", "Killed", "PSYCHOPATH*DELTA_KILLED");
+		loadDemo(alexia, 2, 0, "Abandoned", "ALICIA*NOBODY_FREED_HER", "Killed", "PSYCHOPATH*ALICIA_KILLED");
+		loadDemo(marichel, 0, 1, "Dated", "MARIE*START_DATING");
+		loadDemo(dougly, 1, 1, "Met", "DOUG*MET", "Dated", "PSYCHOPATH*SHOOTOUT", "HelpedToKill",
 				"PSYCHOPATH*SHOOTOUT");
+		loadDemo(blast, 2, 1, "Met", "ANTAGONIST*BLAST-X", "GetPukedOn", "BLAST-X*GET_PUKED_ON", "Killed",
+				"PSYCHOPATH*BLAST-X_KILLED");
 		loadDemo("nathan", 0, 2, "Met", "ANTAGONIST*DOUBLE-Y", "BeatenUp", "NATHAN*BEATEN_UP", "HelpedToKill",
 				"NATHAN*POISONED_HIS_COLLEAGUE");
 		loadDemo(nolancy, 1, 2, "Met", "ANTAGONIST*DOUBLE-Y", "Dated", "NANCY*KISSED", "SleptWith",
