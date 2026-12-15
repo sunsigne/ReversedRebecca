@@ -1,0 +1,9 @@
+///// GOOD /////
+
+GOOD_INTENTION = 1 % good intention
+CLEAN_THE_POOP_BUCKET = 5 % clean the poop bucket
+
+///// BAD /////
+
+PUKE_ON_A_DAWG = 1 % puke on a dawg
+MAKE_A_BED_DISGUSTING = 9 % make a bed disgusting

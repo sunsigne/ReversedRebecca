@@ -1,0 +1,10 @@
+% HERE_WE_ARE
+object = player = happy = Here we are. This is where Blast-X is hiding out.
+player = object = laugh = Awesome! I love caves!
+object = player = smile = So I hear… I even brought you a little something@for the occasion.
+
+
+% GOODBYE
+object = player = happy_var = Well, have fun in there. See you tomorrow.
+player = object = happy = Are you sure you don't want to come along?
+object = player = wink = You know that urban structures are more my thing.@See ya, sis'.

@@ -1,0 +1,3 @@
+HOLES_DUG = holes dug
+BOMBS_EATEN = bombs eaten
+SHROOM_PUKED = shroom puked

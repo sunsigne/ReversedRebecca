@@ -67,15 +67,9 @@
 		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix -> rajouter le choix blast-X, et préciser au joueur par dave au niveau d'après que s'il vaut le voir, il doit se disputer avec sarah
 
 	lvl003-x :
-		- à faire :
-			- créer deeds :
-				- bon : 
-					- bonne intention
-					- nettoyer un seau
-			- traduction anglais + lit en pail à traduire "exit" en "get up" comme dans RR000
-			rr005 : 
-				- sur l'écran de fin de démo, rajouter blast-x (rencontré ? vomi dessus ? tué ?)
-				- sauvegardé, à utiliser : geode
+		rr005 : 
+			- sur l'écran de fin de démo, rajouter blast-x (rencontré ? vomi dessus ? tué ?)
+			- sauvegardé, à utiliser : geode
 	
 	dave :
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
@@ -187,7 +181,7 @@
 	note : la géode a été ramassée. Elle peut servir dans le futur.
 
 	karma :
-	- l'angelic, nettoyer le seau
+	- l'angelic, nettoyer le seau sans vomir sur le mec
 	- le sadique, renverser le seau sur le lit
 
 	////////// RR005 ////////////

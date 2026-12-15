@@ -1,7 +1,7 @@
 ///// GOOD /////
 
 GOOD_INTENTION = 1 % bonne intention
-CLEAN_THE_POOP_BUCKET = 6 % nettoyer le seau (vraiment ?)
+CLEAN_THE_POOP_BUCKET = 5 % nettoyer le seau à caca
 
 ///// BAD /////
 

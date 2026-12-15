@@ -1,0 +1,45 @@
+% LEAVING
+player = DOWN = laugh = And leave without exploring this cave?@Not a chance!
+
+
+% TAKE_A_DIP
+player = DOWN = angry_var2 = There. Is. No. Way.
+
+
+% GEODE_ROOM
+player = LEFT = excited = Wow! It's all shiny!
+
+
+% REST_UP
+player = keep = laugh = I'm good, I'm feeling great!
+
+
+% REST_UP_NOPE
+player = DOWN = you_silly = Sure! Every single day…
+
+
+% MUSH_ROOM
+player = UP = laugh = Oh! I get it! This is the "mush room."
+
+
+
+% POOP_BUCKET
+player = object = despair = … I'd rather not describe what's in it…
+
+
+% CLEAN_BUCKET
+player = object = pain = Just thinking about it makes me sick!
+player = DOWN = worry = It's the thought that counts, right?
+
+
+% CLEAN_BUCKET_AGAIN
+player = DOWN = sad = Let's make a deal: get out of your chair@and go clean your toilet.
+player = DOWN = sad = Once that's done, I'll clean the bucket.
+
+
+% CLEAN_BUCKET_LIE
+player = DOWN = angry_var2 = Do you think I have no sense of time?@You cleaned your toilet in 3 seconds?
+
+
+% CLEAN_BUCKET_LAST
+player = object = sad_var = Well, I guess I don't really have a choice…

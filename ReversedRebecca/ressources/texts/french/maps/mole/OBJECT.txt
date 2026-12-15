@@ -27,19 +27,14 @@ player = DOWN = you_silly = Ce jeu de mot est intraduisible en français.
 player = object = despair = … Je préfère ne pas décrire ce qu'il y a dedans…
 
 
-
-
-
-
-
 % CLEAN_BUCKET
 player = object = pain = Rien que d'y penser, ça me dégoute !
-player = DOWN = worry = C'est… L'intention qui compte, non ?
+player = DOWN = worry = C'est l'intention qui compte, non ?
 
 
 % CLEAN_BUCKET_AGAIN
-player = DOWN = sad_var = On va faire un marché : tu sors de ta chaise@et tu va nettoyer tes toilettes.
-player = DOWN = sad_var = Quand ça sera fait, je nettoierai le seau.
+player = DOWN = sad = On va faire un marché : tu sors de ta chaise@et tu va nettoyer tes toilettes.
+player = DOWN = sad = Quand ça sera fait, je nettoierai le seau.
 
 
 % CLEAN_BUCKET_LIE

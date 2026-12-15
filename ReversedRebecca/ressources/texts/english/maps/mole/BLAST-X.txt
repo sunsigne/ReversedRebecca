@@ -1,0 +1,40 @@
+% TAUNT
+object = LEFT = happy = Well, well, I was wondering where all that noise@in my tunnels was coming from.
+player = RIGHT = determined = You must be Blast-X.@I've got a question or two for you.
+object = LEFT = happy = I've got a better idea… I've got some new toys@to test out, you can be my guinea pig!
+player = RIGHT = no_sens_var = Excuse me?
+
+
+% REBECCA_INTOXICATED
+object = LEFT = happy = Well, well, I was wondering where all that noise@in my tunnels was coming from.
+object = LEFT = worry = Wait a second… am I dreaming, or…@Are you intoxicated?
+player = RIGHT = drunk = I ate some mushrooms.@I figured it would make the fight easier…
+object = LEFT = happy = For me? Definitely!
+
+
+% WELL_PLAYED
+object = DOWN = happy = Nice one, yo. You’re a clever little thing.@I can no longer attack you from here.
+player = RIGHT = determined = So, now you'll answer my questions.
+player = RIGHT = angry = Where is Vladimir, and what does he plan@to do with the blueprints he stole?
+object = DOWN = happy = What a question… He's going to use them to@build a helmet, and then use it on himself.
+
+
+% PUKED
+object = DOWN = worry = You putrid shitty pig!@You puked all over me!
+player = RIGHT = angry = Where is Vladimir, and what does he plan to do@with the blueprints he stole?
+object = DOWN = worry = You freak…
+player = RIGHT = angry = Want me to do it again? Answer me!
+object = DOWN = worry = Okay, okay… He's going to use it to build@a helmet, and then use it on himself.
+
+
+% WELL_PLAYED_NEXT
+player = RIGHT = surprised = He won't do that… He CANNOT do that!
+object = DOWN = happy = Like I told you, four-eyes.@Got a problem with that?
+player = RIGHT = surprised = But it's unstable technology!@His brain will fry! He'll kill himself!
+object = DOWN = worry = You're exaggerating… You're lying.
+player = RIGHT = unhappy_var = Believe me, I wish I were.
+player = DOWN = sad = I have to warn Erika. She'll know what to do…
+
+
+% HOW_DO_I_GET_OUT
+player = DOWN = no_sens_var = … And… How do I get out?

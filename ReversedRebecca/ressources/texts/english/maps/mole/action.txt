@@ -1,0 +1,16 @@
+///// WORLD /////
+
+///// DOWN /////
+
+TAKE_A_DIP = Key2 % take a dip
+
+///// DOWNER /////
+
+REST_UP = Key2 % rest up
+EXIT = Key1 % get up
+CLEAN_THE_BUCKET = Key2 % clean the bucket
+DUMP_THE_BUCKET_ON_THE_BED = Key3 % dump the bucket on the bed
+
+///// DOWNEST /////
+
+FILL_UP = Key2 % fill up
