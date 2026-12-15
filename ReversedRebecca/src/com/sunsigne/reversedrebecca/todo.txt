@@ -96,13 +96,11 @@
 
 	////////// EXPERIENCE UTILISATEUR ////////////
 
-	console et computer pas encore daltonien
 	mettre à jour les metadata des musiques (woman of steel par exemple, n'a pas le bon titre)
-	10h - faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux
-	LifeAndDeathLaw -> changer l'écran de game over en HARD pour remplacer le calin de Rebecca sarah par sarah qui pleure devant une pierre tombale
+	10h - faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux	
 	succès : (hidden=true) débloquer le niveau test sur l'écran titre + mettres à jours les succès
 	réorganiser le dossier "$working"
-	mettre à jour les succès (réorganiser, supprimer ceux en trop, etc.) + vérifier si pssobielde mettre succès sur démo
+	mettre à jour les succès (réorganiser, supprimer ceux en trop, etc.) + vérifier si possible mettre succès sur démo
 	
 	note : puzzle : cliquer = impact
 

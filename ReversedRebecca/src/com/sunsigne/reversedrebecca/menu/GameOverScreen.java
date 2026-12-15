@@ -88,10 +88,14 @@ public class GameOverScreen implements Updatable, PhysicFree, GamepadEvent {
 
 	private void loadImages() {
 		String path = "textures/menu/";
+		String game_over = "game_over";
 
-		boolean isGothicSettings = RebeccaDesign.getType() == DESIGN_TYPE.GOTHIC;
-		String gothic = isGothicSettings ? "_gothic" : "";
-		image = new ImageTask().loadImage(path + "game_over" + gothic);
+		if (DifficultyOption.getDifficulty() == GAME_DIFFICULTY.HARD)
+			game_over = game_over.concat("_hard");
+		else if (RebeccaDesign.getType() == DESIGN_TYPE.GOTHIC)
+			game_over = game_over.concat("_gothic");
+
+		image = new ImageTask().loadImage(path + game_over);
 	}
 
 	////////// RENDER ////////////
