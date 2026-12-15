@@ -1,3 +1,11 @@
+% BLAST-X
+dave = DOWN = camera = Do you feel like you didn't have a choice?
+dave = DOWN = camera = You wanted to meet Blast-X, but the game@decided to send you to Double-Y instead.
+dave = DOWN = camera = That's how consequences work: by fact,@it was already too late to make that choice.
+dave = DOWN = camera = But if you really want to meet Blast-X, you can.@Just in a different reality, though.
+dave = DOWN = camera = All you have to do is have a major argument with@Sarah, so she won't go to the police with you.
+
+
 % YY
 dave = DOWN = camera = At ​​Novatech, you chose the scenario yourself.
 dave = DOWN = camera = At ​​the police station, whether or not you were@carrying a bomb made the difference.

@@ -1,1 +1,8 @@
+///// SAVES /////
+
+// short range
+ERASE = ANTAGONIST*FORCED_DOUBLE-Y
+
+///// DAVE /////
+
 NPC-01 = Dave

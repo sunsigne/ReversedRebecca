@@ -26,6 +26,12 @@
 	)
 	
 	////////// BUG ////////////
+
+	////////// EN COURS ////////////
+	
+	patreon :
+		musique : bourré, erika, blast-X, madman
+		prochain dessin en décembre
 	
 	bug :		
 		- plus on monte les étage de la tour, plus ça lag (à tester avec les 2 modif sur groundrendering et handler sur un ordinateur lent)
@@ -33,12 +39,6 @@
 		
 	changer le lien "signaler un bug" pour le discord
 		
-	////////// EN COURS ////////////
-	
-	patreon :
-		musique : bourré, erika, blast-X, madman
-		prochain dessin en décembre
-
 	lvl002 :
 		- finir sarah :
 			- si on abandonne Sarah au commisariat, on retourne forcement chez soi. Quel est la suite, puisqu'on a les documents ?
@@ -63,9 +63,6 @@
 			- version delta
 		- vérifier la présence de pancake dans la poubelle pour les niveaux rr : rr002_home ? rr003 (après home ET sans home), etc.
 
-	ws003 :
-		- le choix "double-Y" n'a plus de sens, dans la mesure où il est le seul choix -> rajouter le choix blast-X, et préciser au joueur par dave au niveau d'après que s'il vaut le voir, il doit se disputer avec sarah
-
 	dave :
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
 	- dans les dave lvl, il pourrait éventuellement courrir lorsque le joueur fait une speedrun
@@ -77,6 +74,7 @@
 
 	bonus :
 	- BD (+ relier au hard reset)
+	- vérifier pixel art (il y a écrit "finir le jeu" vers la fin. Ca ne devrait pas plutot être "finir la démo" ?)
 
 	retirer le panneau "coming soon" ?
 	

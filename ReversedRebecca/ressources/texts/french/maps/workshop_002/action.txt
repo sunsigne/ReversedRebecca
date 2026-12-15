@@ -1,4 +1,5 @@
 DOUBLE-Y = Key1 % Double-Y
+BLAST-X = Key2 % Blast-X
 DOUBLE-Y_QUESTION = Key1 % Double-Y ?
 ISABELLE = Key1 % Isabelle ?
 ASK_FOR_ADVICE = Key1 % demander conseil (gadget)

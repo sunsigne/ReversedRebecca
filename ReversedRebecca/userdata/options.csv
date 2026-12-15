@@ -1,9 +1,9 @@
-Language=french
+Language=english
 Camera=dynamic
 Shake=on
 Inventory=visible
 Texts=large
-Difficulty=hard
+Difficulty=normal
 
 /////BONUS/////
 

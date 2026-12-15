@@ -11,6 +11,11 @@ sarah = player = wink = Parfait ! On sait où aller dans ce cas !@Mais avant, le
 player = object = laugh = Mais avant, le gadget !
 
 
+% BLAST-X
+player = object = worry = J'ai bien vu ce nom dans le dossier, mais…@Je n'ai pas lu cette partie.
+player = object = happy_var = Par contre, j'ai identifié l'adresse d'un certain@Double-Y.
+
+
 % I_M_STUCK
 sarah = player = surprised = Vraiment ? Avec un puzzle aussi simple ?
 player = object = no_sens = J'avoue…
