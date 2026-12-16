@@ -23,6 +23,12 @@ object = player = happy = Il y a Brandis, à côté de toi. Il y a ce militaire,
 object = player = wink = Sinon, il y a moi. Tu peux m'aider directement.@Techniquement, je suis aussi un gobelin.
 
 
+% WHO_SHOULD_I_HELP_GOBELIN_HERE_WITH_DELTA
+object = player = snooty = Voyons voir…
+object = player = happy = Il y a Brandis, à côté de toi. Il y a ce type,@vers l'entrée…
+object = player = wink = Sinon, il y a moi. Tu peux m'aider directement.@Techniquement, je suis aussi un gobelin.
+
+
 % AKARA_DOESN_T_WANT_HELP
 object = player = unhappy = Pourquoi toutes ces questions à son sujet ?
 player = object = happy_var = Je suis curieuse, c'est tout.@Qui est-elle, tout ça…

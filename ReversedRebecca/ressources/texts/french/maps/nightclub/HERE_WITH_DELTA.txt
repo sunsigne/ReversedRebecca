@@ -1,0 +1,84 @@
+% WELCOME_CUTSCENE
+object = RIGHT = smile = Yo, Akaka ! Il y a de la place ce soir pour moi@et ma pote ?
+akara = LEFT = happy = Bien sûr, Delta. Tu seras d'ailleurs ravie@d'apprendre que Gamma est ici, ce soir.
+
+
+% WELCOME_CUTSCENE_NEXT
+object = RIGHT = surprised = C'est pas vrai ! Il est où ?
+akara = LEFT = happy = Sur la piste. Tu peux le rejoindre, ne t'en fais@pas pour les rangs.
+object = RIGHT = laugh = Merci, c'est super sympa.
+object = player = wink = À tout à l'heure, Rebecca. Je n'ai pas vu@mon frère depuis une éternité !
+
+
+% RANK
+player = DOWN = no_sens = C'est quoi cette histoire de rangs ?
+akara = UP = happy = Ceci est un bar à thème, Rebecca.@Donovan, derrière le bar, vous expliquera.
+player = DOWN = no_sens = Heu… Ok.
+
+
+% NAME
+player = DOWN = no_sens = (Une seconde… Je n'ai pas donné mon prénom…@Comment elle le connait ?)
+
+
+% HOW_DO_YOU_KNOW_MY_NAME
+akara = UP = happy = Pardonnez mon impolitesse.@C'est Donovan qui me l'a appris.
+
+
+% HOW_DO_YOU_KNOW_MY_NAME_NEXT
+player = DOWN = unhappy_var = (… Et lui, comment il connait mon nom ?)
+
+
+% DONOVAN_NAME
+object = player = happy = Bonsoir, Rebecca.@Je peux prendre ta commande ?
+player = object = worry = Je me demandais…@Comment connais-tu mon prénom ?
+object = player = happy = Excuse-moi. Je ne me suis pas présenté.@Je m'appelle Donovan, négociant en informations.
+object = player = wink = C'est mon métier d'être au courant des choses.@Alors, qu'est-ce que tu bois, ce soir ?
+
+
+% DONOVAN
+object = player = happy = Bonsoir, Rebecca.@Je peux prendre ta commande ?
+player = object = laugh = Tout le monde connait mon nom ?@Je suis si célèbre que ça ?
+object = player = happy = Excuse-moi. Je ne me suis pas présenté.@Je m'appelle Donovan, négociant en informations.
+object = player = wink = C'est mon métier d'être au courant des choses.@Alors, qu'est-ce que tu bois, ce soir ?
+
+
+% SOMETHING_STRONG
+player = keep = drunk = Olala… J'aurais peut-être dû y aller doucement.
+brandis = player = doubt = Ben alors, gamine ? On connait pas ses limites ?
+brandis = player = serious = Tiens, voilà une pilule pour retarder les effets@de l'alcool. Tu devrais te sentir mieux.
+player = keep = drunk = Heu… Non ?
+donovan = player = wink = Tu peux la prendre. Brandis est un ami de@longue date, il ne cherche pas à te droguer.
+brandis = player = happy = T'avais peur de ça ? Remarque, c'est logique.@Allez, avale.
+
+
+% SOMETHING_STRONG_NEXT
+player = object = surprised = Wow ! C'est incroyable ce truc !
+brandis = player = happy = Oui, mais c'est pas magique : ça retarde les@effets, mais ils reviennent après quelques heures.
+brandis = player = happy_var = Mais au moins, t'es malade que plus tard; au lieu@de passer une mauvaise soirée dans un coin.
+player = object = worry = Je vois… J'aurais dû faire attention…@Merci, en tout cas.
+brandis = player = happy = Pas de quoi, gamine.
+
+
+% DRANK
+object = player = happy = J'ai cru comprendre que tu voulais en savoir@plus sur les rangs ?
+object = player = wink = Alors voilà les règles : tu es actuellement@"gobelin de bar". Tu es limitée à cette salle.
+object = player = happy = Pour passer à côté, tu dois aider au moins deux@personnes du même grade que toi.
+object = player = wink = Si tu as des questions, je suis juste là.
+player = object = worry = J'en ai une… Pourquoi faire ? À quoi ça rime ?@Je gagne quelque chose en évoluant ?
+object = player = unhappy = Heu… Non, pas vraiment… Tu ne gagnes que@l'accès à d'autres parties du club.
+object = player = snooty = Mais tu es venue avec quelqu'un, non ? Tu n'as@qu'à te dire que de la rejoindre, c'est ton objectif.
+
+
+% CHEATING
+donovan = RIGHT = unhappy = Demi-tour, jeune fille. Tu n'as pas encore@le grade qu'il faut pour ça.
+
+
+% CHEATING_AGAIN
+donovan = RIGHT = unhappy = Ne me fait pas me répéter.@La troisième fois, c'est dehors.
+
+
+% CHEATING_AGAIN_NEXT
+delta = LEFT = worry = Rebecca, tu me fous la honte… Joue le jeu.
+player = RIGHT = angry = Mais enfin, c'est pas juste ! Toi tu es passée !
+delta = LEFT = wink = Parce que Donovan sait reconnaître une vraie@princesse quand il en voit une.
+delta = LEFT = laugh = Allez, ça ne te tuera pas de faire deux bonnes@actions. On se retrouve juste après.

@@ -68,3 +68,11 @@ DOWN = DOWN % bas
 WHAT_GOOD_OLD_TIME = Key3 % en souvenir ?
 TELL_HIM_EVERYTHING = Key1 % tout lui dire
 NOT_TELL_HIM = Key2 % ne pas lui dire
+
+
+///// WITH DELTA /////
+
+LET_GO = Key2 % (laisser tomber) aller voir Donovan
+NON_ALCOHOLIC_COCKTAIL = Key1 % cocktail sans alcool
+SOMETHING_LIGHT = Key2 % quelque chose de léger
+SOMETHING_STRONG = Key3 % quelque chose de fort
