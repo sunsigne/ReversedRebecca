@@ -54,7 +54,7 @@ brandis = player = happy = T'avais peur de ça ? Remarque, c'est logique.@Allez,
 % SOMETHING_STRONG_NEXT
 player = object = surprised = Wow ! C'est incroyable ce truc !
 brandis = player = happy = Oui, mais c'est pas magique : ça retarde les@effets, mais ils reviennent après quelques heures.
-brandis = player = happy_var = Mais au moins, t'es malade que plus tard; au lieu@de passer une mauvaise soirée dans un coin.
+brandis = player = happy_var = Mais au moins, t'es malade que plus tard ; au lieu@de passer une mauvaise soirée dans un coin.
 player = object = worry = Je vois… J'aurais dû faire attention…@Merci, en tout cas.
 brandis = player = happy = Pas de quoi, gamine.
 
@@ -69,6 +69,11 @@ object = player = unhappy = Heu… Non, pas vraiment… Tu ne gagnes que@l'accè
 object = player = snooty = Mais tu es venue avec quelqu'un, non ? Tu n'as@qu'à te dire que de la rejoindre, c'est ton objectif.
 
 
+% BRANDIS_NEED_HELP_AFTER_DRANK_SOMETHING_STRONG
+object = player = happy = Ça ira, merci ! Je t'aurais bien défié à un concours@de beuverie ; mais je pense que tu as assez bu.
+object = player = happy_var = Contente-toi de ne pas vomir partout,@et on sera quitte.
+
+
 % CHEATING
 donovan = RIGHT = unhappy = Demi-tour, jeune fille. Tu n'as pas encore@le grade qu'il faut pour ça.
 
@@ -79,6 +84,6 @@ donovan = RIGHT = unhappy = Ne me fait pas me répéter.@La troisième fois, c'e
 
 % CHEATING_AGAIN_NEXT
 delta = LEFT = worry = Rebecca, tu me fous la honte… Joue le jeu.
-player = RIGHT = angry = Mais enfin, c'est pas juste ! Toi tu es passée !
+player = RIGHT = angry = Mais enfin, c'est pas juste ! Toi, tu es passée !
 delta = LEFT = wink = Parce que Donovan sait reconnaître une vraie@princesse quand il en voit une.
 delta = LEFT = laugh = Allez, ça ne te tuera pas de faire deux bonnes@actions. On se retrouve juste après.

@@ -49,9 +49,12 @@
 		- le relier correctement au lvl002
 	 
 	lvl003 
-		- checkpoint fast start à adapter
-		- vérifier et finir gobelin
-		- vérifier rapidemment à la totue fin si je n'ai pas bousillé le lvl003 de base
+		- gobelin : 
+			- adapter autiste
+		- à partir d'ecuyer : 
+			- adapter donivan : 
+				- discours de bave
+				- discours de "qui dois-je aider ?"
 
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
