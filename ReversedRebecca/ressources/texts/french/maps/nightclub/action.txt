@@ -76,3 +76,6 @@ LET_GO = Key2 % (laisser tomber) aller voir Donovan
 NON_ALCOHOLIC_COCKTAIL = Key1 % cocktail sans alcool
 SOMETHING_LIGHT = Key2 % quelque chose de léger
 SOMETHING_STRONG = Key3 % quelque chose de fort
+YOU = Key1 % toi
+ME = Key2 % moi
+ARE_YOU_KIDDING_ME = Key3 % tu te moques de moi ?

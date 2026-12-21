@@ -53,8 +53,9 @@
 			- adapter autiste
 		- à partir d'ecuyer : 
 			- adapter donivan : 
-				- discours de bave
+				- discours de base
 				- discours de "qui dois-je aider ?"
+				- ajouter stephan
 
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)

@@ -87,3 +87,35 @@ delta = LEFT = worry = Rebecca, tu me fous la honte… Joue le jeu.
 player = RIGHT = angry = Mais enfin, c'est pas juste ! Toi, tu es passée !
 delta = LEFT = wink = Parce que Donovan sait reconnaître une vraie@princesse quand il en voit une.
 delta = LEFT = laugh = Allez, ça ne te tuera pas de faire deux bonnes@actions. On se retrouve juste après.
+
+
+% DONOVAN_HELP
+object = player = snooty = Pourquoi pas… Jouons un peu. Répond à cette@question, et je considèrerai que tu m'as aidé.
+object = player = wink = Petit conseil : prend des notes et calcule au@fur et à mesure, car je ne me répèterai pas.
+object = player = happy = Tu travailles dans mon bar et tu as servi trois@cocktails à 8€50, et deux shooters à 4€35.
+object = player = snooty = Quel est le montant total ?
+object = player = happy = Je plaisante, je n'ai pas fini. C'est l'happy hour,@donc les cocktails sont à -10 "0/0".
+object = player = snooty = N'oublis pas de prendre en compte le fait qu'on@est jeudi, donc c'est -20 "0/0".
+object = player = happy = Et il y a aussi une promotion : "un shooter@acheté, un shooter offert".
+object = player = snooty = Le total est donc de 24€75.@Ma question est : qui a vendu ces boissons ?
+
+
+% WHO_SOLD_YOU
+object = player = snooty = C'est faux. Mais ça ira. J'avais dit de répondre,@pas que la réponse devait être correcte.
+
+
+% WHO_SOLD_ME
+object = player = snooty = Pas mal, tu as été attentive on dirait.
+
+
+% ARE_YOU_KIDDING
+object = player = snooty = Bien sûr que oui. Alors ? Ta réponse ?
+player = object = wrong_with_you = Ma main dans ta gueule ?
+object = player = unhappy = J'imagine que je l'ai mérité.
+object = player = happy = Ta réponse est valide. J'avais dit de répondre,@pas que la réponse devait être correcte.
+object = player = wink = Et pour me faire pardonner de t'avoir taquiné,@je te nomme directement "écuyer des néons" !
+
+
+% WHO_SOLD_NEXT
+object = player = happy = Tu as maintenant officiellement accès à la salle@d'à côté, mais pas encore à la piste de dance.
+object = player = wink = Pour ça, il faut d'abords aider deux écuyers,@tu deviendras alors "prince de la piste".
