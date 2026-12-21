@@ -93,6 +93,12 @@ delta = LEFT = laugh = Allez, ça ne te tuera pas de faire deux bonnes@actions. 
 object = LEFT = crazy_unhappy = J'aimerais commander, mais je n'ose pas…@Tu pourrais aller me chercher quelque chose ?
 
 
+% AUTISM_HELP_SQUIRE
+object = RIGHT = crazy_unhappy = Tu ne gagneras rien à m'aider. Mon grade est@inférieur au tien.
+player = object = happy_var = Dis toujours.
+object = LEFT = crazy_unhappy = Heu… J'aimerais commander, mais je n'ose pas…@Tu pourrais aller me chercher quelque chose ?
+
+
 % AUTISM_NORMAL
 object = LEFT = crazy_happy = Merci. L'anxiété sociale, c'est pas facile…
 player = object = unhappy_var = Ho ? Mais, tu es en boite…
