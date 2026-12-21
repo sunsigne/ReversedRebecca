@@ -89,6 +89,24 @@ delta = LEFT = wink = Parce que Donovan sait reconnaître une vraie@princesse qu
 delta = LEFT = laugh = Allez, ça ne te tuera pas de faire deux bonnes@actions. On se retrouve juste après.
 
 
+% AUTISM_HELP
+object = LEFT = crazy_unhappy = J'aimerais commander, mais je n'ose pas…@Tu pourrais aller me chercher quelque chose ?
+
+
+% AUTISM_NORMAL
+object = LEFT = crazy_happy = Merci. L'anxiété sociale, c'est pas facile…
+player = object = unhappy_var = Ho ? Mais, tu es en boite…
+object = LEFT = crazy_happy = Je sais. Il faut bien que j'affronte mes démons.@Encore merci.
+
+
+% AUTISM_STRONG
+object = LEFT = crazy_mindblown = What the…
+
+
+% AUTISM_STRONG_NEXT
+player = object = happy_var = De rien.
+
+
 % DONOVAN_HELP
 object = player = snooty = Pourquoi pas… Jouons un peu. Répond à cette@question, et je considèrerai que tu m'as aidé.
 object = player = wink = Petit conseil : prend des notes et calcule au@fur et à mesure, car je ne me répèterai pas.

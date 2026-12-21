@@ -49,13 +49,14 @@
 		- le relier correctement au lvl002
 	 
 	lvl003 
-		- gobelin : 
-			- adapter autiste
 		- à partir d'ecuyer : 
+			- adapter autiste (retirer l'incohérence avec le affecting GOBELIN_HELPED)
 			- adapter donivan : 
 				- discours de base
 				- discours de "qui dois-je aider ?"
-				- ajouter stephan
+			- ajouter stephan
+		- karma :
+			- empoisonner un autiste
 
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)

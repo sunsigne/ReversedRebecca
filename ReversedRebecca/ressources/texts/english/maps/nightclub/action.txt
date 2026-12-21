@@ -73,6 +73,7 @@ NOT_TELL_HIM = Key2 % not tell him
 ///// WITH DELTA /////
 
 LET_GO = Key2 % (let go) go see Donovan
+I_NEED_A_DRINK = Key1 % I need a drink
 NON_ALCOHOLIC_COCKTAIL = Key1 % non-alcoholic cocktail
 SOMETHING_LIGHT = Key2 % something light
 SOMETHING_STRONG = Key3 % something strong

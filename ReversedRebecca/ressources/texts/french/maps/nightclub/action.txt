@@ -73,6 +73,7 @@ NOT_TELL_HIM = Key2 % ne pas lui dire
 ///// WITH DELTA /////
 
 LET_GO = Key2 % (laisser tomber) aller voir Donovan
+I_NEED_A_DRINK = Key1 % j'ai besoin d'un verre
 NON_ALCOHOLIC_COCKTAIL = Key1 % cocktail sans alcool
 SOMETHING_LIGHT = Key2 % quelque chose de léger
 SOMETHING_STRONG = Key3 % quelque chose de fort

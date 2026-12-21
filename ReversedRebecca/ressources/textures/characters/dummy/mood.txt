@@ -8,3 +8,4 @@ cry=1,2
 
 crazy_happy=2,1
 crazy_unhappy=2,2
+crazy_mindblown=2,3
