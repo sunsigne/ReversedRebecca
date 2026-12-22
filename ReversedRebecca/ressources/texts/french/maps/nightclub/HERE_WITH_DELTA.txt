@@ -90,13 +90,13 @@ delta = LEFT = laugh = Allez, ça ne te tuera pas de faire deux bonnes@actions. 
 
 
 % AUTISM_HELP
-object = LEFT = crazy_unhappy = J'aimerais commander, mais je n'ose pas…@Tu pourrais aller me chercher quelque chose ?
+object = LEFT = crazy_unhappy = J'aimerais commander, mais je n'ose pas…@Tu pourrais aller me chercher un alcool léger ?
 
 
 % AUTISM_HELP_SQUIRE
 object = RIGHT = crazy_unhappy = Tu ne gagneras rien à m'aider. Mon grade est@inférieur au tien.
 player = object = happy_var = Dis toujours.
-object = LEFT = crazy_unhappy = Heu… J'aimerais commander, mais je n'ose pas…@Tu pourrais aller me chercher quelque chose ?
+object = LEFT = crazy_unhappy = Heu… J'aimerais commander, mais je n'ose pas… Tu@pourrais aller me chercher un alcool léger ?
 
 
 % AUTISM_NORMAL
@@ -106,10 +106,16 @@ object = LEFT = crazy_happy = Je sais. Il faut bien que j'affronte mes démons.@
 
 
 % AUTISM_STRONG
+object = LEFT = crazy = Ho la vache ! Un peu plus et j'y passais…
+object = LEFT = cry = Merci… J'imagine…
+object = LEFT = cry = Pourquoi je n'arrive jamais à me faire comprendre…
+
+
+% AUTISM_LETHAL
 object = LEFT = crazy_mindblown = What the…
 
 
-% AUTISM_STRONG_NEXT
+% AUTISM_LETHAL_NEXT
 player = object = happy_var = De rien.
 
 

@@ -9,3 +9,4 @@ THREATEN_A_BARTENDER = 5 % menacer un barman
 SMASH_DISHES = 3 % éclatage de verre
 SNITCH_ON_GAMMA = 2 % dénoncer Gamma
 TORMENT_AN_AUTISTIC_PERSON = 4 % tourmenter un autiste
+POISON_AN_AUTISTIC_PERSON = 20 % empoisonner un autiste
