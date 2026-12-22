@@ -143,9 +143,9 @@ object = player = snooty = Bien sûr que oui. Alors ? Ta réponse ?
 player = object = wrong_with_you = Ma main dans ta gueule ?
 object = player = unhappy = J'imagine que je l'ai mérité.
 object = player = happy = Ta réponse est valide. J'avais dit de répondre,@pas que la réponse devait être correcte.
-object = player = wink = Et pour me faire pardonner de t'avoir taquiné,@je te nomme directement "écuyer des néons" !
 
 
 % WHO_SOLD_NEXT
+object = player = wink = Et pour me faire pardonner de t'avoir taquiné,@je te nomme directement "écuyer des néons" !
 object = player = happy = Tu as maintenant officiellement accès à la salle@d'à côté, mais pas encore à la piste de dance.
 object = player = wink = Pour ça, il faut d'abords aider deux écuyers,@tu deviendras alors "prince de la piste".

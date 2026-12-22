@@ -23,7 +23,7 @@ object = player = happy = There's Brandis, right next to you. There's that@soldi
 object = player = wink = Or, there's me. You can help me directly.@Technically, I'm a goblin too.
 
 
-% WHO_SHOULD_I_HELP_GOBELIN
+% WHO_SHOULD_I_HELP_GOBELIN_HERE_WITH_DELTA
 object = player = snooty = Let me think…
 object = player = happy = There's Brandis, right next to you. There's that@guy near the entrance…
 object = player = wink = Or, there's me. You can help me directly.@Technically, I'm a goblin too.

@@ -1,0 +1,18 @@
+% DONOVAN_I_DONT_LIKE_YOUR_MANNERS
+object = UP = unhappy = Je n'aime pas trop vos manières à vous deux.@Dehors.
+akara = LEFT = happy = Ça ira, Donovan. Je ne le prends pas mal.
+object = UP = unhappy = Moi, si.@Dehors.
+akara = LEFT = happy = J'aimerais qu'ils restent, s'il te plaît.@Je les trouve mignonnes, ensemble.
+
+
+% DONOVAN_VLADIMIR
+player = DOWN = convinced = Je ne sais pas comment tu es au courant, mais@j'achète ! Ton info, contre notre danse.
+object = UP = happy = Alors voilà : Sabrina, qui est juste à côté de toi,@va pouvoir t'aider à retrouver ce monsieur.
+player = DOWN = unhappy = Hey ! C'est un peu léger…@J'aurais pu trouver ça toute seule…
+object = UP = unhappy = C'est faux. Tu n'as parlé de Vladimir à personne, ici.@Tu n'allais probablement pas lui en parler non plus.
+player = DOWN = unhappy_var = C'est… Sûrement vrai…
+
+
+% DONOVAN_VLADIMIR_NEXT_NEXT
+player = DOWN = wrong_with_you = Elle pue ton info !@Elle ne sait même pas qui il est !
+object = UP = snooty = Mon info est bonne. Vous allez devoir en discuter.@Alors, cette danse ?

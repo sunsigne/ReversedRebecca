@@ -1,0 +1,58 @@
+% NEED_HELP
+object = player = happy = Yes, actually! You see that girl by the entrance?
+player = object = happy = Akara?
+object = player = determined = I don't think she's human. I need you to create@a distraction while I check.
+player = object = no_sens = You… uh…
+player = object = no_sens_var = Pardon?
+object = player = fake_happy = Don't look at me like I've got two heads…@Haven't you noticed she has antennae?
+
+
+% SHE_DOES_HAVE_ANTENNEAS
+player = object = worry = Okay, she does have antennae… But that's@probably just an accessory for looks.
+object = player = happy = I thought of that.@But then I noticed she never blinks.
+object = player = determined = There's also a strange sound coming from@her chest. I think she's an android.
+
+
+% AKARA_MAY_I_HELP_YOU
+object = player = happy = May I help you with something?
+player = object = happy = Don't mind me asking, but… are you a robot?
+
+
+% AKARA_MAY_I_HELP_YOU_NEXT
+object = RIGHT = unhappy = Hey!
+
+
+% DONOVAN_I_DONT_LIKE_YOUR_MANNERS
+object = UP = unhappy = I don't much care for the way you two are@behaving. Get out.
+akara = LEFT = happy = It's alright, Donovan. I don't take offense.
+object = UP = unhappy = Well, *I* do.@Get out.
+akara = LEFT = happy = I'd like them to stay, please.@I think they're cute together.
+
+
+% DONOVAN_YOU_HAVE_TO_DANCE
+donovan = UP = snooty = If Akara wants you to stay, then you can stay.@But there's one condition…
+donovan = UP = wink = Set the dance floor on fire!
+object = DOWN = determined = That's right up my alley!
+player = DOWN = worry = … I'll pass. I don't like dancing.
+donovan = UP = happy = I can pay you, Rebecca.@It would really please Akara.
+akara = UP = happy = It would. I should also clarify that Donovan@isn't talking about money.
+donovan = UP = wink = Correct. I'm an information broker. One dance@in exchange for something you want to know.
+player = DOWN = unhappy_var = Like what?
+donovan = UP = snooty = Like… Something about the thief from@this morning, Vladimir?
+
+
+% DONOVAN_VLADIMIR
+player = DOWN = convinced = I don't know how you know that, but deal!@Your info, for our dance.
+object = UP = happy = Well, here it is: Stephan, who's standing right next@to you, can help you track the gentleman down.
+player = DOWN = unhappy = Hey! That's a bit thin…@I could have figured that out on my own…
+object = UP = unhappy = Wrong. You haven't mentioned Vladimir to anyone,@here. You weren't going to bring it up with him.
+player = DOWN = unhappy_var = That's… probably true…
+
+
+% DONOVAN_VLADIMIR_NEXT
+object = PLAYER = fake_happy = If I may ask, who is Vladimir?
+
+
+ % DONOVAN_VLADIMIR_NEXT_NEXT
+player = DOWN = wrong_with_you = Your intel stinks!@He doesn't even know who he is!
+object = UP = snooty = My intel is solid. You two will have to discuss it.@So, about that dance?

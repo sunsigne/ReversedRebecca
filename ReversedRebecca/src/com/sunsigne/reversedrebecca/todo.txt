@@ -47,12 +47,7 @@
 	puzzle : 
 		- créer le combat de pelle
 		- le relier correctement au lvl002
-	 
-	lvl003 
-		- gender + trad anglais :
-			- HERE_WITH_DELTA
-			- HERE_WITH_DELTA_STEPHAN
-			
+
 	yellow : vérifier TOUS les niveaux autre que novatech et nightclub
 
 	psycho :

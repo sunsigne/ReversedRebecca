@@ -1,0 +1,153 @@
+% WELCOME_CUTSCENE
+object = RIGHT = smile = Yo, Akara! Is there room for me and my friend@tonight?
+akara = LEFT = happy = Of course, Delta. You'll be pleased to hear@that Gamma is here tonight, too.
+
+
+% WELCOME_CUTSCENE_NEXT
+object = RIGHT = surprised = No way! Where is he?
+akara = LEFT = happy = Out on the dance floor. Go join him, don't worry@about the ranks.
+object = RIGHT = laugh = Thanks, that's nice of you.
+object = player = wink = See you later, Rebecca. I haven't seen my@brother in ages!
+
+
+% RANK
+player = DOWN = no_sens = What's this about ranks?
+akara = UP = happy = This is a themed bar, Rebecca.@Donovan, behind the bar, will explain it to you.
+player = DOWN = no_sens = Uh… okay.
+
+
+% NAME
+player = DOWN = no_sens = (Wait a second… I didn't give her my name…@How does she know it?)
+
+
+% HOW_DO_YOU_KNOW_MY_NAME
+akara = UP = happy = Please, forgive my rudeness.@Donovan told me.
+
+
+% HOW_DO_YOU_KNOW_MY_NAME_NEXT
+player = DOWN = unhappy_var = (… And how does *he* know my name?)
+
+
+% DONOVAN_NAME
+object = player = happy = Good evening, Rebecca.@May I take your order?
+player = object = worry = I was just wondering…@How do you know my name?
+object = player = happy = Excuse me. I haven't introduced myself.@My name is Donovan; I'm an information broker.
+object = player = wink = It's my job to stay in the loop.@So, what will you be drinking tonight?
+
+
+% DONOVAN
+object = player = happy = Good evening, Rebecca.@May I take your order?
+player = object = laugh = Does everyone know my name?@Am I really that famous?
+object = player = happy = Excuse me. I haven't introduced myself.@My name is Donovan; I'm an information broker.
+object = player = wink = It's my job to stay in the loop.@So, what will you be drinking tonight?
+
+
+% SOMETHING_STRONG
+player = keep = drunk = Oh boy… Maybe I should've taken it easy.
+brandis = player = doubt = What's the matter, kid?@Don't know your own limits?
+brandis = player = serious = Here, take this pill, it'll delay the effects@of the alcohol. You should feel better.
+player = keep = drunk = Uh… No?
+donovan = player = wink = It's safe to take. Brandis is an old friend;@he's not trying to drug you.
+brandis = player = happy = Is that what you were worried about?@Fair enough, I guess. Go on, swallow it.
+
+
+% SOMETHING_STRONG_NEXT
+player = object = surprised = Wow! This stuff is incredible!
+brandis = player = happy = Yeah, well, it's not magic: it just delays the@effects. They'll catch up with you in a few hours.
+brandis = player = happy_var = Still, it means you won't get sick until later, instead@of spending your evening feeling miserable.
+player = object = worry = I see… I really should've been more careful…@Thanks, though.
+brandis = player = happy = Don't mention it, kid.
+
+
+% DRANK
+object = player = happy =  I heard you wanted to know more about the@ranks?
+object = player = wink = So, here are the rules: you are currently@a "bar goblin". You are restricted to this room.
+object = player = happy = To move on, you must help at least two people@of the same rank as you.
+object = player = wink = If you have any questions, I'm right here.
+player = object = worry = I do have one… Why bother? What's the@point? Do I get anything out of moving up?
+object = player = unhappy = Well… No, not really… All you get is access@to other parts of the club.
+object = player = snooty = But you came here with someone, didn't you?@Just think of it this way: your goal is to join her.
+
+
+% BRANDIS_NEED_HELP_AFTER_DRANK_SOMETHING_STRONG
+object = player = happy = I'll be fine, thanks! I would've challenged you to a@drinking contest, but I think you've had enough.
+object = player = happy_var = Just try not to throw up everywhere, and we'll@call it even.
+
+
+% CHEATING
+donovan = RIGHT = unhappy = Turn around, young lady. You don't have the@required rank for that yet.
+
+
+% CHEATING_AGAIN
+donovan = RIGHT = unhappy = Don't make me repeat myself.@Third time's the charm, you're out.
+
+
+% CHEATING_AGAIN_NEXT
+delta = LEFT = worry = Rebecca, you're embarrassing me…@Just play along.
+player = RIGHT = angry = But that's not fair! You got through!
+delta = LEFT = wink = That's because Donovan knows how to spot a@real princess when he sees one.
+delta = LEFT = laugh = Come on, doing two good deeds won't kill you.@See you in a bit.
+
+
+% AUTISM_HELP
+object = LEFT = crazy_unhappy = I'd like to order something, but I don't dare…@Could you go get me a light alcoholic drink?
+
+
+% AUTISM_HELP_SQUIRE
+object = RIGHT = crazy_unhappy = You won't gain anything by helping me.@My rank is lower than yours.
+player = object = happy_var = Tell me anyway.
+object = LEFT = crazy_unhappy = Um… I'd like to order something, but I don't dare…@Could you go get me a light alcoholic drink?
+
+
+% AUTISM_NORMAL
+object = LEFT = crazy_happy = Thanks. Social anxiety isn't easy…
+player = object = unhappy_var = Huh? But… you're at a club…
+object = LEFT = crazy_happy = I know. I have to face my demons somehow.@Thanks again.
+
+
+% AUTISM_STRONG
+object = LEFT = crazy = Holy cow! That was almost the end of me…
+object = LEFT = cry = Thanks… I guess…
+object = LEFT = cry = Why can I never manage to make myself@understood…
+
+
+% AUTISM_LETHAL
+object = LEFT = crazy_mindblown = What the…
+
+
+% AUTISM_LETHAL_NEXT
+player = object = happy_var = You're welcome.
+
+
+% DONOVAN_HELP
+object = player = snooty = Why not… Let's play a little game. Answer@this question, and I'll consider it a favor.
+object = player = wink = A quick tip: take notes and keep a running total.@I'm not going to repeat myself.
+object = player = happy = You're working at my bar; you’ve served three@cocktails at $8.50 each, and two shots at $4.35 each.
+object = player = snooty = What's the total amount?
+object = player = happy = Just kidding, I'm not done yet.@It's happy hour, so cocktails are 10"0/0" off.
+object = player = snooty = Don't forget that it's Thursday, which means@it's 20"0/0" off instead.
+object = player = happy = And there's also a promotion: "buy one shot,@get one free."
+object = player = snooty = That brings the total to $24.75.@My question is: who sold these drinks?
+
+
+% WHO_SOLD_YOU
+object = player = snooty = That's wrong. But that's fine. I asked for an@answer, not necessarily a correct one.
+object = player = wink = And to make up for teasing you, I'm officially@proclaim you a "neon squire"!
+
+
+% WHO_SOLD_ME
+object = player = snooty = Not bad, looks like you were paying attention.
+object = player = wink = And to make up for teasing you, I'm officially@proclaim you a "neon squire"!
+
+
+% ARE_YOU_KIDDING
+object = player = snooty = Of course I am. So? What's your answer?
+player = object = wrong_with_you = How about a fist in your face?
+object = player = unhappy = I suppose I had that coming.
+object = player = happy = Your answer is valid. I asked for an answer,@not necessarily a correct one.
+
+
+% WHO_SOLD_NEXT
+object = player = wink = And to make up for teasing you, I'm officially@proclaim you a "neon squire"!
+object = player = happy = You now officially have access to the very next@room, but not to the dance floor yet.
+object = player = wink = For that, you first need to help two squires, then@you'll become "dancefloor prince".
