@@ -1,0 +1,58 @@
+% NEED_HELP
+object = player = happy = Oui, justement ! Tu vois la fille à l'entrée ?
+player = object = happy = Akara ?
+object = player = determined = Je pense qu'elle n'est pas humaine. J'ai besoin@que tu fasses diversion le temps que je vérifies.
+player = object = no_sens = Tu… heu…
+player = object = no_sens_var = Pardon ?
+object = player = fake_happy = Ne me regarde pas comme si j'avais deux têtes…@Tu n'as pas remarqué qu'elle avait des antennes ?
+
+
+% SHE_DOES_HAVE_ANTENNEAS
+player = object = worry = Ok, elle a des antennes… Mais c'est probablement@un accessoire pour faire joli.
+object = player = happy = J'ai pensé à ça. Mais ensuite, j'ai remarqué@qu'elle ne clignait jamais des yeux.
+object = player = determined = Il y a aussi un bruit étrange qui sort de son torse.@Je pense qu'il s'agit d'une androïde.
+
+
+% AKARA_MAY_I_HELP_YOU
+object = player = happy = Est-ce que je peux vous être utile ?
+player = object = happy = Pardonnez ma question. Êtes-vous un robot ?
+
+
+% AKARA_MAY_I_HELP_YOU_NEXT
+object = RIGHT = unhappy = Hey !
+
+
+% DONOVAN_I_DONT_LIKE_YOUR_MANNERS
+object = UP = unhappy = Je n'aime pas trop vos manières à vous deux.@Dehors.
+akara = LEFT = happy = Ça ira, Donovan. Je ne le prends pas mal.
+object = UP = unhappy = Moi, si.@Dehors.
+akara = LEFT = happy = J'aimerais qu'ils restent, s'il-te-plaît.@Je les trouve mignons, ensemble.
+
+
+% DONOVAN_YOU_HAVE_TO_DANCE
+donovan = UP = snooty = Si Akara veut que vous restiez, alors vous pouvez@rester. Mais il y a une condition…
+donovan = UP = wink = Mettez le feu à la piste !
+object = DOWN = determined = Ça, c'est dans mes cordes !
+player = DOWN = worry = … Je vais passer mon tour.@Je n'aime pas danser.
+donovan = UP = happy = Je peux te payer, Rebecca.@Ça ferait très plaisir à Akara.
+akara = UP = happy = Je confirme. Je tiens aussi à préciser que@Donovan ne parle pas d'argent.
+donovan = UP = wink = C'est exact. Je suis négociant en informations.@Une danse contre une chose que tu veux savoir.
+player = DOWN = unhappy_var = Comme quoi ?
+donovan = UP = snooty = Comme… Quelque chose à propos du voleur@de ce matin, Vladimir ?
+
+
+% DONOVAN_VLADIMIR
+player = DOWN = convinced = Je ne sais pas comment tu es au courant, mais@j'achète ! Ton info, contre notre danse.
+object = UP = happy = Alors voilà : Stephan, qui est juste à côté de toi,@va pouvoir t'aider à retrouver ce monsieur.
+player = DOWN = unhappy = Hey ! C'est un peu léger…@J'aurais pu trouver ça toute seule…
+object = UP = unhappy = C'est faux. Tu n'as parlé de Vladimir à personne, ici.@Tu n'allais probablement pas lui en parler non plus.
+player = DOWN = unhappy_var = C'est… Sûrement vrai…
+
+
+% DONOVAN_VLADIMIR_NEXT
+object = PLAYER = fake_happy = Si je peux me permettre, c'est qui Vladimir ?
+
+
+% DONOVAN_VLADIMIR_NEXT_NEXT
+player = DOWN = wrong_with_you = Elle pu ton info !@Il ne sait même pas qui il est !
+object = UP = snooty = Mon info est bonne. Vous allez devoir en discuter.@Alors, cette danse ?

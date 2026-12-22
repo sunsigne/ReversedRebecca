@@ -49,14 +49,17 @@
 		- le relier correctement au lvl002
 	 
 	lvl003 
-		- à partir d'ecuyer : 
-			- ajouter stephan
-			- aider akara AVEC stephan
 		- karma :
 			- positif :
 				- aider 3 gobelins (déjà fait)
 			- negatif :
 				- empoisonner un autiste
+				- engueuler le barman ?
+		- vérifier orthographe + trad anglais :
+			- HERE_WITH_DELTA
+			- HERE_WITH_DELTA_STEPHAN
+			
+	yellow : vérifier TOUS les niveaux autre que le novatech
 
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
