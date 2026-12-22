@@ -132,12 +132,10 @@ object = player = snooty = That brings the total to $24.75.@My question is: who 
 
 % WHO_SOLD_YOU
 object = player = snooty = That's wrong. But that's fine. I asked for an@answer, not necessarily a correct one.
-object = player = wink = And to make up for teasing you, I'm officially@proclaim you a "neon squire"!
 
 
 % WHO_SOLD_ME
 object = player = snooty = Not bad, looks like you were paying attention.
-object = player = wink = And to make up for teasing you, I'm officially@proclaim you a "neon squire"!
 
 
 % ARE_YOU_KIDDING
