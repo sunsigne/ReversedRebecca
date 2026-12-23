@@ -31,6 +31,8 @@
 		- créer le combat de pelle
 		- le relier correctement au lvl002
 
+	rr002_athome : ne pas oublier qu'il est possible de laisser des pancakes sur la table ! Dans le cas du rr003_xy, penser à les afficher avec "REBECCAS_ROOM*STILL_PANCAKES_ON_TABLE"
+
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
 		- rr002 : sarah envoye un appel à l'aide sur l'ordi ?
@@ -42,6 +44,7 @@
 			- version sarah
 			- version delta
 		- vérifier la présence de pancake dans la poubelle pour les niveaux rr : rr002_home ? rr003 (après home ET sans home), etc.
+		- twitch de fain : dave arrive et dit à Rebecca qu'il est temps d'avoir une conversation avec Florian (le nom de l'utilisateur)
 
 	dave :
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
@@ -97,11 +100,7 @@
 	passage secret tj vide ...
 
 	////////// LVL001 ////////////
-	
-	à faire :
-	 - séparer la fin où on abadonne sarah
-	 - séparer la fin psychopathe
-	 
+
 	à peut-être enregister :
 		- le type de scénario à passer en "long range" ? (pour des remarques ?) - NOVATECH*SCENARIO_INQUIRY
 		- sarah qui pousse rebecca (devant alicia)
@@ -119,12 +118,7 @@
 
 	////////// RR002_athome ////////////
 
-	note : ne pas oublier qu'il est possible de laisser des panckaes sur la table ! Dans le cas du rr003_xy, penser à les afficher avec "REBECCAS_ROOM*STILL_PANCAKES_ON_TABLE"
-
 	////////// LVL002 ////////////
-
-	- relier le fusil à pompe derrière Butch à la fusillade
-	- le "partir sans sarah" doit avoir des conséquences
 
 	////////// LVL003 ////////////
 
@@ -175,7 +169,7 @@
 
 	///////// APRES LA DEMO ////////////
 	
-	24h00 - créer des "cinématique d'enregistrement" sur la tv ? sur camille ? pour raconter le lore de Vladimir (facultatif) :
+	24h00 - créer des "cinématique d'enregistrement" sur camille ? pour raconter le lore de Vladimir (facultatif) :
 	- une scène où il prépare l'attaque avec Double Y et Blast-X (qui lui fourni les bombes
 	- une scène où il se fait "virer" (destituer de son projet) par le vieux Walter
 
@@ -186,25 +180,16 @@
 		- stehpan : SI on respecte les conditions de la vraie fin, dialogue de vraie fin dans la discothèque + LOCK de l'univers (déchirure de l'espace temps à chaque fois qu'on ne respecte pas une condition + interface de la condition (action) bugué)
 
 	un lieu habité doit avoir : à boire, à manger, un lit, des WC, une douche
-	puzzle où on controle un frommage et on ne dois pas se faire manger par une sourie (pour l'ordi)
-	Marie : Mécanique de gameplay : trouve souvent des outils de meilleurs qualité dans les boites, et trouve des outils où il n'y en a pas
+	puzzle où on controle un frommage et on ne dois pas se faire manger par une sourie (chez Stephan)
 	Dans l'appartement de Stephan, créer le chat "méli"
-
-	pour la fin de la démo steam, voilà les twists qui peuvent arriver :
-	- camille se réveille, va dans la chambre de Rebecca et dit "processure de destruction activé !"
-	- dave arrive et dit à Rebecca qu'il est temps d'avoir une conversation avec Florian (le nom de l'utilisateur)
-	- Le double de Rebecca arrive et lui dit qu'elle a besoin d'elle
-
+	Marie : Mécanique de gameplay : trouve souvent des outils de meilleurs qualité dans les boites, et trouve des outils où il n'y en a pas
 	un passage dont la mécanique s'inspire du jeu mobile "alien invasion idle rpg", par exemple lors de la reconstruction du laboratoire où il faut gérer la quantité d'ouvrier, les répartir, gérer les ressoruces, etc.
 
 	transporter de la nitro
 	un niveau sous l'eau
-	un niveau dans l'espace
-	un niveau dans un volcan : 	un niveau dans un volcan ! où les passages s'effondre et tout, mais le chemin est jamais 2 fois le même d'une sauvegarde sur l'autre (beaucoup d'aléatoire)
-	un trou noir ! (c'est dans le titre du jeu après tout), avec rebecca qui dit à son apparition "how infortunate." -> (en français "c'est facheux...")
-	
-	
-	6h00 - ChestLootFactory : élaborer le system pour avoir des récompenses précises ?	
+	un niveau dans l'espace : une action "défoncer la porte" pour passer et perdre 2 pv (sur un autre perso ? dans une exo armrure ?)
+	un niveau dans un volcan : les passages s'effondre et tout, mais le chemin est jamais 2 fois le même d'une sauvegarde sur l'autre (beaucoup d'aléatoire)
+		
 	quand rebecca remonte le temps et se croise elle-même dans le niveau bourré, elle s'embrasse elle-même
 	faire un choix définitif sur les tapis de souris des ordinateurs, et la précense des ordi dans les lvl précédents (puzzler ?) - peut-être : changer les "consoles de SAS" comme puzzler OFFICIEL pour le mini jeu de hack ?
 	plus tard dans le jeu, mettre l'enphase sur le fait qu'on peut suivre qqun dans les toilettes (pour donner l'idée de le faire dans le lvl rr000)
@@ -212,8 +197,6 @@
 	mettre une banque avec l'option "braquer la banque"
 	Des puzzle à lvl inversé ! Ne peut les prendre QUE si le lvl de la clef ne DEPASSE PAS tel level
 	Faire des boss et des Foes avec armes et/ou Puzzle
-	nourriture pour regen (ou autre solution)
-	une action "défoncer la porte" pour passer et perdre 2 pv (sur un autre perso ? dans une exo armrure ?)
 	un mini jeu (PAS PUZZLE !) où on doit switch des boutons sur ON (mais il faut suivre du regard les cables pour savoir s'ils le sont ou pas)
 	Faire des copier coller dans le puzzle de l'ordi, ou se cloner ?
 	
@@ -265,6 +248,7 @@
 
 	Générique : Heu... -> Uh... / Bon, he bien ... -> Oh Well / Ho -> Oh / Ha (amusé) -> Hah / Aïe -> Ouch / synonyme de "ok" ou "okay" -> "alright"
 	Rebecca : (à retenir, vocabulaire riche car intelligente. Façon "précieuse" de s'exprimer dans le sens adorable fille, pas Karen) Heu... -> Um... / Ben mince -> Dear me... / Zut -> Yikes / tant mieux -> So much the better. / bizarre -> odd, curious / je t'en pris -> my pleasure  / Beurk -> Yuck / Aucun problème -> Sure. / Dommage -> Too bad / Pardon -> excuse me / Bien sûr, voyons -> "obviously" OU "you bet" en fonction du contexte / Top! -> Sweet! / Rho ! -> Ugh!
+		- lors du trou noir, Rebecca dit "how infortunate." -> (en français "c'est facheux...")
 	Sarah : Ben mince -> Darn... / Ha bon ? - Ha ce point -> Really ? / Du Rebecca tout craché -> this is so Rebecca
 	Delta : ma grande (pour rebecca) -> sis / type, gars, mec -> a dawg, pal
 	Joseph : (never use any abreviation : i'm -> i am / don't -> do not) yet -> nonetheless
@@ -283,27 +267,20 @@
 
 	////////// SUCCES ////////////
 	
-	100% neutre / sadique / (tous les karmas)			
-	1h00 réattribuer l'empalcement des achievement en fonction de s'ils sont cachés ou non ?
-	
+	100% neutre / sadique / (tous les karmas) : neutre (cyan) / gentil (vert) / méchant (jaune) / angelique (orange) / sadique (rouge) / psyopathe (violet) 	
 	vérifier la couleur de tous les succès (+ choisir leur position)
-
-	terminated -> condition à créer + à redesigner (il est dans le working)
-	
 	Fin secrète : finir le jeu en difficile
-	Avoir la fin : neutre (cyan) / gentil (vert) / méchant (jaune) / exemplaire (orange) / sadique (rouge) / psyopathe (violet) 
 
 	////////// FAIRE A LA FIN DU DEVELOPPEMENT ////////////
 
-	Psycopathe :
 	retirer le panneau "coming soon" (workshop, niveau test, menu bonus)	
 	explication de Rebecca quand elle pose la question du boostrap à propos de la boite : ok, c'est moi qui t'es prévenu, et j'y suis allée parce que je me suis moi-même prévenu. Mais en premier lieu, si j'ai été capable de savoir que je rencontrerai Stephan à cette boite, c'est parcequ'il existe une réalité où j'y suis allée, sans me prévenir. C'est cette Rebecca d'origine qui a prévenu toutes les Rebecca futur. / Une autre Rebecca ? Une autre réalité ? C'es tà dire / Ok, tu connais l'effet papillon ? Qu'est-ce qu'il se serait passée si tu t'étais disputé avec Sarah le jour où Vladimir a attaqué Novatech ? Seriez-vous allée au commisariat ? / Probablement pas ensemble, non... / Exactement ! Une chose en entrainant une autre, tu aurais fini par aller en boite avec Delta. down = Tu peux vérifier par toi-même si tu ne me crois pas. / ... I beg your pardon ? / Je ne te parlais pas à toi. Mais enfin bref, voilà comment ça marche. 
+	psycho :
 	Combat normal contre blast-X
 	Combat difficile contre double Y & Blast-X en même temps (qui a miuraculeusement survécu la fois dernière)
 	Oneshot du robot prétenduement super fort que double Y désactive à chaque fois, sauf en difficile
 	Dave passe le jeu en difficile le temps de son combat, qui est epic (musique type mégalovania) il envoie des rayons lazer, vers le passé pour se battre avec d'autres version de lui-même, etc.
 	Combat normal avec musique au piano un peu mélancolique, avec Sarah
 	Rebecca débloque son pouvoir de télékinésie (via des genre de vagues d'energie violettes) et relache le musée de l'horreur sur le monde pour devenir reine
-
 	"You are" ne se sauvegarde pas encore
 	
