@@ -1,5 +1,5 @@
 
-KARMA=1
+KARMA=0
 
 MaxHp=2
 
@@ -10,7 +10,7 @@ AlcoholMaxLvl=YELLOW
 AlcoholStartLvl=NULL
 AlcoholCriticalChance=10%
 
-BombMaxLvl=YELLOW
+BombMaxLvl=CYAN
 BombStartLvl=NULL
 BombCriticalChance=10%
 
@@ -19,7 +19,7 @@ CowboyStartLvl=RED
 CowboyCriticalChance=0%
 
 KeyMaxLvl=CYAN
-KeyStartLvl=CYAN
+KeyStartLvl=NULL
 KeyCriticalChance=10%
 
 MicrochipMaxLvl=CYAN

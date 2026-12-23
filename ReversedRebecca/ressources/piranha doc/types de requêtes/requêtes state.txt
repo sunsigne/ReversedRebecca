@@ -184,6 +184,8 @@ TIME -> 0 = GOTO -> CONDITION:GOOD
 
 Lorsque la Condition sera vérifiée, l'objet adoptera la condition « GOOD ».
 
+Attention ! La Condition « KO » change le NPC de Sous-Couches pour l'envoyer vers GROUND de façon irréversible. Cette particularité peut être à l’origine de comportement imprévus si le programmeur ne la prend pas en compte.
+
 
 
 ////// PLAYER_AVOIDER_TYPE //////

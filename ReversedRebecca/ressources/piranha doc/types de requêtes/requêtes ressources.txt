@@ -44,6 +44,8 @@ Attention ! Si une Instruction contenant ce Type de Requête est appelée penda
 
 *ATTENTION ! l'enregistrement s'effectue via une Instruction cachée dont le Type de Requête est WAITFOR, il faut donc faire attention à ne pas écraser par accident un WAITFOR précédent (voir « WAITFOR » dans la partie « Piranha – Types de Requêtes : Autres »). Il est conseillé d'effectuer une telle Instruction dans le fichier SET-UP.
 
+Attention ! Certaines musiques, lorsqu'elles sont lancées, initient un timer durant lequel le joueur ne peut pas mettre le jeu en pause. La seule façon d'interrompre prématurément ce timer est de lancer une Requête MUSIC:NULL.
+
 
 
 ////// MUSIC_WITHOUT_TRANSITION //////
