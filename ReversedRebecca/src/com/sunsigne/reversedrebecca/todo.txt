@@ -36,7 +36,7 @@
 	bug :		
 		- plus on monte les étage de la tour, plus ça lag (à tester avec les 2 modif sur groundrendering et handler sur un ordinateur lent)
 		
-	changer le lien "signaler un bug" pour le discord
+	changer le lien "signaler un bug" pour le discord (à vérifier et valider)
 		
 	lvl002 :
 		- finir sarah :

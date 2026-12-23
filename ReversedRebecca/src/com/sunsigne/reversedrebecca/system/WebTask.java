@@ -17,8 +17,8 @@ public class WebTask {
 
 	////////// HTML ////////////
 
-	public static final String CRASH_LINK_FR = "https://form.dragnsurvey.com/survey/r/04b4b3ff";
-	public static final String CRASH_LINK_ENG = "https://form.dragnsurvey.com/survey/r/535fb02b";
+	public static final String CRASH_LINK_FR = "https://discord.gg/55AdGFAX46"; // "https://form.dragnsurvey.com/survey/r/04b4b3ff";
+	public static final String CRASH_LINK_ENG = "https://discord.gg/55AdGFAX46"; // "https://form.dragnsurvey.com/survey/r/535fb02b";
 
 	public static final String STEAM_LINK_HTTP = "https://store.steampowered.com/app/2297990/Reversed_Rebecca/";
 	public static final String STEAM_LINK = "steam://store/2297990/";
