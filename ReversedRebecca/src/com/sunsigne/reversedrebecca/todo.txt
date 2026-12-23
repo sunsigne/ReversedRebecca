@@ -8,23 +8,8 @@
 	retirer la ligne "dev_loading" dans le fichier set-up de la map warning
 	reset la sauvegarde, les succès, les options (audio) & la mémoire de dave
 	s'assurer que le built soit considéré comme "non dev", mais régler manuellement l'envoie des "crash repport" + rediriger les ressources au bon endroit
-	réactiver dans Conductor (dossier system) la variable "isUpdatableVersion" dans "startGame()"
 	patchnote des changements (pas dans le jeu, sur itch.io & discord (+2h00 reddit ?)
-	activer le updatescreen (Conductor)
-	dans le lvl001 - relier les fins (abandonner sarah et psycho) aux corrects embranchements
 
-	////////// TEMP ////////////
-
-	OptionsScreen : débloque le menu bonus après avoir fini la démo
-	dave : supprimer les images creepy de dave
-	manette actuellement (message "coming soon") : ControllerManager -> activeGamepadDisplay()
-	Creepy pasta dave bonus (& achievement)
-	la classe DemoEndScreen :
-	(
-	musique : 3 Joys & the Truth - clapless version
-	texture other : les éléments de demoend
-	)
-	
 	////////// BUG ////////////
 
 	////////// EN COURS ////////////

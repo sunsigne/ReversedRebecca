@@ -60,18 +60,12 @@ public class ControllerManager {
 			desactiveGamepadDisplay();
 	}
 
-	private static boolean flag;
-
 	private static void activeGamepadDisplay() {
-		flag = true;
-		if (!flag)
-			displayGamepadWarning();
-		// flag = true;
-		
 		Game.getInstance().setCursor(CURSOR_TYPE.NULL.getCursor());
 		resetMousePresetings();
 	}
 
+	@SuppressWarnings("unused")
 	private static void displayGamepadWarning() {
 		String lang = Language.getInstance().getLang();
 		String title = "WARNING";
