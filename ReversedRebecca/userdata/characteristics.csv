@@ -1,8 +1,10 @@
 
+KARMA=-1
+
 MaxHp=2
 
-KARMA=0
 
+BombingDoor=FALSE
 
 AlcoholMaxLvl=YELLOW
 AlcoholStartLvl=NULL
@@ -27,5 +29,3 @@ MicrochipCriticalChance=10%
 ShovelMaxLvl=CYAN
 ShovelStartLvl=NULL
 ShovelCriticalChance=10%
-
-BombingDoor=FALSE

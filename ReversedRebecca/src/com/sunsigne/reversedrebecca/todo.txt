@@ -48,8 +48,6 @@
 		- créer le combat de pelle
 		- le relier correctement au lvl002
 
-	yellow : vérifier TOUS les niveaux autre que novatech et nightclub
-
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
 		- rr002 : sarah envoye un appel à l'aide sur l'ordi ?
