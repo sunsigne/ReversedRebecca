@@ -15,8 +15,10 @@ import com.sunsigne.reversedrebecca.pattern.FormattedString;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
 import com.sunsigne.reversedrebecca.pattern.render.TextDecoration;
 import com.sunsigne.reversedrebecca.pattern.render.TransluantLayer;
+import com.sunsigne.reversedrebecca.ressources.FilePath;
 import com.sunsigne.reversedrebecca.ressources.font.FontTask;
 import com.sunsigne.reversedrebecca.ressources.images.ImageTask;
+import com.sunsigne.reversedrebecca.ressources.lang.Translatable;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.system.Window;
 import com.sunsigne.reversedrebecca.system.controllers.ControllerManager;
@@ -315,11 +317,16 @@ public class ControlsIngameScreen extends MenuIngameSubMenuScreen {
 	}
 
 	private void resetKeyboard() {
-
-		new UpKey().registerKey("Z", 90);
-		new DownKey().registerKey("S", 83);
-		new LeftKey().registerKey("Q", 81);
-		new RightKey().registerKey("D", 68);
+		String[] up = new Translatable().getTranslatedText("Up", FilePath.OPTIONS).split(":");
+		String[] down = new Translatable().getTranslatedText("Down", FilePath.OPTIONS).split(":");
+		String[] left = new Translatable().getTranslatedText("Left", FilePath.OPTIONS).split(":");
+		String[] right = new Translatable().getTranslatedText("Right", FilePath.OPTIONS).split(":");
+		
+		new UpKey().registerKey(up[0], Integer.parseInt(up[1]));
+		new DownKey().registerKey(down[0], Integer.parseInt(down[1]));
+		new LeftKey().registerKey(left[0], Integer.parseInt(left[1]));
+		new RightKey().registerKey(right[0], Integer.parseInt(right[1]));
+		
 		new DialogueKey().registerKey("SPACE", 32);
 		new ActionOneKey().registerKey("E", 69);
 		new ActionTwoKey().registerKey("R", 82);

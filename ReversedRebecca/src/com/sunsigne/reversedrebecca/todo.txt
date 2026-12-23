@@ -1,8 +1,8 @@
 
 	////////// VERSION PUBLIQUE ////////////
 
-	(ne faire que lorsqu'une version va sortir)
-	configurer le clavier en querty par défaut sur les version anglophone
+	(ne faire que lorsqu'une version va sortir)			
+	penser à convertir en querty pour les versions anglophones
 	rajouter le ficher icon.png dans le dossier racine
 	supprimer les ressources non utilisées
 	retirer la ligne "dev_loading" dans le fichier set-up de la map warning
@@ -28,7 +28,7 @@
 	////////// BUG ////////////
 
 	////////// EN COURS ////////////
-			
+
 	à vérifier : 
 		- lien "signaler un bug" (attendre retour de Max)
 		- plus on monte les étage de la tour, plus ça lag (à tester avec les 2 modif sur groundrendering et handler sur un ordinateur lent)
@@ -72,23 +72,22 @@
 	- vérifier pixel art (il y a écrit "finir le jeu" vers la fin. Ca ne devrait pas plutot être "finir la démo" ?)
 
 	succès : 
-		- germaphobique : trouver le point faible secret de blast-X
-		- alergies : trouver le point faible secret de double-Y
-		- avoir dévérouillé tous les pixel art de la démo
-		- avoir dévérouillé tous les dessins de la démo	
-		- succès : avec des amies comme ça... : abadonner sarah en garde à vue
+		- réorganisation
+		- supprimer "hidden"
+		- ajout :
+			- germaphobique : trouver le point faible secret de blast-X
+			- alergies : trouver le point faible secret de double-Y
+			- avoir dévérouillé tous les pixel art de la démo
+			- avoir dévérouillé tous les dessins de la démo	
+			- succès : avec des amies comme ça... : abadonner sarah en garde à vue
 
 	fins : trouver un moyen de tuyauter le joueur sur le moyen d'obtenir les différentes fins (succés ? pas convaincu que c'est une bonne idée d'utiliser ce système. Peut-être Dave ?)
-	
-	faire les "expérience utilisateur"
-
-	////////// EXPERIENCE UTILISATEUR ////////////
 
 	mettre à jour les metadata des musiques (woman of steel par exemple, n'a pas le bon titre)
 	10h - faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux	
-	succès : (hidden=true) débloquer le niveau test sur l'écran titre + mettres à jours les succès
 	réorganiser le dossier "$working"
-	mettre à jour les succès (réorganiser, supprimer ceux en trop, etc.) + vérifier si possible mettre succès sur démo
+	
+	////////// EXPERIENCE UTILISATEUR ////////////
 	
 	note : puzzle : cliquer = impact
 

@@ -1,0 +1,6 @@
+/////KEYS/////
+
+Up=W:87
+Down=S:83
+Left=A:65
+Right=D:68

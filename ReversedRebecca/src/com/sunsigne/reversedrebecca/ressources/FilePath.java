@@ -19,6 +19,7 @@ public class FilePath {
 	public static final String PIXEL_ART = "pixelart.txt";
 	public static final String DRAWING = "drawing.txt";
 	public static final String MENU = "menu.txt";
+	public static final String OPTIONS = "options.txt";
 	public static final String KEY = "key.txt";
 	public static final String PUZZLE = "puzzle.txt";
 	public static final String PUZZLER = "puzzler.txt";
