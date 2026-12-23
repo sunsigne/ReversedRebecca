@@ -130,6 +130,17 @@ WONPUZZLE -> 10-20 = GOTO -> DRAWING:COCKTAIL
 Lorsque la Condition sera vérifiée, l'illustration qui s'appelle « COCKTAIL » sera déverrouillée.
 
 
+
+////// COMIC //////
+
+Le Type de Requête COMIC a exactement le même effet et est soumis aux mêmes règles que Type de Requête DRAWING.
+
+La seule différence avec ce dernier est que COMIC déverrouille une BD au lieu d'une illustration.
+
+Fichier de référence : « ressources/bonus/comics/(cible) ».
+
+
+
 ////// HUD_ADD //////
 
 Le Type de Requête HUD_ADD permet d'ajouter une image dans la HUD, sous les points de vie du joueur.

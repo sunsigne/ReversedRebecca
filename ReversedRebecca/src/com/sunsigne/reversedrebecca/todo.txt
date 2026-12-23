@@ -1,7 +1,8 @@
 
 	////////// VERSION PUBLIQUE ////////////
 
-	(ne faire que lorsqu'une version va sortir)			
+	(ne faire que lorsqu'une version va sortir)
+	pixel art : pour "bonus, il y a écrit "finir le jeu" vers la fin. Remplacer le texte par "finir la démo" (est déjà relié avec l'apparition de DemoScreen)
 	penser à convertir en querty pour les versions anglophones
 	rajouter le ficher icon.png dans le dossier racine
 	supprimer les ressources non utilisées
@@ -31,8 +32,6 @@
 		- créer le combat de pelle
 		- le relier correctement au lvl002
 
-	rr002_athome : ne pas oublier qu'il est possible de laisser des pancakes sur la table ! Dans le cas du rr003_xy, penser à les afficher avec "REBECCAS_ROOM*STILL_PANCAKES_ON_TABLE"
-
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
 		- rr002 : sarah envoye un appel à l'aide sur l'ordi ?
@@ -56,8 +55,12 @@
 			- hard reset (dave n'oublie jamais)
 
 	bonus :
-	- BD (+ relier au hard reset)
-	- vérifier pixel art (il y a écrit "finir le jeu" vers la fin. Ca ne devrait pas plutot être "finir la démo" ?)
+		- BD :
+			- relier au hard reset
+			- "sortir avec Marie" -> (à faire) OU michel ! + implanter condition réelle de déblocage
+			- rendre comptabile le 1 ou 2 pages
+			- système de traduction de dialogue
+
 
 	succès : 
 		- réorganisation

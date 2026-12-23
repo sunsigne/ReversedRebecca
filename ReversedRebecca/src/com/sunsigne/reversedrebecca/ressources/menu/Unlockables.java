@@ -7,6 +7,7 @@ import java.util.Arrays;
 import com.sunsigne.reversedrebecca.ressources.FilePath;
 import com.sunsigne.reversedrebecca.ressources.FileTask;
 import com.sunsigne.reversedrebecca.ressources.menu.achievement.AchievementTask;
+import com.sunsigne.reversedrebecca.ressources.menu.comic.ComicTask;
 import com.sunsigne.reversedrebecca.ressources.menu.drawing.DrawingTask;
 import com.sunsigne.reversedrebecca.ressources.menu.pixelart.PixelArtTask;
 
@@ -18,6 +19,9 @@ public class Unlockables {
 
 		DrawingTask drawing = new DrawingTask();
 		load(drawing.DRAWINGS, drawing, false);
+		
+		ComicTask comic = new ComicTask();
+		load(comic.COMICS, comic, false);
 
 		PixelArtTask pixel = new PixelArtTask();
 		load(pixel.PIXELARTS, pixel, true);
