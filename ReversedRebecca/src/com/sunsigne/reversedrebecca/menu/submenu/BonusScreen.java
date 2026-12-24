@@ -2,6 +2,7 @@ package com.sunsigne.reversedrebecca.menu.submenu;
 
 import com.sunsigne.reversedrebecca.menu.MenuScreen;
 import com.sunsigne.reversedrebecca.menu.TitleScreen;
+import com.sunsigne.reversedrebecca.menu.submenu.bonus.ComicsScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.bonus.CreditsScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.bonus.DrawingsScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.bonus.PixelArtScreen;
@@ -20,7 +21,7 @@ public class BonusScreen extends SubMenuScreen {
 
 		createPixelArtButton();
 		createDrawingsButton();
-		createBDButton();
+		createComicButton();
 		createSettingsButton();
 		createCreditsButton();
 	}
@@ -57,9 +58,9 @@ public class BonusScreen extends SubMenuScreen {
 		createBonusScreenButton(translate("DrawingsButton"), DRAWINGS, 623, 51, onPress);
 	}
 
-	private void createBDButton() {
-		GenericListener onPress = () -> new CreditsScreen();
-		createBonusScreenButton(translate("BDButton"), BD, 206, 155, onPress);
+	private void createComicButton() {
+		GenericListener onPress = () -> new ComicsScreen();
+		createBonusScreenButton(translate("ComicButton"), COMIC, 206, 155, onPress);
 	}
 
 	private void createSettingsButton() {
@@ -76,7 +77,7 @@ public class BonusScreen extends SubMenuScreen {
 
 	public static final PresetMousePos PIXEL_ART = new PresetMousePos(735, 590);
 	public static final PresetMousePos DRAWINGS = new PresetMousePos(1155, 590);
-	public static final PresetMousePos BD = new PresetMousePos(735, 700);
+	public static final PresetMousePos COMIC = new PresetMousePos(735, 700);
 	public static final PresetMousePos SETTINGS = new PresetMousePos(1155, 700);
 	public static final PresetMousePos CREDIT = new PresetMousePos(945, 805);
 
@@ -98,8 +99,8 @@ public class BonusScreen extends SubMenuScreen {
 			pixelArtPressed(e);
 		else if (getPreset() == DRAWINGS)
 			drawingsPressed(e);
-		else if (getPreset() == BD)
-			BDPressed(e);
+		else if (getPreset() == COMIC)
+			COMICPressed(e);
 		else if (getPreset() == SETTINGS)
 			settingsPressed(e);
 		else if (getPreset() == CREDIT)
@@ -110,7 +111,7 @@ public class BonusScreen extends SubMenuScreen {
 
 	private void pixelArtPressed(ButtonEvent e) {
 		if (e.getKey() == ButtonEvent.DOWN)
-			setPreset(BD);
+			setPreset(COMIC);
 		else if (e.getKey() == ButtonEvent.RIGHT)
 			setPreset(DRAWINGS);
 		else if (e.getKey() == ButtonEvent.A)
@@ -126,7 +127,7 @@ public class BonusScreen extends SubMenuScreen {
 			buttons.get(DRAWINGS).mousePressed(null);
 	}
 
-	private void BDPressed(ButtonEvent e) {
+	private void COMICPressed(ButtonEvent e) {
 		if (e.getKey() == ButtonEvent.UP)
 			setPreset(PIXEL_ART);
 		else if (e.getKey() == ButtonEvent.DOWN)
@@ -134,7 +135,7 @@ public class BonusScreen extends SubMenuScreen {
 		else if (e.getKey() == ButtonEvent.RIGHT)
 			setPreset(SETTINGS);
 		else if (e.getKey() == ButtonEvent.A)
-			buttons.get(BD).mousePressed(null);
+			buttons.get(COMIC).mousePressed(null);
 	}
 
 	private void settingsPressed(ButtonEvent e) {
@@ -143,7 +144,7 @@ public class BonusScreen extends SubMenuScreen {
 		else if (e.getKey() == ButtonEvent.DOWN)
 			setPreset(CREDIT);
 		else if (e.getKey() == ButtonEvent.LEFT)
-			setPreset(BD);
+			setPreset(COMIC);
 		else if (e.getKey() == ButtonEvent.A)
 			buttons.get(SETTINGS).mousePressed(null);
 	}
@@ -152,7 +153,7 @@ public class BonusScreen extends SubMenuScreen {
 		if (e.getKey() == ButtonEvent.DOWN)
 			setPreset(BACK);
 		else if (e.getKey() == ButtonEvent.UP)
-			setPreset(BD);
+			setPreset(COMIC);
 		else if (e.getKey() == ButtonEvent.A)
 			buttons.get(CREDIT).mousePressed(null);
 	}
