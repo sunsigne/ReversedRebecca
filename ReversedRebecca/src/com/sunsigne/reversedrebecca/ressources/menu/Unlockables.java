@@ -19,7 +19,7 @@ public class Unlockables {
 
 		DrawingTask drawing = new DrawingTask();
 		load(drawing.DRAWINGS, drawing, false);
-		
+
 		ComicTask comic = new ComicTask();
 		load(comic.COMICS, comic, false);
 
@@ -46,12 +46,16 @@ public class Unlockables {
 	}
 
 	private void updateUserData(String name, String file) {
+		String formatted_name = name;			
+		if (file.equalsIgnoreCase(new ComicTask().COMICS))
+			formatted_name = formatted_name.replace("_1", "").replace("_2", "");
+		
 		file = file.concat(".csv");
-		String value = new FileTask().read(true, name, file);
+		String value = new FileTask().read(true, formatted_name, file);
 		if (value.isEmpty() == false)
 			return;
 
-		String formatted_name = name.replace(".png", "");
+		formatted_name = formatted_name.replace(".png", "");			
 		String content = new FileTask().read(true, file);
 		String new_content = content + System.getProperty("line.separator") + formatted_name + "=false";
 		new FileTask().write(file, new_content);

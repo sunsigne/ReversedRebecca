@@ -15,7 +15,7 @@ public class UnlockableList {
 
 	private static GameList<Achievement> achievement_list = new GameList<>(LISTTYPE.ARRAY);
 	private static HashMap<String, Drawing> drawing_map = new HashMap<>();
-	private static HashMap<String, Comic> comic_map = new HashMap<>();
+	private static GameList<Comic> comic_list = new GameList<>(LISTTYPE.ARRAY);
 	private static GameList<PixelArt> pixelart_list = new GameList<>(LISTTYPE.ARRAY);
 
 	public static GameList<Achievement> getAchievementList() {
@@ -26,8 +26,8 @@ public class UnlockableList {
 		return drawing_map;
 	}
 
-	public static HashMap<String, Comic> getComicMap() {
-		return comic_map;
+	public static GameList<Comic> getComicList() {
+		return comic_list;
 	}
 
 	public static GameList<PixelArt> getPixelArtList() {

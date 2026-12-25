@@ -18,6 +18,7 @@ public class FilePath {
 	public static final String BONUS_TEXT = "bonus_text.txt";
 	public static final String PIXEL_ART = "pixelart.txt";
 	public static final String DRAWING = "drawing.txt";
+	public static final String COMIC = "comic.txt";
 	public static final String MENU = "menu.txt";
 	public static final String OPTIONS = "options.txt";
 	public static final String KEY = "key.txt";

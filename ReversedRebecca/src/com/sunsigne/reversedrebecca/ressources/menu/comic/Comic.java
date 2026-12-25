@@ -7,7 +7,7 @@ public class Comic {
 	public static String file = "comics.csv";
 
 	public Comic(String name) {
-		this.name = name;
+		this.name = name.replace("_1", "").replace("_2", "");
 	}
 
 	public boolean isLocked() {

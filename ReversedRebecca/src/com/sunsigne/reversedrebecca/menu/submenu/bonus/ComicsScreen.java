@@ -8,17 +8,18 @@ import com.sunsigne.reversedrebecca.menu.MenuScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.BonusScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.SubMenuScreen;
 import com.sunsigne.reversedrebecca.object.characteristics.Facing.DIRECTION;
-import com.sunsigne.reversedrebecca.object.menu.AchievementObject;
+import com.sunsigne.reversedrebecca.object.menu.ComicObject;
 import com.sunsigne.reversedrebecca.object.menu.buttons.ButtonObject;
 import com.sunsigne.reversedrebecca.object.menu.buttons.TitleScreenButton;
 import com.sunsigne.reversedrebecca.object.menu.buttons.TitleScreenText;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
+import com.sunsigne.reversedrebecca.ressources.FilePath;
+import com.sunsigne.reversedrebecca.ressources.lang.Translatable;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.ressources.menu.UnlockableList;
-import com.sunsigne.reversedrebecca.ressources.menu.achievement.Achievement;
+import com.sunsigne.reversedrebecca.ressources.menu.comic.Comic;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
-import com.sunsigne.reversedrebecca.system.Size;
 import com.sunsigne.reversedrebecca.system.Window;
 import com.sunsigne.reversedrebecca.system.controllers.gamepad.ButtonEvent;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.PresetMousePos;
@@ -33,8 +34,8 @@ public class ComicsScreen extends SubMenuScreen {
 		super(defaultPreset);
 		this.listStart = listStart;
 
-		loadText();
 		loadComics();
+		loadText();
 		createLeftArrowButton(DIRECTION.LEFT);
 		createRightArrowButton(DIRECTION.RIGHT);
 	}
@@ -56,41 +57,28 @@ public class ComicsScreen extends SubMenuScreen {
 	////////// TEXT ////////////
 
 	private void loadText() {
-		TitleScreenText pixelArt = new TitleScreenText(translate("ComicButton"), Window.WIDHT / 2 - 208, 22);
-		LAYER.MENU.addObject(pixelArt);
+		String title = new Translatable().getTranslatedText(comic.getName() + "_title", FilePath.COMIC);
+		TitleScreenText comic_title = new TitleScreenText(title, Window.WIDHT / 2 - 208, 22);
+		LAYER.MENU.addObject(comic_title);
 	}
 
-	////////// ACHIEVEMENTS ////////////
+	////////// COMICS ////////////
+
+	private Comic comic;
 
 	protected int listStart;
 
 	private int getListEnd() {
-		return listStart + Math.min(2, UnlockableList.getAchievementList().getList().size() - listStart);
+		return listStart + Math.min(1, UnlockableList.getComicList().getList().size() - listStart);
 	}
 
 	private void loadComics() {
-		/*
-		var list = UnlockableList.getAchievementList();
-		boolean newCol = false;
-		int y = 160;
-
+		var list = UnlockableList.getComicList();
 		for (int index = listStart; index < getListEnd(); index++) {
-			int x = newCol ? Size.XS + Window.WIDHT / 2 : Size.L;
-
-			Achievement achievement = list.getList().get(index);
-			AchievementObject achievement_object = new AchievementObject(list.getList().get(index), x, y);
-			LAYER.MENU.addObject(achievement_object);
-
-			if (achievement.getName().equalsIgnoreCase("clickHere") && achievement.isUnlocked() == false)
-				createClickHereButton(achievement_object);
-
-			y = y + 155;
-
-			if (y > 900) {
-				y = 160;
-				newCol = true;
-			}
-		}*/
+			comic = list.getList().get(index);
+			ComicObject comic_object = new ComicObject(comic);
+			LAYER.MENU.addObject(comic_object);
+		}
 	}
 
 	////////// BUTTONS ////////////
@@ -111,7 +99,7 @@ public class ComicsScreen extends SubMenuScreen {
 	}
 
 	private void createRightArrowButton(DIRECTION direction) {
-		if (getListEnd() >= UnlockableList.getAchievementList().getList().size())
+		if (getListEnd() >= UnlockableList.getComicList().getList().size())
 			return;
 
 		GenericListener onPress = () -> showNextComics();
@@ -120,7 +108,7 @@ public class ComicsScreen extends SubMenuScreen {
 
 	////////// BUTTON ACTION ////////////
 
-	private int step = 2;
+	private int step = 1;
 
 	private void showNextComics() {
 		new ComicsScreen(BACK, listStart + step);
@@ -169,7 +157,7 @@ public class ComicsScreen extends SubMenuScreen {
 		}
 
 		else if (e.getKey() == ButtonEvent.RIGHT) {
-			if (getListEnd() < UnlockableList.getAchievementList().getList().size()) {
+			if (getListEnd() < UnlockableList.getComicList().getList().size()) {
 				var sound = arrow_buttons.get(DIRECTION.RIGHT).getSound();
 				new SoundTask().playSound(SOUNDTYPE.SOUND, sound);
 				showNextComics();

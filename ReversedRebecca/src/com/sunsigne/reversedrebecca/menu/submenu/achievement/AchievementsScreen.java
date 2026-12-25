@@ -81,7 +81,7 @@ public class AchievementsScreen extends SubMenuScreen {
 			int x = newCol ? Size.XS + Window.WIDHT / 2 : Size.L;
 
 			Achievement achievement = list.getList().get(index);
-			AchievementObject achievement_object = new AchievementObject(list.getList().get(index), x, y);
+			AchievementObject achievement_object = new AchievementObject(achievement, x, y);
 			LAYER.MENU.addObject(achievement_object);
 
 			if (achievement.getName().equalsIgnoreCase("clickHere") && achievement.isUnlocked() == false)

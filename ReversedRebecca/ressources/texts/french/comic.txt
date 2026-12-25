@@ -1,1 +1,3 @@
-rebeccas_first_day = Sortir avec Marie
+rebeccas_first_day_title = Premier jour de Rebecca
+rebeccas_first_day_text = Sortir avec Marie
+why_mika_disappeared_title= Ce qu'il s'est passé ce soir là

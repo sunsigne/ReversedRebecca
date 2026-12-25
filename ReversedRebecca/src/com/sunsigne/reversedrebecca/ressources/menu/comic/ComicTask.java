@@ -12,27 +12,38 @@ public class ComicTask implements UnlockableTask {
 	@Override
 	public void create(String name) {
 		Comic comic = new Comic(name);
-		var map = UnlockableList.getComicMap();
-		map.put(name, comic);
+		var list = UnlockableList.getComicList();
+
+		for (Comic tempComic : list.getList()) {
+			if (tempComic.getName().equalsIgnoreCase(comic.getName()))
+				return;
+		}
+
+		list.addObject(comic);
 	}
 
 	@Override
 	public void unlock(String name) {
-		var map = UnlockableList.getComicMap();
-		Comic comic = map.get(name.toLowerCase());
+		var list = UnlockableList.getComicList();
 
-		if (comic.isLocked() == false)
-			return;
+		for (Comic tempComic : list.getList()) {
 
-		comic.unlocked();
-		System.out.println("COMIC : " + comic.getName().toUpperCase());
+			String tempName = tempComic.getName().toLowerCase();
+			if (tempName.contains(name.toLowerCase()) == false)
+				continue;
 
+			if (tempComic.isLocked() == false)
+				continue;
+
+			tempComic.unlocked();
+			System.out.println("COMIC : " + tempComic.getName().toUpperCase());
+		}
 	}
 
 	@Override
 	public void reset() {
 		new FileTask().write(Comic.file, "");
-		UnlockableList.getComicMap().clear();
+		UnlockableList.getComicList().clear();
 		new Unlockables().load(COMICS, new ComicTask(), false);
 	}
 

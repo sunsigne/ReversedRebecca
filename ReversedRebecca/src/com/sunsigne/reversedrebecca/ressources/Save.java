@@ -22,6 +22,7 @@ import com.sunsigne.reversedrebecca.piranha.request.memory.data.SaveEraserList;
 import com.sunsigne.reversedrebecca.piranha.request.memory.data.SaveList;
 import com.sunsigne.reversedrebecca.piranha.request.ressources.DrawingRequest;
 import com.sunsigne.reversedrebecca.ressources.menu.achievement.AchievementTask;
+import com.sunsigne.reversedrebecca.ressources.menu.comic.ComicTask;
 import com.sunsigne.reversedrebecca.ressources.menu.drawing.DrawingTask;
 import com.sunsigne.reversedrebecca.ressources.menu.pixelart.PixelArtTask;
 import com.sunsigne.reversedrebecca.world.World;
@@ -190,7 +191,7 @@ public class Save {
 
 	private int getKarmaValueBasedOnYouAre(LevelStats stats) {
 		Request drawing = new DrawingRequest();
-		
+
 		switch (stats.getYouAre()) {
 		case ANGELIC:
 			return 2;
@@ -218,12 +219,12 @@ public class Save {
 		new FileTask().write(file, "");
 		createSaveFile();
 	}
-	
+
 	public void hardResetProgression() {
 		new Save().resetProgression();
 		new DrawingTask().reset();
 		new AchievementTask().reset();
-		// new ComicsTask().reset();
+		new ComicTask().reset();
 		new PixelArtTask().reset();
 	}
 
