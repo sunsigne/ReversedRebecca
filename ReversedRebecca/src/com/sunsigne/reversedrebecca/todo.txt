@@ -57,9 +57,9 @@
 	bonus :
 		- BD :
 			- tester le menu à la manette
-			- rendre comptabile le 1 ou 2 pages
 			- système de traduction de dialogue
-			- "sortir avec Marie" -> (à faire) OU michel ! + implanter condition réelle de déblocage
+			- système de "locked"
+			- "sortir avec Marie" -> (à faire) OU michel !
 
 	succès : 
 		- réorganisation

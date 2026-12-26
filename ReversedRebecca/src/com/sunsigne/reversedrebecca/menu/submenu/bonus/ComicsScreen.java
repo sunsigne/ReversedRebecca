@@ -11,10 +11,7 @@ import com.sunsigne.reversedrebecca.object.characteristics.Facing.DIRECTION;
 import com.sunsigne.reversedrebecca.object.menu.ComicObject;
 import com.sunsigne.reversedrebecca.object.menu.buttons.ButtonObject;
 import com.sunsigne.reversedrebecca.object.menu.buttons.TitleScreenButton;
-import com.sunsigne.reversedrebecca.object.menu.buttons.TitleScreenText;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
-import com.sunsigne.reversedrebecca.ressources.FilePath;
-import com.sunsigne.reversedrebecca.ressources.lang.Translatable;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.ressources.menu.UnlockableList;
 import com.sunsigne.reversedrebecca.ressources.menu.comic.Comic;
@@ -34,8 +31,7 @@ public class ComicsScreen extends SubMenuScreen {
 		super(defaultPreset);
 		this.listStart = listStart;
 
-		loadComics();
-		loadText();
+		LAYER.MENU.addObject(comics[listStart]);
 		createLeftArrowButton(DIRECTION.LEFT);
 		createRightArrowButton(DIRECTION.RIGHT);
 	}
@@ -47,6 +43,19 @@ public class ComicsScreen extends SubMenuScreen {
 		return "back";
 	}
 
+	private static ComicObject[] comics;
+
+	public static void loadRessources() {
+		var list = UnlockableList.getComicList();
+		comics = new ComicObject[list.getList().size()];
+
+		for (int index = 0; index < list.getList().size(); index++) {
+			Comic comic = list.getList().get(index);
+			ComicObject comic_object = new ComicObject(comic);
+			comics[index] = comic_object;
+		}
+	}
+	
 	////////// SUB MENU ////////////
 
 	@Override
@@ -54,31 +63,12 @@ public class ComicsScreen extends SubMenuScreen {
 		return new BonusScreen(BACK);
 	}
 
-	////////// TEXT ////////////
-
-	private void loadText() {
-		String title = new Translatable().getTranslatedText(comic.getName() + "_title", FilePath.COMIC);
-		TitleScreenText comic_title = new TitleScreenText(title, Window.WIDHT / 2 - 208, 22);
-		LAYER.MENU.addObject(comic_title);
-	}
-
 	////////// COMICS ////////////
-
-	private Comic comic;
 
 	protected int listStart;
 
 	private int getListEnd() {
 		return listStart + Math.min(1, UnlockableList.getComicList().getList().size() - listStart);
-	}
-
-	private void loadComics() {
-		var list = UnlockableList.getComicList();
-		for (int index = listStart; index < getListEnd(); index++) {
-			comic = list.getList().get(index);
-			ComicObject comic_object = new ComicObject(comic);
-			LAYER.MENU.addObject(comic_object);
-		}
 	}
 
 	////////// BUTTONS ////////////

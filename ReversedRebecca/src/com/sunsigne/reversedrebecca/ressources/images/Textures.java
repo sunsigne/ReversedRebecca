@@ -18,6 +18,8 @@ public class Textures {
 		loadRessources("textures/puzzler");
 		loadRessources("textures/techtree");
 		loadRessources("textures/tools");
+		loadRessources("bonus/drawings");
+		loadRessources("bonus/comics");
 	}
 
 	public void loadRessources(String path) {

@@ -35,6 +35,7 @@ import com.sunsigne.reversedrebecca.physic.natural.independant.RefreshProcessorL
 import com.sunsigne.reversedrebecca.physic.natural.independant.SingleInteractivityLaw;
 import com.sunsigne.reversedrebecca.physic.natural.independant.UpdateLayersLaw;
 import com.sunsigne.reversedrebecca.physic.natural.independant.UpgradeChatTextQualityLaw;
+import com.sunsigne.reversedrebecca.physic.natural.independant.UpgradeComicsQualityLaw;
 import com.sunsigne.reversedrebecca.physic.natural.independant.WaitforLaw;
 
 public class PhysicLinker {
@@ -67,6 +68,7 @@ public class PhysicLinker {
 	private static final IndependantLaw I_INTERACT = new SingleInteractivityLaw().getIndependantLaw();
 	private static final IndependantLaw I_LAYER = new UpdateLayersLaw().getIndependantLaw();
 	private static final IndependantLaw I_CHAT = new UpgradeChatTextQualityLaw().getIndependantLaw();
+	private static final IndependantLaw I_COMIC = new UpgradeComicsQualityLaw().getIndependantLaw();
 	private static final IndependantLaw I_WAITFOR = new WaitforLaw().getIndependantLaw();
 
 	@SuppressWarnings("unused")
@@ -88,10 +90,10 @@ public class PhysicLinker {
 			I_BLINKING, I_HIGHLIGHT, I_DEATH, I_LOADING, I_INTERACT, I_WAITFOR, D_SWIFT, D_HITBOX };
 	public static final PhysicLaw[] PIRANHA = { C_COLLISION, C_SHAKE, I_HIGHLIGHT, I_INTERACT, I_WAITFOR, D_HITBOX };
 	public static final PhysicLaw[] PLAYER = { C_VELOCITY, C_GOAL, C_COLLISION, C_TILE, C_PATH, C_CAMERA, C_SHAKE,
-			I_BLINKING, I_DRUNK, I_FADE_PUZZLE, I_HIGHLIGHT, I_DEATH, I_LOADING, I_MOUSE, I_PLAYER, I_WAITFOR, D_SWIFT, D_HITBOX,
-			D_WALLPASS };
-	public static final PhysicLaw[] WORLD = { C_SHAKE, I_BLINKING, I_CAMERA_ZOOM, I_EXPLOSION, I_FADE_MENU,
-			I_LOADING, I_PSYCHO, I_INTERACT, I_LAYER, D_MULTI, D_CRIT };
+			I_BLINKING, I_DRUNK, I_FADE_PUZZLE, I_HIGHLIGHT, I_DEATH, I_LOADING, I_MOUSE, I_PLAYER, I_WAITFOR, D_SWIFT,
+			D_HITBOX, D_WALLPASS };
+	public static final PhysicLaw[] WORLD = { C_SHAKE, I_BLINKING, I_CAMERA_ZOOM, I_EXPLOSION, I_FADE_MENU, I_LOADING,
+			I_PSYCHO, I_INTERACT, I_LAYER, D_MULTI, D_CRIT };
 	public static final PhysicLaw[] LIGHT = { C_SHAKE, I_DRUNK, I_EXPLOSION, I_LOADING };
 
 	public static final PhysicLaw[] ANIMATION = { C_VELOCITY, C_SHAKE, I_EXPLOSION };
@@ -100,7 +102,7 @@ public class PhysicLinker {
 	public static final PhysicLaw[] COLLISIONNER = { I_LOADING, C_COLLISION, C_SHAKE, D_HITBOX };
 	public static final PhysicLaw[] HUD = { I_HUD, I_LOADING };
 	public static final PhysicLaw[] MOVER = { C_VELOCITY, C_SHAKE, I_LOADING };
-	public static final PhysicLaw[] MENU = { C_SHAKE, I_FADE_MENU, I_LOADING, D_HITBOX };
+	public static final PhysicLaw[] MENU = { C_SHAKE, I_FADE_MENU, I_LOADING, I_COMIC, D_HITBOX };
 	public static final PhysicLaw[] PROJECTILE = { C_VELOCITY, C_COLLISION, C_SHAKE, D_HITBOX };
 	public static final PhysicLaw[] PUZZLE = { C_SHAKE, I_FADE_PUZZLE, I_MOUSE, D_HITBOX };
 	public static final PhysicLaw[] PUZZLE_HACK = { C_SHAKE, I_FADE_PUZZLE, I_MOUSE, I_HACK, D_HITBOX };

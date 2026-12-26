@@ -3,6 +3,7 @@ package com.sunsigne.reversedrebecca.object.menu;
 import java.awt.Color;
 import java.awt.Font;
 import java.awt.Graphics;
+import java.awt.image.BufferedImage;
 
 import com.sunsigne.reversedrebecca.object.GameObject;
 import com.sunsigne.reversedrebecca.object.characteristics.Facing.DIRECTION;
@@ -11,8 +12,10 @@ import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.ressources.FilePath;
 import com.sunsigne.reversedrebecca.ressources.font.FontTask;
+import com.sunsigne.reversedrebecca.ressources.images.ImageTask;
 import com.sunsigne.reversedrebecca.ressources.lang.Translatable;
 import com.sunsigne.reversedrebecca.ressources.menu.comic.Comic;
+import com.sunsigne.reversedrebecca.ressources.menu.comic.ComicTask;
 import com.sunsigne.reversedrebecca.system.Size;
 import com.sunsigne.reversedrebecca.system.Window;
 import com.sunsigne.reversedrebecca.system.mainloop.TickFree;
@@ -20,9 +23,10 @@ import com.sunsigne.reversedrebecca.system.mainloop.TickFree;
 public class ComicObject extends GameObject implements TickFree {
 
 	public ComicObject(Comic comic) {
-		super(Window.WIDHT / 2 + Size.L, 160, 5 * Size.XL, Size.L);
+		super(Window.WIDHT / 2 - 4 * Size.M, 10, 8 * Size.M, 6 * Size.XL);
 		this.comic = comic;
 		this.locked = comic.isLocked();
+		getImage(0);
 	}
 
 	private Comic comic;
@@ -63,12 +67,34 @@ public class ComicObject extends GameObject implements TickFree {
 
 	private final Font fontText = new FontTask().createNewFont("dogicabold.ttf", 18f);
 
+	private BufferedImage[] pages;
+
+	private BufferedImage getImage(int page) {
+		if (pages != null)
+			return pages[page];
+
+		pages = new BufferedImage[3];
+		String path = "bonus/" + new ComicTask().COMICS + "/";
+
+		pages[0] = new ImageTask().loadImage(path + comic.getName().toLowerCase(), true);
+		pages[1] = new ImageTask().loadImage(path + comic.getName().toLowerCase() + "_1", true);
+		pages[2] = new ImageTask().loadImage(path + comic.getName().toLowerCase() + "_2", true);
+
+		return pages[page];
+	}
+
 	////////// RENDER ////////////
 
 	@Override
 	public void render(Graphics g) {
-		//var image = locked ? achievement.getImage() : achievement.getImageLocked();
-		//g.drawImage(image, getX(), getY(), getWidth(), getHeight(), null);
+		int gap = 400;
+
+		if (getImage(0) != null)
+			g.drawImage(getImage(0), getX(), getY(), getWidth(), getHeight(), null);
+		else {
+			g.drawImage(getImage(1), getX() - gap, getY(), getWidth(), getHeight(), null);
+			g.drawImage(getImage(2), getX() + gap, getY(), getWidth(), getHeight(), null);
+		}
 
 		if (locked)
 			drawText(g);
