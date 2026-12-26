@@ -1,7 +1,6 @@
 package com.sunsigne.reversedrebecca.object.menu;
 
 import java.awt.Color;
-import java.awt.Font;
 import java.awt.Graphics;
 import java.awt.image.BufferedImage;
 
@@ -11,7 +10,6 @@ import com.sunsigne.reversedrebecca.pattern.render.TextDecoration;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.ressources.FilePath;
-import com.sunsigne.reversedrebecca.ressources.font.FontTask;
 import com.sunsigne.reversedrebecca.ressources.images.ImageTask;
 import com.sunsigne.reversedrebecca.ressources.lang.Translatable;
 import com.sunsigne.reversedrebecca.ressources.menu.comic.Comic;
@@ -43,14 +41,27 @@ public class ComicObject extends GameObject implements TickFree {
 	////////// TEXT ////////////
 
 	private String text;
+	private ComicLine[] lines;
 
 	public String getText() {
 		if (text == null) {
 			if (locked)
 				return text;
 
-			String value = comic.getName() + "_text";
-			text = new Translatable().getTranslatedText(value, FilePath.COMIC);
+			Translatable translate = new Translatable();
+
+			String value = comic.getName() + "_locked";
+			text = translate.getTranslatedText(value, FilePath.COMIC);
+
+			lines = new ComicLine[30];
+			for (int index = 0; index < 30; index++) {
+
+				String data = translate.getStrictTranslatedText(comic.getName() + "_" + index, FilePath.COMIC);
+				if (data.isEmpty())
+					break;
+
+				lines[index] = new ComicLine(data);
+			}
 		}
 
 		return text;
@@ -64,8 +75,6 @@ public class ComicObject extends GameObject implements TickFree {
 	}
 
 	////////// TEXTURE ////////////
-
-	private final Font fontText = new FontTask().createNewFont("dogicabold.ttf", 18f);
 
 	private BufferedImage[] pages;
 
@@ -99,16 +108,30 @@ public class ComicObject extends GameObject implements TickFree {
 			g.drawImage(getImage(2), getX() + gap, getY(), getWidth(), getHeight(), null);
 		}
 
-		if (locked)
+		getText();
+		if (lines != null)
 			drawText(g);
+
+		// refresh();
 	}
 
 	private void drawText(Graphics g) {
-		Color text_color = Color.WHITE;
-		Color shadow_color = Color.BLACK;
-		int[] rect = new int[] { getX() + Size.XL + 2, getY() + getHeight(), getWidth(), getHeight() };
-		new TextDecoration().drawShadowedString(g, fontText, getText(), text_color, shadow_color, DIRECTION.LEFT, rect);
+		for (int index = 0; index < 30; index++) {
+			if (lines[index] == null)
+				break;
 
+			String[] tempLines = lines[index].getText().split("@");
+			for (int line = 0; line < tempLines.length; line++) {
+				int[] rect = { lines[index].getX(), lines[index].getY() + line * lines[index].getHeight(), 0, 0 };
+				new TextDecoration().drawCenteredString(g, lines[index].getFont(), tempLines[line], Color.BLACK,
+						DIRECTION.NULL, rect);
+			}
+		}
+	}
+	
+	public void refresh() {
+		lines = null;
+		text = null;
 	}
 
 }

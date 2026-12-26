@@ -1,3 +1,7 @@
-rebeccas_first_day_title = Premier jour de Rebecca
-rebeccas_first_day_text = Sortir avec Marie
-why_mika_disappeared_title= Ce qu'il s'est passé ce soir là
+rebeccas_first_day_locked = Sortir avec Marie
+rebeccas_first_day_0 = 532*38*15*12*Votre parcours est très intéressant, mademoiselle.@Il n'y a aucun doute que vos compétences seront@très utiles à notre équipe !
+rebeccas_first_day_1 = 796*38*15*12*Ça me rappelle dans ma@jeunesse, quand blablabla bla@bla bla, blabla bla! bla.
+rebeccas_first_day_2 = 285*318*15*12*blablabla bla bla blabla! bla@bla bla, blabla bla! bla blablabla...
+rebeccas_first_day_3 = 772*305*15*12*Laisse, Joseph. Je vais prendre le relais...
+rebeccas_first_day_4 = 848*358*15*12*Mademoiselle,@je vais vous@faire visiter@le...
+rebeccas_first_day_5 = 845*442*15*18*Oh!
