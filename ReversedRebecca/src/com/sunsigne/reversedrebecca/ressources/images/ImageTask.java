@@ -5,6 +5,8 @@ import java.awt.Graphics2D;
 import java.awt.RenderingHints;
 import java.awt.Transparency;
 import java.awt.image.BufferedImage;
+import java.awt.image.ConvolveOp;
+import java.awt.image.Kernel;
 import java.io.File;
 import java.net.URL;
 
@@ -44,7 +46,7 @@ public class ImageTask {
 	}
 
 	// usefull function for high quality images (ex : comics)
-	public BufferedImage loadImage(String path, int width, int height, boolean nullIfError) {
+	public BufferedImage loadImage(String path, int width, int height, float blur, boolean nullIfError) {
 
 		String path0 = "/" + FilePath.RESSOURCES_PATH + path + ".png";
 		String resizedKey = path0 + "_" + width + "x" + height;
@@ -60,17 +62,16 @@ public class ImageTask {
 		if (original.getWidth() == width && original.getHeight() == height)
 			return original;
 
-		resizedImage = resizeImage(original, width, height);
+		resizedImage = resizeImage(original, width, height, blur);
 		ImageList.registerImage(resizedKey, resizedImage);
 		return resizedImage;
 	}
-	
-	private BufferedImage resizeImage(BufferedImage image, int width, int height) {
+
+	private BufferedImage resizeImage(BufferedImage image, int width, int height, float blur) {
 		if (image == null)
 			return null;
 
-		int type = (image.getTransparency() == Transparency.OPAQUE) 
-				? BufferedImage.TYPE_INT_RGB 
+		int type = (image.getTransparency() == Transparency.OPAQUE) ? BufferedImage.TYPE_INT_RGB
 				: BufferedImage.TYPE_INT_ARGB;
 
 		BufferedImage current = image;
@@ -88,6 +89,19 @@ public class ImageTask {
 			g2d.drawImage(current, 0, 0, w, h, null);
 			g2d.dispose();
 			current = step;
+		}
+
+		// Application du flou paramétrable (entre 0.0f et 1.0f)
+		if (blur > 0f) {
+			float strength = Math.min(1.0f, blur);
+			float center = 1.0f - (strength * 0.8f);
+			float side = (1.0f - center) / 8.0f;
+
+			float[] matrix = { side, side, side, side, center, side, side, side, side };
+
+			Kernel kernel = new Kernel(3, 3, matrix);
+			ConvolveOp op = new ConvolveOp(kernel, ConvolveOp.EDGE_NO_OP, null);
+			current = op.filter(current, null);
 		}
 
 		// Rendu final en haute qualité (Bicubique)

@@ -76,9 +76,12 @@ public class ComicObject extends GameObject implements TickFree {
 		pages = new BufferedImage[3];
 		String path = "bonus/" + new ComicTask().COMICS + "/";
 
-		pages[0] = new ImageTask().loadImage(path + comic.getName().toLowerCase(), true);
-		pages[1] = new ImageTask().loadImage(path + comic.getName().toLowerCase() + "_1", true);
-		pages[2] = new ImageTask().loadImage(path + comic.getName().toLowerCase() + "_2", true);
+		pages[0] = new ImageTask().loadImage(path + comic.getName().toLowerCase(), getWidth(), getHeight(), 0.15f,
+				true);
+		pages[1] = new ImageTask().loadImage(path + comic.getName().toLowerCase() + "_1", getWidth(), getHeight(),
+				0.15f, true);
+		pages[2] = new ImageTask().loadImage(path + comic.getName().toLowerCase() + "_2", getWidth(), getHeight(),
+				0.15f, true);
 
 		return pages[page];
 	}
@@ -87,7 +90,7 @@ public class ComicObject extends GameObject implements TickFree {
 
 	@Override
 	public void render(Graphics g) {
-		int gap = 400;
+		int gap = 420;
 
 		if (getImage(0) != null)
 			g.drawImage(getImage(0), getX(), getY(), getWidth(), getHeight(), null);
