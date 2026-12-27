@@ -57,7 +57,6 @@
 	bonus :
 		- BD :
 			- tester le menu à la manette
-			- traduire en anglais
 			- système de "locked"
 			- "sortir avec Marie" -> (à faire) OU michel !
 
