@@ -12,6 +12,7 @@ import com.sunsigne.reversedrebecca.object.menu.ComicObject;
 import com.sunsigne.reversedrebecca.object.menu.buttons.ButtonObject;
 import com.sunsigne.reversedrebecca.object.menu.buttons.TitleScreenButton;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
+import com.sunsigne.reversedrebecca.pattern.render.RectDecoration.RECTSIZE;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.ressources.menu.UnlockableList;
 import com.sunsigne.reversedrebecca.ressources.menu.comic.Comic;
@@ -34,6 +35,7 @@ public class ComicsScreen extends SubMenuScreen {
 		LAYER.MENU.addObject(comics[listStart]);
 		createLeftArrowButton(DIRECTION.LEFT);
 		createRightArrowButton(DIRECTION.RIGHT);
+		buttons.get(BACK).setRectsize(RECTSIZE.CUSTOM_RESET_BUTTON);
 	}
 
 	////////// NAME ////////////
