@@ -1,5 +1,6 @@
 package com.sunsigne.reversedrebecca.ressources.menu.comic;
 
+import com.sunsigne.reversedrebecca.menu.submenu.bonus.ComicsScreen;
 import com.sunsigne.reversedrebecca.ressources.FileTask;
 import com.sunsigne.reversedrebecca.ressources.menu.UnlockableList;
 import com.sunsigne.reversedrebecca.ressources.menu.UnlockableTask;
@@ -45,6 +46,7 @@ public class ComicTask implements UnlockableTask {
 		new FileTask().write(Comic.file, "");
 		UnlockableList.getComicList().clear();
 		new Unlockables().load(COMICS, new ComicTask(), false);
+		ComicsScreen.loadRessources();
 	}
 
 }

@@ -56,8 +56,8 @@
 
 	bonus :
 		- BD :
-			- système de "locked"
 			- "sortir avec Marie" -> (à faire) OU michel !
+			- implanter la conditon réelle IG
 
 	succès : 
 		- réorganisation
