@@ -37,6 +37,7 @@ public class ComicTask implements UnlockableTask {
 				continue;
 
 			tempComic.unlocked();
+			ComicsScreen.loadRessources();
 			System.out.println("COMIC : " + tempComic.getName().toUpperCase());
 		}
 	}

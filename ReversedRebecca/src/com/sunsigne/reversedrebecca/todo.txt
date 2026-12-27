@@ -54,11 +54,6 @@
 			- dessin (dave chaise)
 			- hard reset (dave n'oublie jamais)
 
-	bonus :
-		- BD :
-			- "sortir avec Marie" -> (à faire) OU michel !
-			- implanter la conditon réelle IG
-
 	succès : 
 		- réorganisation
 		- supprimer "hidden"
