@@ -66,11 +66,10 @@
 
 	fins : trouver un moyen de tuyauter le joueur sur le moyen d'obtenir les différentes fins (succés ? pas convaincu que c'est une bonne idée d'utiliser ce système. Peut-être Dave ?)
 
-	mettre à jour les metadata des musiques (woman of steel par exemple, n'a pas le bon titre)
 	10h - faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux	
 	réorganiser le dossier "$working"
 	
-	////////// EXPERIENCE UTILISATEUR ////////////
+	////////// EXPERIENCE UTILISATEUR /////////
 	
 	note : puzzle : cliquer = impact
 
