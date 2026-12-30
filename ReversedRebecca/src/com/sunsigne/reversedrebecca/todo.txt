@@ -31,6 +31,7 @@
 	puzzle : 
 		- créer le combat de pelle
 		- le relier correctement au lvl002
+		- le AttackPuzzle est tempoirairement relié à la porte
 
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
@@ -46,6 +47,7 @@
 		- twitch de fain : dave arrive et dit à Rebecca qu'il est temps d'avoir une conversation avec Florian (le nom de l'utilisateur)
 
 	dave :
+	- refaire dave d'intro
 	- sauvegarder la mémoire de dave dans un dossier à part (qui ne se désinstalle pas lorsqu'on désinstalle le jeu) ? (même pb avec succès "the end ?" - psychopathe)
 	- dans les dave lvl, il pourrait éventuellement courrir lorsque le joueur fait une speedrun
 	- lorsqu'on lance le jeu pour la 1ère fois, Dave doit prévenir que le jeu sauvegarde tout seul
