@@ -41,7 +41,7 @@ public abstract class AttackPuzzle extends Puzzle {
 	protected void createPlayer() {
 		AttackLivingObject player = getPlayer();
 		player.setX(getCol(2));
-		player.setY(getRow(2) + 3 * Size.XS);
+		player.setY(getRow(2) + 1 * Size.XS);
 		player.setFacing(DIRECTION.RIGHT);
 
 		LAYER.PUZZLE.addObject(player);
@@ -51,8 +51,8 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	protected void createFighter() {
 		AttackLivingObject fighter = getFighter();
-		fighter.setX(getCol(6));
-		fighter.setY(getRow(2) + 3 * Size.XS);
+		fighter.setX(getCol(9)+ 3 * Size.XS);
+		fighter.setY(getRow(2) + 1 * Size.XS);
 		fighter.setFacing(DIRECTION.LEFT);
 
 		LAYER.PUZZLE.addObject(fighter);
@@ -67,9 +67,13 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	////////// TICK ////////////
 
+	private int time = 240;
+	
 	@Override
 	public void tick() {
-
+		time--;
+		if(time <= 0)
+			closePuzzle(false);
 	}
 
 	////////// TEXTURE ////////////

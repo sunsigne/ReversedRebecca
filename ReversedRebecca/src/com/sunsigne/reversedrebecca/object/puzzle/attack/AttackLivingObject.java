@@ -49,8 +49,13 @@ public class AttackLivingObject extends PuzzleObject
 
 	////////// POSITION ////////////
 
+	private int initX;
+
 	@Override
 	public void setX(int x) {
+		if (initX == 0)
+			initX = x;
+
 		super.setX(x);
 		if (living != null)
 			living.setX(x);
@@ -62,12 +67,6 @@ public class AttackLivingObject extends PuzzleObject
 		if (living != null)
 			living.setY(y);
 	}
-
-	public void setGapX(int gapX) {
-		this.gapX = gapX;
-	}
-
-	private int chargeX = getPuzzle().getCol(6);
 
 	////////// VELOCICY ////////////
 
@@ -111,10 +110,11 @@ public class AttackLivingObject extends PuzzleObject
 	}
 
 	protected void setChargeing(boolean chargeing) {
-		if (chargeing == false)
-			setGapX(0);
-		else
-			setGapX(chargeX);
+		if (chargeing == false) {
+			hit = false;
+			setX(initX);
+			setVelX(0);
+		}
 
 		this.chargeing = chargeing;
 	}
@@ -128,9 +128,9 @@ public class AttackLivingObject extends PuzzleObject
 
 	////////// TICK ////////////
 
-	private int time;
 	private int recovering;
-	private int CHARGEING_TIME = 30;
+	private int speed = 8;
+	private boolean hit;
 
 	@Override
 	public void tick() {
@@ -144,10 +144,42 @@ public class AttackLivingObject extends PuzzleObject
 		if (chargeing == false)
 			return;
 
-		time++;
-		if (time == CHARGEING_TIME) {
-			time = 0;
-			setChargeing(false);
+		int speed = getFacing() == DIRECTION.RIGHT ? this.speed : -this.speed;
+		int maxX = getFacing() == DIRECTION.RIGHT ? getPuzzle().getCol(8) : getPuzzle().getCol(4);
+
+		if (speed > 0) {
+			// approching
+			if (getX() < maxX && hit == false)
+				setVelX(getVelX() + speed);
+			// hitting
+			if (getX() >= maxX && hit == false) {
+				hit = true;
+				setVelX(-getVelX() - speed);
+			}
+			// receding
+			if (getX() > initX && hit == true)
+				setVelX(getVelX() + speed);
+			// stopping
+			if (getX() <= initX && hit == true)
+				setChargeing(false);
+
+		}
+
+		if (speed < 0) {
+			// approching
+			if (getX() > maxX && hit == false)
+				setVelX(getVelX() + speed);
+			// hitting
+			if (getX() <= maxX && hit == false) {
+				hit = true;
+				setVelX(-getVelX() - speed);
+			}
+			// receding
+			if (getX() < initX && hit == true)
+				setVelX(getVelX() + speed);
+			// stopping
+			if (getX() >= initX && hit == true)
+				setChargeing(false);
 		}
 	}
 
@@ -183,14 +215,12 @@ public class AttackLivingObject extends PuzzleObject
 		return getAnimation().getImage();
 	}
 
-	private int gapX;
-
 	@Override
 	public void render(Graphics g) {
 		if (recovering > 0 && recovering % 4 == 0 && shouldBlink)
 			return;
 
-		g.drawImage(getImage(), getX() + gapX, getY(), getWidth(), getHeight(), null);
+		g.drawImage(getImage(), getX(), getY(), getWidth(), getHeight(), null);
 	}
 
 	////////// KEYBOARD ////////////
