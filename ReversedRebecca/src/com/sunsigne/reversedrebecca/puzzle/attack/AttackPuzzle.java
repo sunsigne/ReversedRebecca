@@ -5,7 +5,10 @@ import java.awt.Graphics;
 
 import com.sunsigne.reversedrebecca.characteristics.tools.ToolPlayer;
 import com.sunsigne.reversedrebecca.object.characteristics.Facing.DIRECTION;
+import com.sunsigne.reversedrebecca.object.puzzle.attack.ATTACK_CARD_TYPE;
+import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackCardObject;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackLivingObject;
+import com.sunsigne.reversedrebecca.pattern.RandomGenerator;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListenerBoolean;
 import com.sunsigne.reversedrebecca.pattern.render.TransluantLayer;
@@ -36,6 +39,24 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	////////// PUZZLE ////////////
 
+	private AttackCardObject[] card = new AttackCardObject[getCardAmount()];
+
+	public abstract AttackCardObject getCard(Puzzle puzzle, boolean critical, int x, int y, ATTACK_CARD_TYPE type);
+
+	public abstract int getCardAmount(); // (amount) or (amount)
+
+	protected void createCards() {
+		int radCrit = isCritical ? new RandomGenerator().getIntBetween(0, getCardAmount() - 1) : -1;
+		int row = getRow(2);
+		int col = getCol(4);
+
+		for (int index = 0; index < getCardAmount(); index++) {
+			row = getRow(2) + index * 400;
+			card[index] = getCard(this, index == radCrit, row, col, ATTACK_CARD_TYPE.getRandom());
+			LAYER.PUZZLE.addObject(card[index]);
+		}
+	}
+
 	public abstract AttackLivingObject getPlayer();
 
 	protected void createPlayer() {
@@ -51,7 +72,7 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	protected void createFighter() {
 		AttackLivingObject fighter = getFighter();
-		fighter.setX(getCol(9)+ 3 * Size.XS);
+		fighter.setX(getCol(9) + 3 * Size.XS);
 		fighter.setY(getRow(2) + 1 * Size.XS);
 		fighter.setFacing(DIRECTION.LEFT);
 
@@ -68,11 +89,11 @@ public abstract class AttackPuzzle extends Puzzle {
 	////////// TICK ////////////
 
 	private int time = 240;
-	
+
 	@Override
 	public void tick() {
 		time--;
-		if(time <= 0)
+		if (time <= 0)
 			closePuzzle(false);
 	}
 

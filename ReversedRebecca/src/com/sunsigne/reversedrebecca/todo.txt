@@ -29,9 +29,14 @@
 			(direction le workshop seule, puis blast-X, puis chez soit : comme pour psychopath)
 	 
 	puzzle : 
-		- créer le combat de pelle
-		- le relier correctement au lvl002
-		- le AttackPuzzle est tempoirairement relié à la porte
+		- relier au lvl002
+		- ajouter des sons de hit
+		
+		temporaire :
+			- le AttackPuzzle relié à la porte
+			- l'ennemi est statique (c'est policegrade)
+			- l'animation se joue à n'importe quel input
+			- AttackPuzzle lance un timer de défaite
 
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
