@@ -5,6 +5,9 @@ import java.awt.Graphics;
 
 import com.sunsigne.reversedrebecca.characteristics.tools.ToolPlayer;
 import com.sunsigne.reversedrebecca.object.characteristics.Facing.DIRECTION;
+import com.sunsigne.reversedrebecca.object.hud.HUD;
+import com.sunsigne.reversedrebecca.object.hud.HUDHealth;
+import com.sunsigne.reversedrebecca.object.hud.HUDList;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.ATTACK_CARD_TYPE;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackCardObject;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackLivingObject;
@@ -117,10 +120,34 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	////////// RENDER ////////////
 
+	private HUD hud;
+
+	private HUD getHUDHealth() {
+		if (hud == null) {
+			for (HUD tempHUD : HUDList.getList().getList()) {
+				if (tempHUD instanceof HUDHealth)
+					hud = tempHUD;
+			}
+		}
+		return hud;
+	}
+
 	@Override
 	public void render(Graphics g) {
 		Color yellow = new Color(210, 190, 90, 240);
 		new TransluantLayer().drawPuzzle(g, yellow);
+
+		drawHealth(g);
+	}
+
+	private void drawHealth(Graphics g) {
+		int x = getHUDHealth().getX();
+		int y = getHUDHealth().getY();
+		getHUDHealth().setX(getCol(1));
+		getHUDHealth().setY(getRow(1));
+		getHUDHealth().render(g);
+		getHUDHealth().setX(x);
+		getHUDHealth().setY(y);
 	}
 
 }

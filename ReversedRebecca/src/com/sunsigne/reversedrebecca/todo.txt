@@ -33,7 +33,6 @@
 		- faire le critique
 		- relier au rééel puzzler
 		- ajouter le bonk
-		- afficher les coeurs
 		
 		temporaire :
 			- le AttackPuzzle est relié à la porte

@@ -7,9 +7,11 @@ import com.sunsigne.reversedrebecca.object.characteristics.Facing;
 import com.sunsigne.reversedrebecca.object.piranha.living.LivingObject;
 import com.sunsigne.reversedrebecca.object.piranha.living.NPC;
 import com.sunsigne.reversedrebecca.object.piranha.living.animation.LivingAnimation;
+import com.sunsigne.reversedrebecca.object.piranha.living.player.Player;
 import com.sunsigne.reversedrebecca.object.puzzle.PuzzleObject;
 import com.sunsigne.reversedrebecca.pattern.FormattedString;
 import com.sunsigne.reversedrebecca.pattern.GameTimer;
+import com.sunsigne.reversedrebecca.pattern.player.PlayerFinder;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
@@ -102,14 +104,19 @@ public class AttackLivingObject extends PuzzleObject implements Facing {
 
 	private boolean chargeing;
 	private boolean shouldBlink;
-	private boolean isDead;
+
+	private boolean isDead() {
+		if (living == null)
+			return false;
+		return living.isDead();
+	}
 
 	public boolean isChargeing() {
 		return chargeing;
 	}
 
 	public void setChargeing(boolean chargeing) {
-		if (isDead)
+		if (isDead())
 			return;
 
 		if (chargeing == false) {
@@ -130,6 +137,10 @@ public class AttackLivingObject extends PuzzleObject implements Facing {
 	}
 
 	public void recovering(int delay) {
+		Player player = new PlayerFinder().getPlayer();
+		if(living != null && player != null && living.getName().toLowerCase().contains(player.getName().toLowerCase()) && player.getHp() == 1)
+			living.removeHp(999);
+		
 		new GameTimer(delay, true, () -> {
 			shouldBlink = true;
 			recovering = 25;
@@ -268,7 +279,7 @@ public class AttackLivingObject extends PuzzleObject implements Facing {
 	////////// RENDER ////////////
 
 	private LivingAnimation getAnimation() {
-		if (isDead == false)
+		if (isDead() == false)
 			return standingAnimation;
 		else
 			return koAnimation;

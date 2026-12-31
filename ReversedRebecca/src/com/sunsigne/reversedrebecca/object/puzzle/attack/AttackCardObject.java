@@ -23,6 +23,7 @@ import com.sunsigne.reversedrebecca.ressources.images.SheetableImage;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
 import com.sunsigne.reversedrebecca.system.Size;
+import com.sunsigne.reversedrebecca.system.Window;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseController;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.MousePos;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseUserEvent;
@@ -92,7 +93,7 @@ public class AttackCardObject extends PuzzleObject
 			puzzle.getPlayer().setChargeing(true);
 			puzzle.getFighter().recovering(10);
 		}
-			
+
 		else {
 			puzzle.getFighter().setChargeing(true);
 			puzzle.getPlayer().setDodging(true);
@@ -103,17 +104,21 @@ public class AttackCardObject extends PuzzleObject
 	}
 
 	private void hurtPlayer() {
-		((AttackPuzzle) getPuzzle()).getPlayer().recovering(0);		
+		((AttackPuzzle) getPuzzle()).getPlayer().recovering(0);
 		new SoundTask().playSound(SOUNDTYPE.SOUND, "fail");
-		
+
 		Player player = new PlayerFinder().getPlayer();
 		if (player == null)
 			return;
 
 		player.removeHp();
-		if (player.isDead())
+		if (player.isDead()) {
 			LifeAndDeathLaw.kill(player);
+			initY = 2 * Window.HEIGHT; // make the card disappear
+			return;
+		}
 
+		player.setRecovering(false);
 		removeObject();
 	}
 
