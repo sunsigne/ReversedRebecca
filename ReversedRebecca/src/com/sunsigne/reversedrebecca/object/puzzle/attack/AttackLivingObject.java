@@ -9,6 +9,7 @@ import com.sunsigne.reversedrebecca.object.piranha.living.NPC;
 import com.sunsigne.reversedrebecca.object.piranha.living.animation.LivingAnimation;
 import com.sunsigne.reversedrebecca.object.puzzle.PuzzleObject;
 import com.sunsigne.reversedrebecca.pattern.FormattedString;
+import com.sunsigne.reversedrebecca.pattern.GameTimer;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
@@ -128,6 +129,13 @@ public class AttackLivingObject extends PuzzleObject implements Facing {
 		setChargeing(dodging);
 	}
 
+	public void recovering(int delay) {
+		new GameTimer(delay, true, () -> {
+			shouldBlink = true;
+			recovering = 25;
+		});
+	}
+
 	////////// CARD ////////////
 
 	private ATTACK_CARD_TYPE type;
@@ -198,7 +206,7 @@ public class AttackLivingObject extends PuzzleObject implements Facing {
 		}
 
 		int speed = getType() == ATTACK_CARD_TYPE.SHIELD ? this.speed : -this.speed;
-		int maxX = getType() == ATTACK_CARD_TYPE.SHIELD ? getPuzzle().getCol(8) : getPuzzle().getCol(4);
+		int maxX = getType() == ATTACK_CARD_TYPE.SHIELD ? getPuzzle().getCol(8) : getPuzzle().getCol(3);
 
 		if (speed > 0) {
 			// approching

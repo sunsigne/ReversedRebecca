@@ -3,15 +3,19 @@ package com.sunsigne.reversedrebecca.object.puzzle.attack;
 import java.awt.AlphaComposite;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
+import java.awt.Rectangle;
 import java.awt.event.MouseEvent;
 import java.awt.image.BufferedImage;
 
 import com.sunsigne.reversedrebecca.object.characteristics.CollisionDetector;
 import com.sunsigne.reversedrebecca.object.characteristics.CollisionReactor;
 import com.sunsigne.reversedrebecca.object.characteristics.MouseObject;
+import com.sunsigne.reversedrebecca.object.piranha.living.player.Player;
 import com.sunsigne.reversedrebecca.object.puzzle.PuzzleObject;
+import com.sunsigne.reversedrebecca.pattern.player.PlayerFinder;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
+import com.sunsigne.reversedrebecca.physic.natural.independant.LifeAndDeathLaw;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
 import com.sunsigne.reversedrebecca.puzzle.attack.AttackPuzzle;
 import com.sunsigne.reversedrebecca.ressources.images.ImageTask;
@@ -40,6 +44,27 @@ public class AttackCardObject extends PuzzleObject
 		return "PUZZLE : " + "CARD : " + getType().getName().toUpperCase();
 	}
 
+	////////// SIZE ////////////
+
+	@Override
+	public int[] getRect() {
+		int[] rect = new int[4];
+		rect[0] = getX() + Size.M / 2;
+		rect[1] = getY() + Size.M / 2;
+		rect[2] = getWidth() - Size.M;
+		rect[3] = getHeight() - Size.M;
+		return rect;
+	}
+
+	@Override
+	public Rectangle getBounds() {
+		int x = getX() + Size.M / 2;
+		int y = getY() + Size.M / 2;
+		int w = getWidth() - Size.M;
+		int h = getHeight() - Size.M;
+		return new Rectangle(x, y, w, h);
+	}
+
 	////////// CARD ////////////
 
 	private ATTACK_CARD_TYPE type;
@@ -63,14 +88,32 @@ public class AttackCardObject extends PuzzleObject
 	private void useCard() {
 		AttackPuzzle puzzle = (AttackPuzzle) getPuzzle();
 
-		if (getType() == ATTACK_CARD_TYPE.SHOVEL)
+		if (getType() == ATTACK_CARD_TYPE.SHOVEL) {
 			puzzle.getPlayer().setChargeing(true);
+			puzzle.getFighter().recovering(10);
+		}
+			
 		else {
 			puzzle.getFighter().setChargeing(true);
 			puzzle.getPlayer().setDodging(true);
-		}			
+		}
 
-		new SoundTask().playSound(SOUNDTYPE.SOUND, "select_tool");	
+		new SoundTask().playSound(SOUNDTYPE.SOUND, "select_tool");
+		removeObject();
+	}
+
+	private void hurtPlayer() {
+		((AttackPuzzle) getPuzzle()).getPlayer().recovering(0);		
+		new SoundTask().playSound(SOUNDTYPE.SOUND, "fail");
+		
+		Player player = new PlayerFinder().getPlayer();
+		if (player == null)
+			return;
+
+		player.removeHp();
+		if (player.isDead())
+			LifeAndDeathLaw.kill(player);
+
 		removeObject();
 	}
 
@@ -188,7 +231,7 @@ public class AttackCardObject extends PuzzleObject
 		}
 
 		if (aboveScanner)
-			getPuzzle().closePuzzle(false);
+			hurtPlayer();
 
 		refreshCard(false);
 	}
