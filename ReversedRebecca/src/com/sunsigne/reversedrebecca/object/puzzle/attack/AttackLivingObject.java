@@ -1,12 +1,9 @@
 package com.sunsigne.reversedrebecca.object.puzzle.attack;
 
 import java.awt.Graphics;
-import java.awt.event.KeyEvent;
-import java.awt.event.MouseEvent;
 import java.awt.image.BufferedImage;
 
 import com.sunsigne.reversedrebecca.object.characteristics.Facing;
-import com.sunsigne.reversedrebecca.object.characteristics.MouseObject;
 import com.sunsigne.reversedrebecca.object.piranha.living.LivingObject;
 import com.sunsigne.reversedrebecca.object.piranha.living.NPC;
 import com.sunsigne.reversedrebecca.object.piranha.living.animation.LivingAnimation;
@@ -16,17 +13,11 @@ import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
+import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
+import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
 import com.sunsigne.reversedrebecca.system.Size;
-import com.sunsigne.reversedrebecca.system.controllers.gamepad.ButtonEvent;
-import com.sunsigne.reversedrebecca.system.controllers.gamepad.GamepadController;
-import com.sunsigne.reversedrebecca.system.controllers.gamepad.GamepadEvent;
-import com.sunsigne.reversedrebecca.system.controllers.keyboard.KeyboardController;
-import com.sunsigne.reversedrebecca.system.controllers.keyboard.KeyboardEvent;
-import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseController;
-import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseUserEvent;
 
-public class AttackLivingObject extends PuzzleObject
-		implements Facing, KeyboardEvent, MouseObject, MouseUserEvent, GamepadEvent {
+public class AttackLivingObject extends PuzzleObject implements Facing {
 
 	public AttackLivingObject(Puzzle puzzle, String name, boolean critical, ATTACK_CARD_TYPE type) {
 		super(puzzle, critical, 0, 0, 5 * Size.S, 5 * Size.S);
@@ -51,7 +42,7 @@ public class AttackLivingObject extends PuzzleObject
 
 	////////// POSITION ////////////
 
-	private int initX;
+	private int initX, initY;
 
 	@Override
 	public void setX(int x) {
@@ -65,10 +56,15 @@ public class AttackLivingObject extends PuzzleObject
 
 	@Override
 	public void setY(int y) {
+		if (initY == 0)
+			initY = y;
+
 		super.setY(y);
 		if (living != null)
 			living.setY(y);
 	}
+
+	private int jumpY = getPuzzle().getRow(5) / 2;
 
 	////////// VELOCICY ////////////
 
@@ -111,14 +107,25 @@ public class AttackLivingObject extends PuzzleObject
 		return chargeing;
 	}
 
-	protected void setChargeing(boolean chargeing) {
+	public void setChargeing(boolean chargeing) {
+		if (isDead)
+			return;
+
 		if (chargeing == false) {
 			hit = false;
 			setX(initX);
+			setY(initY);
 			setVelX(0);
 		}
 
 		this.chargeing = chargeing;
+	}
+
+	private boolean dodging;
+
+	public void setDodging(boolean dodging) {
+		this.dodging = dodging;
+		setChargeing(dodging);
 	}
 
 	////////// CARD ////////////
@@ -130,20 +137,21 @@ public class AttackLivingObject extends PuzzleObject
 	}
 
 	private AttackCardScannerObject scanner;
-	
+
 	public AttackCardScannerObject getScanner() {
-		if(scanner == null)
+		if (scanner == null)
 			createAttackCardScannerObject();
-		
+
 		return scanner;
 	}
-	
+
 	private void createAttackCardScannerObject() {
 		flag = true;
-		scanner = new AttackCardScannerObject(getPuzzle(), isCritical(), getX() + getWidth() / 3, getY() + getHeight() / 3, getType());
+		scanner = new AttackCardScannerObject(getPuzzle(), isCritical(), getX() + getWidth() / 3,
+				getY() + getHeight() / 3, getType());
 		LAYER.PUZZLE.addObject(scanner);
 	}
-	
+
 	////////// PHYSICS ////////////
 
 	@Override
@@ -158,12 +166,14 @@ public class AttackLivingObject extends PuzzleObject
 	private boolean hit;
 	private boolean flag;
 
+	private int time;
+	private int JUMPING_TIME = 30;
 
 	@Override
 	public void tick() {
-		if(flag == false)
+		if (flag == false)
 			createAttackCardScannerObject();
-		
+
 		getAnimation().run();
 
 		recovering--;
@@ -173,6 +183,19 @@ public class AttackLivingObject extends PuzzleObject
 
 		if (chargeing == false)
 			return;
+
+		if (dodging) {
+			time++;
+			if (time == JUMPING_TIME / 3) {
+				setY(getY() - jumpY);
+			}
+
+			if (time == JUMPING_TIME) {
+				time = 0;
+				setDodging(false);
+			}
+			return;
+		}
 
 		int speed = getType() == ATTACK_CARD_TYPE.SHIELD ? this.speed : -this.speed;
 		int maxX = getType() == ATTACK_CARD_TYPE.SHIELD ? getPuzzle().getCol(8) : getPuzzle().getCol(4);
@@ -185,6 +208,7 @@ public class AttackLivingObject extends PuzzleObject
 			if (getX() >= maxX && hit == false) {
 				hit = true;
 				setVelX(-getVelX() - speed);
+				new SoundTask().playSound(SOUNDTYPE.SOUND, "hit_medium");
 			}
 			// receding
 			if (getX() > initX && hit == true)
@@ -203,6 +227,7 @@ public class AttackLivingObject extends PuzzleObject
 			if (getX() <= maxX && hit == false) {
 				hit = true;
 				setVelX(-getVelX() - speed);
+				new SoundTask().playSound(SOUNDTYPE.SOUND, "button_back");
 			}
 			// receding
 			if (getX() < initX && hit == true)
@@ -251,65 +276,6 @@ public class AttackLivingObject extends PuzzleObject
 			return;
 
 		g.drawImage(getImage(), getX(), getY(), getWidth(), getHeight(), null);
-	}
-
-	////////// KEYBOARD ////////////
-
-	private KeyboardController keyboardController = new KeyboardController(this);
-
-	@Override
-	public KeyboardController getKeyBoardController() {
-		return keyboardController;
-	}
-
-	@Override
-	public void keyPressed(KeyEvent e) {
-		if (isDead == false)
-			setChargeing(true);
-	}
-
-	@Override
-	public void keyReleased(KeyEvent e) {
-
-	}
-
-	////////// MOUSE ////////////
-
-	private MouseController mouseController = new MouseController(this);
-
-	@Override
-	public MouseController getMouseController() {
-		return mouseController;
-	}
-
-	@Override
-	public void mousePressed(MouseEvent e) {
-		if (isDead == false)
-			setChargeing(true);
-	}
-
-	@Override
-	public void mouseReleased(MouseEvent e) {
-
-	}
-
-	////////// GAMEPAD ////////////
-
-	private GamepadController gamepadController = new GamepadController(this);
-
-	@Override
-	public GamepadController getGamepadController() {
-		return gamepadController;
-	}
-
-	@Override
-	public void buttonPressed(ButtonEvent e) {
-		mousePressed(null);
-	}
-
-	@Override
-	public void buttonReleased(ButtonEvent e) {
-
 	}
 
 }

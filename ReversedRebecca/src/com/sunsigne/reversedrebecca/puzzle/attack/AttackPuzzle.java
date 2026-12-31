@@ -49,10 +49,15 @@ public abstract class AttackPuzzle extends Puzzle {
 		int radCrit = isCritical ? new RandomGenerator().getIntBetween(0, getCardAmount() - 1) : -1;
 		int row = getRow(5);
 		int col = getCol(2);
+		int sureAttack = new RandomGenerator().getIntBetween(0, getCardAmount() - 1);
 
 		for (int index = 0; index < getCardAmount(); index++) {
 			col = getCol(2) + index * 400;
-			card[index] = getCard(this, index == radCrit, col, row, ATTACK_CARD_TYPE.getRandom());
+			ATTACK_CARD_TYPE type = ATTACK_CARD_TYPE.getRandom();
+			if (sureAttack == index)
+				type = ATTACK_CARD_TYPE.SHOVEL;
+
+			card[index] = getCard(this, index == radCrit, col, row, type);
 			LAYER.PUZZLE.addObject(card[index]);
 		}
 	}

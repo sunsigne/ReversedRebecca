@@ -18,14 +18,26 @@ public class CyanAttackPuzzle extends AttackPuzzle {
 
 	////////// PUZZLE ////////////
 
+	private AttackLivingObject player;
+
 	@Override
 	public AttackLivingObject getPlayer() {
-		return new AttackLivingObject(this, "rebecca", isCritical, ATTACK_CARD_TYPE.SHIELD);
+		if (player != null)
+			return player;
+
+		player = new AttackLivingObject(this, "rebecca", isCritical, ATTACK_CARD_TYPE.SHIELD);
+		return getPlayer();
 	}
+
+	private AttackLivingObject fighter;
 
 	@Override
 	public AttackLivingObject getFighter() {
-		return new AttackLivingObject(this, "policegrade", isCritical, ATTACK_CARD_TYPE.SHOVEL);
+		if (fighter != null)
+			return fighter;
+
+		fighter = new AttackLivingObject(this, "policegrade", isCritical, ATTACK_CARD_TYPE.SHOVEL);
+		return getFighter();
 	}
 
 	@Override

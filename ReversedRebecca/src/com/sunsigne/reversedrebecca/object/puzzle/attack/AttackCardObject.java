@@ -13,8 +13,11 @@ import com.sunsigne.reversedrebecca.object.puzzle.PuzzleObject;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.AttackPuzzle;
 import com.sunsigne.reversedrebecca.ressources.images.ImageTask;
 import com.sunsigne.reversedrebecca.ressources.images.SheetableImage;
+import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
+import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
 import com.sunsigne.reversedrebecca.system.Size;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseController;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.MousePos;
@@ -58,6 +61,16 @@ public class AttackCardObject extends PuzzleObject
 	private boolean aboveScanner, aboveGoodScanner;
 
 	private void useCard() {
+		AttackPuzzle puzzle = (AttackPuzzle) getPuzzle();
+
+		if (getType() == ATTACK_CARD_TYPE.SHOVEL)
+			puzzle.getPlayer().setChargeing(true);
+		else {
+			puzzle.getFighter().setChargeing(true);
+			puzzle.getPlayer().setDodging(true);
+		}			
+
+		new SoundTask().playSound(SOUNDTYPE.SOUND, "select_tool");	
 		removeObject();
 	}
 
