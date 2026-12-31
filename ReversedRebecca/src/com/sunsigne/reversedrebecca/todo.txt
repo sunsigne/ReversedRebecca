@@ -31,9 +31,10 @@
 	puzzle : 
 		- relier au lvl002
 		- ajouter des sons de hit
-		- ajouter une condition de victoire
 		- faire le critique
 		- recentrer les cartes
+		- relier au rééel puzzler
+		- ajouter le bonk
 		
 		temporaire :
 			- le AttackPuzzle est relié à la porte

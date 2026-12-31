@@ -9,6 +9,7 @@ import com.sunsigne.reversedrebecca.object.puzzle.attack.ATTACK_CARD_TYPE;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackCardObject;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackLivingObject;
 import com.sunsigne.reversedrebecca.pattern.RandomGenerator;
+import com.sunsigne.reversedrebecca.pattern.list.ListCloner;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListenerBoolean;
 import com.sunsigne.reversedrebecca.pattern.render.TransluantLayer;
@@ -95,7 +96,16 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	@Override
 	public void tick() {
+		// prevent puzzle to close before card creation
+		if (card[0] == null)
+			return;
 
+		var list = new ListCloner().deepCloneByClass(LAYER.PUZZLE.getHandler(), AttackCardObject.class);
+		if (list.getList().isEmpty() == false)
+			return;
+
+		// happens when all card has been used
+		closePuzzle(true);
 	}
 
 	////////// TEXTURE ////////////
