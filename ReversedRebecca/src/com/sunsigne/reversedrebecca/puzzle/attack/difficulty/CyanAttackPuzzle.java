@@ -4,7 +4,6 @@ import com.sunsigne.reversedrebecca.characteristics.tools.ToolPlayer;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.ATTACK_CARD_TYPE;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackCardObject;
 import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackLivingObject;
-import com.sunsigne.reversedrebecca.object.puzzle.attack.AttackPlayerObject;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListenerBoolean;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
@@ -21,12 +20,12 @@ public class CyanAttackPuzzle extends AttackPuzzle {
 
 	@Override
 	public AttackLivingObject getPlayer() {
-		return new AttackPlayerObject(this, isCritical);
+		return new AttackLivingObject(this, "rebecca", isCritical, ATTACK_CARD_TYPE.SHIELD);
 	}
 
 	@Override
 	public AttackLivingObject getFighter() {
-		return new AttackLivingObject(this, "policegrade", isCritical);
+		return new AttackLivingObject(this, "policegrade", isCritical, ATTACK_CARD_TYPE.SHOVEL);
 	}
 
 	@Override

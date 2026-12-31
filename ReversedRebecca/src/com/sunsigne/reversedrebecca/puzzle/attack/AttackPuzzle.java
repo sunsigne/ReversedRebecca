@@ -47,12 +47,12 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	protected void createCards() {
 		int radCrit = isCritical ? new RandomGenerator().getIntBetween(0, getCardAmount() - 1) : -1;
-		int row = getRow(2);
-		int col = getCol(4);
+		int row = getRow(5);
+		int col = getCol(2);
 
 		for (int index = 0; index < getCardAmount(); index++) {
-			row = getRow(2) + index * 400;
-			card[index] = getCard(this, index == radCrit, row, col, ATTACK_CARD_TYPE.getRandom());
+			col = getCol(2) + index * 400;
+			card[index] = getCard(this, index == radCrit, col, row, ATTACK_CARD_TYPE.getRandom());
 			LAYER.PUZZLE.addObject(card[index]);
 		}
 	}
@@ -88,13 +88,9 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	////////// TICK ////////////
 
-	private int time = 240;
-
 	@Override
 	public void tick() {
-		time--;
-		if (time <= 0)
-			closePuzzle(false);
+
 	}
 
 	////////// TEXTURE ////////////

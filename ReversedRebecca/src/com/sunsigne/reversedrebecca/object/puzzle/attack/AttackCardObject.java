@@ -6,6 +6,8 @@ import java.awt.Graphics2D;
 import java.awt.event.MouseEvent;
 import java.awt.image.BufferedImage;
 
+import com.sunsigne.reversedrebecca.object.characteristics.CollisionDetector;
+import com.sunsigne.reversedrebecca.object.characteristics.CollisionReactor;
 import com.sunsigne.reversedrebecca.object.characteristics.MouseObject;
 import com.sunsigne.reversedrebecca.object.puzzle.PuzzleObject;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
@@ -18,7 +20,8 @@ import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseController;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.MousePos;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseUserEvent;
 
-public class AttackCardObject extends PuzzleObject implements SheetableImage, MouseObject, MouseUserEvent {
+public class AttackCardObject extends PuzzleObject
+		implements SheetableImage, MouseObject, MouseUserEvent, CollisionReactor {
 
 	public AttackCardObject(Puzzle puzzle, boolean critical, int x, int y, ATTACK_CARD_TYPE type) {
 		super(puzzle, critical, x, y, 4 * Size.M, 5 * Size.M);
@@ -52,11 +55,17 @@ public class AttackCardObject extends PuzzleObject implements SheetableImage, Mo
 		this.holding = holding;
 	}
 
+	private boolean aboveScanner, aboveGoodScanner;
+
+	private void useCard() {
+		removeObject();
+	}
+
 	////////// PHYSICS ////////////
 
 	@Override
 	public PhysicLaw[] getPhysicLinker() {
-		return PhysicLinker.PUZZLE_MOVER;
+		return PhysicLinker.PUZZLE_COLLISION;
 	}
 
 	////////// TICK ////////////
@@ -66,6 +75,8 @@ public class AttackCardObject extends PuzzleObject implements SheetableImage, Mo
 
 	@Override
 	public void tick() {
+		refreshCard(true);
+
 		if (isHeld()) {
 			MousePos mousePos = new MousePos();
 			followMouse(mousePos.getX() - getWidth() / 2, mousePos.getY() - getHeight() / 2);
@@ -105,7 +116,7 @@ public class AttackCardObject extends PuzzleObject implements SheetableImage, Mo
 		BufferedImage sheet = new ImageTask().loadImage(path);
 		card_image[0] = getSheetSubImage(sheet, 2);
 		card_image[1] = getSheetSubImage(sheet, 4);
-		
+
 		path = "textures/puzzle/attack";
 		sheet = new ImageTask().loadImage(path);
 		card_image[2] = getSheetSubImage(sheet, getSheetColCriterion(), getSheetRowCriterion(), 48, 48);
@@ -123,10 +134,9 @@ public class AttackCardObject extends PuzzleObject implements SheetableImage, Mo
 		g2d.setComposite(AlphaComposite.getInstance(AlphaComposite.SRC_OVER, 0.75f));
 		g2d.drawImage(getImage(1), getX(), getY(), getWidth(), getHeight(), null);
 		g2d.setComposite(AlphaComposite.getInstance(AlphaComposite.SRC_OVER, 1f));
-		
-		int w = getWidth();
-		int h = getHeight();		
-		g.drawImage(getImage(2), getX(), getY(), w, h, null);
+
+		int size = 5 * Size.S;
+		g.drawImage(getImage(2), getX() + size / 10, getY() + size / 4, size, size, null);
 	}
 
 	////////// MOUSE ////////////
@@ -156,11 +166,61 @@ public class AttackCardObject extends PuzzleObject implements SheetableImage, Mo
 
 	@Override
 	public void mouseReleased(MouseEvent e) {
-		if (isHeld()) {
-			setHolding(false);
-			setX(initX);
-			setY(initY);
+		if (isHeld() == false)
+			return;
+
+		if (aboveGoodScanner) {
+			useCard();
+			return;
 		}
+
+		if (aboveScanner)
+			getPuzzle().closePuzzle(false);
+
+		refreshCard(false);
+	}
+
+	private boolean flag;
+
+	private void refreshCard(boolean softRefresh) {
+		if (flag && softRefresh) {
+			flag = false;
+			return;
+		}
+
+		aboveScanner = false;
+		aboveGoodScanner = false;
+
+		if (softRefresh)
+			return;
+
+		setHolding(false);
+		setX(initX);
+		setY(initY);
+	}
+
+	////////// COLLISION ////////////
+
+	@Override
+	public boolean isBlockingSight() {
+		return false;
+	}
+
+	@Override
+	public boolean isBlockingPath() {
+		return false;
+	}
+
+	@Override
+	public void collidingReaction(CollisionDetector detectorObject) {
+		if (detectorObject instanceof AttackCardScannerObject == false)
+			return;
+
+		AttackCardScannerObject scanner = (AttackCardScannerObject) detectorObject;
+		flag = true;
+		aboveScanner = true;
+		if (scanner.getType() == getType())
+			aboveGoodScanner = true;
 	}
 
 }

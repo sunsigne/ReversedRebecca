@@ -15,6 +15,7 @@ import com.sunsigne.reversedrebecca.pattern.FormattedString;
 import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
+import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.system.Size;
 import com.sunsigne.reversedrebecca.system.controllers.gamepad.ButtonEvent;
 import com.sunsigne.reversedrebecca.system.controllers.gamepad.GamepadController;
@@ -27,9 +28,10 @@ import com.sunsigne.reversedrebecca.system.controllers.mouse.MouseUserEvent;
 public class AttackLivingObject extends PuzzleObject
 		implements Facing, KeyboardEvent, MouseObject, MouseUserEvent, GamepadEvent {
 
-	public AttackLivingObject(Puzzle puzzle, String name, boolean critical) {
+	public AttackLivingObject(Puzzle puzzle, String name, boolean critical, ATTACK_CARD_TYPE type) {
 		super(puzzle, critical, 0, 0, 5 * Size.S, 5 * Size.S);
 		this.name = name;
+		this.type = type;
 		loadLiving();
 		loadAnimations();
 	}
@@ -119,6 +121,29 @@ public class AttackLivingObject extends PuzzleObject
 		this.chargeing = chargeing;
 	}
 
+	////////// CARD ////////////
+
+	private ATTACK_CARD_TYPE type;
+
+	public ATTACK_CARD_TYPE getType() {
+		return type;
+	}
+
+	private AttackCardScannerObject scanner;
+	
+	public AttackCardScannerObject getScanner() {
+		if(scanner == null)
+			createAttackCardScannerObject();
+		
+		return scanner;
+	}
+	
+	private void createAttackCardScannerObject() {
+		flag = true;
+		scanner = new AttackCardScannerObject(getPuzzle(), isCritical(), getX() + getWidth() / 3, getY() + getHeight() / 3, getType());
+		LAYER.PUZZLE.addObject(scanner);
+	}
+	
 	////////// PHYSICS ////////////
 
 	@Override
@@ -131,9 +156,14 @@ public class AttackLivingObject extends PuzzleObject
 	private int recovering;
 	private int speed = 8;
 	private boolean hit;
+	private boolean flag;
+
 
 	@Override
 	public void tick() {
+		if(flag == false)
+			createAttackCardScannerObject();
+		
 		getAnimation().run();
 
 		recovering--;
@@ -144,8 +174,8 @@ public class AttackLivingObject extends PuzzleObject
 		if (chargeing == false)
 			return;
 
-		int speed = getFacing() == DIRECTION.RIGHT ? this.speed : -this.speed;
-		int maxX = getFacing() == DIRECTION.RIGHT ? getPuzzle().getCol(8) : getPuzzle().getCol(4);
+		int speed = getType() == ATTACK_CARD_TYPE.SHIELD ? this.speed : -this.speed;
+		int maxX = getType() == ATTACK_CARD_TYPE.SHIELD ? getPuzzle().getCol(8) : getPuzzle().getCol(4);
 
 		if (speed > 0) {
 			// approching

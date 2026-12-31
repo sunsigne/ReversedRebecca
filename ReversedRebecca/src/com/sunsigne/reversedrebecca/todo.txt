@@ -31,12 +31,12 @@
 	puzzle : 
 		- relier au lvl002
 		- ajouter des sons de hit
+		- ajouter une condition de victoire
 		
 		temporaire :
-			- le AttackPuzzle relié à la porte
-			- l'ennemi est statique (c'est policegrade)
+			- le AttackPuzzle est relié à la porte
+			- l'ennemi et le joueur sont statiques (c'est rebecca et policegrade)
 			- l'animation se joue à n'importe quel input
-			- AttackPuzzle lance un timer de défaite
 
 	psycho :
 		- laboratoire : vérifier + relier corectement au reste (que se passe t-il entre ça et le commissariat ?)
