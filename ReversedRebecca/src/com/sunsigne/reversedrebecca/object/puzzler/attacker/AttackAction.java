@@ -80,6 +80,12 @@ public class AttackAction extends OpenPuzzleAction {
 		new SoundTask().playSound(SOUNDTYPE.SOUND, "hit_small");
 		new CameraShaker().shaking(SHAKE.LITTLE);
 		String text = new Translatable().getTranslatedText("bonk", FilePath.BONUS_TEXT);
+
+		if (piranhaObject != null) {
+			x = piranhaObject.getX();
+			y = piranhaObject.getY();
+		}
+
 		LAYER.WORLD_TEXT.addObject(new BonusText(text, x, y, true, handler));
 		return null;
 	}
