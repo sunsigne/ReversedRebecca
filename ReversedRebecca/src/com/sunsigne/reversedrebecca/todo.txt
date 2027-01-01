@@ -29,13 +29,12 @@
 			(direction le workshop seule, puis blast-X, puis chez soit : comme pour psychopath)
 	 
 	puzzle : 
-		- relier au lvl002 & lvl003-y
+		- relier au lvl002 & lvl003-y (retirer le bonk du bonus_text)
 		- faire le critique
-		- ajouter le bonk
 		- faire les lvl de difficulté
+		- conversion manette
 		
 		temporaire :
-			- le AttackPuzzle est relié à la porte
 			- l'ennemi et le joueur sont statiques (c'est rebecca et policegrade)
 
 	psycho :

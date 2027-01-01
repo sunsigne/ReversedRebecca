@@ -42,7 +42,7 @@ public abstract class OpenPuzzleAction extends Action {
 	////////// TOOL & UPGRADE ////////////
 
 	public abstract ToolPlayer getToolPlayer();
-	
+
 	public abstract UpgradePlayer getUpgradePlayer();
 
 	////////// PUZZLE ////////////
@@ -52,7 +52,13 @@ public abstract class OpenPuzzleAction extends Action {
 
 	public abstract PuzzlerObject getNullObject(PuzzlerObject puzzlerObject, int x, int y);
 
-	public abstract SuperAnimationObject getAnimationObject(PuzzlerObject puzzlerObject, int x, int y, boolean isCritical);
+	public abstract SuperAnimationObject getAnimationObject(PuzzlerObject puzzlerObject, int x, int y,
+			boolean isCritical);
+
+	public SuperAnimationObject getAnimationObject(Handler handler, PuzzlerObject puzzlerObject, int x, int y,
+			boolean isCritical) {
+		return getAnimationObject(puzzlerObject, x, y, isCritical);
+	}
 
 	protected GenericListenerBoolean actionOnWinning(PuzzlerObject puzzlerObject) {
 
@@ -67,7 +73,7 @@ public abstract class OpenPuzzleAction extends Action {
 				Game.getInstance().forceLoop();
 			}
 
-			SuperAnimationObject animation = getAnimationObject(puzzlerObject, puzzlerObject.getX(),
+			SuperAnimationObject animation = getAnimationObject(handler, puzzlerObject, puzzlerObject.getX(),
 					puzzlerObject.getY(), isCritical);
 			LAYER.WORLD_TEXT.addObject(animation);
 
