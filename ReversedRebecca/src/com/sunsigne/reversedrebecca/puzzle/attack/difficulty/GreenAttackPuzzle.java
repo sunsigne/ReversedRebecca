@@ -32,12 +32,12 @@ public class GreenAttackPuzzle extends AttackPuzzle {
 	private AttackLivingObject fighter;
 
 	@Override
-	public AttackLivingObject getFighter() {
+	public AttackLivingObject getFighter(String name) {
 		if (fighter != null)
 			return fighter;
 
-		fighter = new AttackLivingObject(this, "policegrade", isCritical, ATTACK_CARD_TYPE.SHOVEL);
-		return getFighter();
+		fighter = new AttackLivingObject(this, name, isCritical, ATTACK_CARD_TYPE.SHOVEL);
+		return fighter;
 	}
 
 	@Override

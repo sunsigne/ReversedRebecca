@@ -67,7 +67,7 @@ public class AttackerObject extends PuzzlerObject {
 
 	@Override
 	protected void loadTripleAction() {
-		OpenPuzzleAction attackAction = new AttackAction(this);
+		OpenPuzzleAction attackAction = new AttackAction(this, null);
 
 		RequirementBubbleObject requirementUnlock = new RequirementBubbleObject(getX(), getY(),
 				attackAction.getToolPlayer(), getDifficulty());

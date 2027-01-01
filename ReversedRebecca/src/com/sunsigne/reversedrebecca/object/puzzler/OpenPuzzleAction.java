@@ -5,6 +5,7 @@ import com.sunsigne.reversedrebecca.characteristics.upgrade.UpgradePlayer;
 import com.sunsigne.reversedrebecca.object.animation.SuperAnimationObject;
 import com.sunsigne.reversedrebecca.object.characteristics.Difficulty.LVL;
 import com.sunsigne.reversedrebecca.object.characteristics.interactive.Action;
+import com.sunsigne.reversedrebecca.object.piranha.PiranhaObject;
 import com.sunsigne.reversedrebecca.object.puzzler.PuzzlerObject.DEV_LVL;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListenerBoolean;
@@ -40,7 +41,13 @@ public abstract class OpenPuzzleAction extends Action {
 	public abstract String getName();
 
 	////////// TOOL & UPGRADE ////////////
+	
+	protected PiranhaObject piranhaObject;
 
+	public void setPiranhaObject(PiranhaObject piranhaObject) {
+	    this.piranhaObject = piranhaObject;
+	}
+	
 	public abstract ToolPlayer getToolPlayer();
 
 	public abstract UpgradePlayer getUpgradePlayer();

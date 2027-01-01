@@ -25,6 +25,13 @@ public abstract class AttackPuzzle extends Puzzle {
 
 	public AttackPuzzle(ToolPlayer toolPlayer, GenericListenerBoolean actionOnWinning, GenericListener actionOnLosing) {
 		super(toolPlayer, actionOnWinning, actionOnLosing);
+		fighter_name = "error";
+	}
+
+	private String fighter_name;
+
+	public void setFigherName(String name) {
+		this.fighter_name = name;
 	}
 
 	////////// NAME ////////////
@@ -77,10 +84,10 @@ public abstract class AttackPuzzle extends Puzzle {
 		LAYER.PUZZLE.addObject(player);
 	}
 
-	public abstract AttackLivingObject getFighter();
+	public abstract AttackLivingObject getFighter(String name);
 
 	protected void createFighter() {
-		AttackLivingObject fighter = getFighter();
+		AttackLivingObject fighter = getFighter(fighter_name);
 		fighter.setX(getCol(9) + 3 * Size.XS);
 		fighter.setY(getRow(2) + 1 * Size.XS);
 		fighter.setFacing(DIRECTION.LEFT);

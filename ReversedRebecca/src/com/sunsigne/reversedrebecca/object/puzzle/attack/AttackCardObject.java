@@ -91,11 +91,11 @@ public class AttackCardObject extends PuzzleObject
 
 		if (getType() == ATTACK_CARD_TYPE.SHOVEL) {
 			puzzle.getPlayer().setChargeing(true);
-			puzzle.getFighter().recovering(10);
+			puzzle.getFighter(null).recovering(10);
 		}
 
 		else {
-			puzzle.getFighter().setChargeing(true);
+			puzzle.getFighter(null).setChargeing(true);
 			puzzle.getPlayer().setDodging(true);
 		}
 

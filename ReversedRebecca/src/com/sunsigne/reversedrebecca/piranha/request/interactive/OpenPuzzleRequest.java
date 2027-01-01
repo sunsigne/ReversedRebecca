@@ -4,6 +4,7 @@ import com.sunsigne.reversedrebecca.object.GameObject;
 import com.sunsigne.reversedrebecca.object.GoalObject;
 import com.sunsigne.reversedrebecca.object.characteristics.interactive.Action;
 import com.sunsigne.reversedrebecca.object.piranha.PiranhaObject;
+import com.sunsigne.reversedrebecca.object.puzzler.OpenPuzzleAction;
 import com.sunsigne.reversedrebecca.object.puzzler.PuzzlerObject;
 import com.sunsigne.reversedrebecca.pattern.list.GameList;
 import com.sunsigne.reversedrebecca.piranha.request.IndexRequest;
@@ -43,7 +44,7 @@ public class OpenPuzzleRequest implements IndexRequest {
 		if (puzzler == null)
 			return;
 
-		Action action = getPuzzlerAction(puzzler, target);
+		Action action = getPuzzlerAction(puzzler, object, target);
 		if (action == null)
 			return;
 
@@ -82,9 +83,13 @@ public class OpenPuzzleRequest implements IndexRequest {
 		return null;
 	}
 
-	private Action getPuzzlerAction(PuzzlerObject puzzler, String target) {
+	private Action getPuzzlerAction(PuzzlerObject puzzler, PiranhaObject object, String target) {
 		int num = Integer.parseInt(String.valueOf(target.split(",")[1]));
-		return puzzler.getTripleAction().getAction(num - 1);
+		Action action = puzzler.getTripleAction().getAction(num - 1);
+		if (action instanceof OpenPuzzleAction)
+			((OpenPuzzleAction) action).setPiranhaObject(object);
+
+		return action;
 	}
 
 }
