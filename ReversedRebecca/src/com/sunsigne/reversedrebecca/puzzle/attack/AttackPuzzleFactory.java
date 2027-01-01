@@ -8,6 +8,15 @@ import com.sunsigne.reversedrebecca.pattern.listener.GenericListenerBoolean;
 import com.sunsigne.reversedrebecca.puzzle.Puzzle;
 import com.sunsigne.reversedrebecca.puzzle.PuzzleFactory;
 import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.CyanAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.EasierAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.EasiestAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.GreenAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.HarderAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.HardestAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.OrangeAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.RedAttackPuzzle;
+import com.sunsigne.reversedrebecca.puzzle.attack.difficulty.YellowAttackPuzzle;
+import com.sunsigne.reversedrebecca.system.DifficultyOption;
 
 public class AttackPuzzleFactory implements PuzzleFactory {
 
@@ -16,13 +25,106 @@ public class AttackPuzzleFactory implements PuzzleFactory {
 	@Override
 	public Puzzle createPuzzle(DEV_LVL devDifficulty, LVL difficulty, ToolPlayer toolPlayer,
 			GenericListenerBoolean actionOnWinning, GenericListener actionOnLosing) {
+		if (devDifficulty != null)
+			return createDevPuzzle(devDifficulty, toolPlayer, actionOnWinning, actionOnLosing);
 
+		switch (DifficultyOption.getDifficulty()) {
+		case EASY:
+			return createEasyPuzzle(difficulty, toolPlayer, actionOnWinning, actionOnLosing);
+		case NORMAL:
+			return createNormalPuzzle(difficulty, toolPlayer, actionOnWinning, actionOnLosing);
+		case HARD:
+			return createHardPuzzle(difficulty, toolPlayer, actionOnWinning, actionOnLosing);
+		}
+
+		// should not occurs
+		return null;
+	}
+
+	private Puzzle createDevPuzzle(DEV_LVL devDifficulty, ToolPlayer toolPlayer, GenericListenerBoolean actionOnWinning,
+			GenericListener actionOnLosing) {
+		switch (devDifficulty) {
+		case EASIEST:
+			return new EasiestAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case EASIER:
+			return new EasierAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case HARDER:
+			return new HarderAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case HARDEST:
+			return new HardestAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		}
+
+		// should not occurs
+		return null;
+	}
+
+	private Puzzle createEasyPuzzle(LVL difficulty, ToolPlayer toolPlayer, GenericListenerBoolean actionOnWinning,
+			GenericListener actionOnLosing) {
 		switch (difficulty) {
+		case NULL:
+		case CYAN:
+			return new EasiestAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case GREEN:
+			return new EasierAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case YELLOW:
+			return new CyanAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case ORANGE:
+			return new GreenAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case RED:
+			return new YellowAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
 		case PURPLE:
 			autoWin(actionOnWinning);
-		default:
-			return new CyanAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+			return null;
 		}
+
+		// should not occurs
+		return null;
+	}
+
+	public Puzzle createNormalPuzzle(LVL difficulty, ToolPlayer toolPlayer, GenericListenerBoolean actionOnWinning,
+			GenericListener actionOnLosing) {
+		switch (difficulty) {
+		case NULL:
+		case CYAN:
+			return new CyanAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case GREEN:
+			return new GreenAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case YELLOW:
+			return new YellowAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case ORANGE:
+			return new OrangeAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case RED:
+			return new RedAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case PURPLE:
+			autoWin(actionOnWinning);
+			return null;
+		}
+
+		// should not occurs
+		return null;
+	}
+
+	public Puzzle createHardPuzzle(LVL difficulty, ToolPlayer toolPlayer, GenericListenerBoolean actionOnWinning,
+			GenericListener actionOnLosing) {
+		switch (difficulty) {
+		case NULL:
+		case CYAN:
+			return new YellowAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case GREEN:
+			return new OrangeAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case YELLOW:
+			return new RedAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case ORANGE:
+			return new HarderAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case RED:
+			return new HardestAttackPuzzle(toolPlayer, actionOnWinning, actionOnLosing);
+		case PURPLE:
+			autoWin(actionOnWinning);
+			return null;
+		}
+
+		// should not occurs
+		return null;
 	}
 
 	////////// SOUND ////////////

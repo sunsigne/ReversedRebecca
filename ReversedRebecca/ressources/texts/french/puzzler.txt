@@ -19,5 +19,6 @@ Dig = creuser
 GoDown = descendre
 GoUp = monter
 Confront = affronter
+Attack = attaquer
 Dance = danser
 Play = jouer

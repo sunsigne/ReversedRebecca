@@ -29,10 +29,10 @@
 			(direction le workshop seule, puis blast-X, puis chez soit : comme pour psychopath)
 	 
 	puzzle : 
-		- relier au lvl002
+		- relier au lvl002 & lvl003-y
 		- faire le critique
-		- relier au rééel puzzler
 		- ajouter le bonk
+		- faire les lvl de difficulté
 		
 		temporaire :
 			- le AttackPuzzle est relié à la porte

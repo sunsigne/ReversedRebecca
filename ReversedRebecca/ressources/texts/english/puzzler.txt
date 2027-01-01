@@ -19,5 +19,6 @@ Dig = dig
 GoDown = go down
 GoUp = go up
 Confront = confront
+Attack = attack
 Dance = dance
 Play = play
