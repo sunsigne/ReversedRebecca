@@ -1,5 +1,5 @@
 
-KARMA=-1
+KARMA=1
 
 MaxHp=2
 
@@ -18,8 +18,8 @@ CowboyMaxLvl=RED
 CowboyStartLvl=RED
 CowboyCriticalChance=0%
 
-KeyMaxLvl=CYAN
-KeyStartLvl=NULL
+KeyMaxLvl=GREEN
+KeyStartLvl=GREEN
 KeyCriticalChance=10%
 
 MicrochipMaxLvl=CYAN

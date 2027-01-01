@@ -29,7 +29,6 @@
 			(direction le workshop seule, puis blast-X, puis chez soit : comme pour psychopath)
 	 
 	puzzle : 
-		- relier au lvl003-y (retirer le bonk du bonus_text)
 		- faire le critique
 		- faire les lvl de difficulté
 		- conversion manette
