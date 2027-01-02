@@ -66,8 +66,21 @@ public class TextInputButton extends TitleScreenButton implements KeyboardEvent 
 		int visualLines = 0;
 
 		for (int i = 0; i < lines.length; i++) {
+			String line = lines[i];
 			int max = i == 0 ? firstLineMaxLength : maxLength;
-			visualLines += Math.max(1, (lines[i].length() + max - 1) / max);
+
+			if (line.isEmpty()) {
+				visualLines++;
+				continue;
+			}
+
+			while (line.length() > max) {
+				visualLines++;
+				line = line.substring(max);
+				max = maxLength;
+			}
+
+			visualLines++;
 		}
 
 		return visualLines <= maxLines;

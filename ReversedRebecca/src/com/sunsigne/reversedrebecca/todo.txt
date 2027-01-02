@@ -24,8 +24,6 @@
 		- créer une route de secorus dans le cas où le système ne marche pas :
 			- pas d'internet ?
 			- lien vers serveur discord ?
-		- tester tous les tags
-		- vérifier l'envoie REEL de données
 		- envoyer un crashRepport ?
 		- faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux	
 	
