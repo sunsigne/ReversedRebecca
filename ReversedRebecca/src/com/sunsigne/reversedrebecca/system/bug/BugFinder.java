@@ -1,4 +1,4 @@
-package com.sunsigne.reversedrebecca.system;
+package com.sunsigne.reversedrebecca.system.bug;
 
 import java.awt.Desktop;
 import java.io.File;
@@ -15,8 +15,9 @@ import com.sunsigne.reversedrebecca.ressources.FileTask;
 public class BugFinder {
 
 	private final FileTask task = new FileTask();
+	public static final String DATUM = "q54sKjVp2";
 
-	protected boolean run() {
+	public boolean run() {
 		if (Infos.IS_DEV_VERSION)
 			return false;
 

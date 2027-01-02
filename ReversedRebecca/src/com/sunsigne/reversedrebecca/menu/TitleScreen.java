@@ -25,19 +25,20 @@ import com.sunsigne.reversedrebecca.physic.PhysicList;
 import com.sunsigne.reversedrebecca.physic.natural.independant.FadeMenuLaw;
 import com.sunsigne.reversedrebecca.ressources.FilePath;
 import com.sunsigne.reversedrebecca.ressources.Save;
-import com.sunsigne.reversedrebecca.ressources.lang.Language;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.ressources.sound.SoundTask;
 import com.sunsigne.reversedrebecca.system.Conductor;
 import com.sunsigne.reversedrebecca.system.DifficultyOption;
 import com.sunsigne.reversedrebecca.system.DifficultyOption.GAME_DIFFICULTY;
-import com.sunsigne.reversedrebecca.system.WebTask;
+import com.sunsigne.reversedrebecca.system.bug.WebTask;
 import com.sunsigne.reversedrebecca.system.controllers.gamepad.ButtonEvent;
 import com.sunsigne.reversedrebecca.system.controllers.mouse.PresetMousePos;
 import com.sunsigne.reversedrebecca.system.mainloop.Game;
 import com.sunsigne.reversedrebecca.world.World;
 
 public class TitleScreen extends MenuScreen {
+
+	public static final String DATUM = "ePxvsAk8i";
 
 	public TitleScreen(PresetMousePos defaultPreset) {
 		super(defaultPreset);
@@ -193,13 +194,15 @@ public class TitleScreen extends MenuScreen {
 	}
 
 	private void crashRequest() {
-		String crash_link = WebTask.CRASH_LINK_ENG;
-
-		String lang = Language.getInstance().getLang();
-		if (lang.equalsIgnoreCase("french"))
-			crash_link = WebTask.CRASH_LINK_FR;
-
-		new WebTask().openHtml(crash_link);
+		WebTask.sendReport("Gameplay", "Le personnage traverse les murs.", "1.0.0");
+		/*
+		 * String crash_link = WebTask.CRASH_LINK_ENG;
+		 * 
+		 * String lang = Language.getInstance().getLang(); if
+		 * (lang.equalsIgnoreCase("french")) crash_link = WebTask.CRASH_LINK_FR;
+		 * 
+		 * new WebTask().openHtml(crash_link);
+		 */
 	}
 
 	private void supportRequest() {

@@ -10,6 +10,8 @@ import com.sunsigne.reversedrebecca.system.mainloop.Handler;
 
 public interface IndexRequest extends Request {
 
+	public static final String DATUM = "yfOwCAr1H";
+	
 	public default boolean playerExcluded() {
 		return true;
 	}

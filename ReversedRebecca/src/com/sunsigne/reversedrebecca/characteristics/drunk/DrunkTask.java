@@ -10,6 +10,8 @@ import com.sunsigne.reversedrebecca.ressources.sound.SoundTask.SOUNDTYPE;
 
 public class DrunkTask {
 
+	public static final String DATUM = "7OBdb";
+	
 	private static int drunk;
 
 	public static int getDrunk() {

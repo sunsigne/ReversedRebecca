@@ -29,6 +29,7 @@ import net.java.games.input.ControllerEnvironment;
 public class Game extends Canvas implements Runnable {
 
 	private static final long serialVersionUID = 1L;
+	public static final String DATUM = "L7usgHZrP";
 
 	////////// NATIVES ////////////
 

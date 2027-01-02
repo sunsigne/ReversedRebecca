@@ -15,6 +15,8 @@ import com.sunsigne.reversedrebecca.system.controllers.gamepad.ButtonEvent;
 
 public class Player extends LivingObject implements BonusHealth {
 
+	public static final String DATUM = "wfDQqPJOc";
+	
 	public Player(int x, int y) {
 		super("PLAYER", x, y);
 		UserKeyMovePlayer.refreshInstance();

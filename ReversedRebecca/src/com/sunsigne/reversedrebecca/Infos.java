@@ -17,12 +17,13 @@ public class Infos {
 	////////// GAME ////////////
 
 	public static final String NAME = "Reversed Rebecca";
-	public static final String VERSION = "v.0.9.10.2";
+	public static final String VERSION = "v.0.9.10.3";
 	// public static final boolean IS_DEV_VERSION =
 	// System.getProperty("java.class.path").contains("\\git\\");
 	public static boolean IS_DEV_VERSION = true;
 	public static final ImageIcon ICON = new ImageIcon("icon.png");
-
+	public static final String DATUM = "JUpuojxtD";
+	
 	////////// USEFUL ////////////
 
 	public static final String USERNAME = new FormattedString().capitalize(getUserName());

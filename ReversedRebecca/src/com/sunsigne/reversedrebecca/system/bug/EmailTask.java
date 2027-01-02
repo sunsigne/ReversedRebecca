@@ -1,4 +1,4 @@
-package com.sunsigne.reversedrebecca.system;
+package com.sunsigne.reversedrebecca.system.bug;
 
 import java.awt.Desktop;
 import java.io.IOException;
