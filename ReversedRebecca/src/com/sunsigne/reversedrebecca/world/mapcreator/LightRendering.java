@@ -7,6 +7,7 @@ import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.system.Size;
+import com.sunsigne.reversedrebecca.system.SystemAnalyzer;
 import com.sunsigne.reversedrebecca.system.mainloop.TickFree;
 import com.sunsigne.reversedrebecca.system.mainloop.Updatable;
 import com.sunsigne.reversedrebecca.world.World;
@@ -41,6 +42,9 @@ public class LightRendering implements Updatable, TickFree {
 
 	@Override
 	public void render(Graphics g) {
+		if (SystemAnalyzer.isSystemUnderPerformant() && world.getLightLayer() != layer)
+			return;
+		
 		BufferedImage img = world.getImageMap(layer);
 
 		// prevent single black pixel

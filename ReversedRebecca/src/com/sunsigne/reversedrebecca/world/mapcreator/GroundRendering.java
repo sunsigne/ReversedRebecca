@@ -1,7 +1,7 @@
 package com.sunsigne.reversedrebecca.world.mapcreator;
 
+import java.awt.Color;
 import java.awt.Graphics;
-import java.awt.Graphics2D;
 import java.awt.image.BufferedImage;
 
 import com.sunsigne.reversedrebecca.pattern.render.TransluantLayer;
@@ -9,6 +9,7 @@ import com.sunsigne.reversedrebecca.physic.PhysicLaw;
 import com.sunsigne.reversedrebecca.physic.PhysicLinker;
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
 import com.sunsigne.reversedrebecca.system.Size;
+import com.sunsigne.reversedrebecca.system.SystemAnalyzer;
 import com.sunsigne.reversedrebecca.system.camera.CameraDependency;
 import com.sunsigne.reversedrebecca.system.mainloop.TickFree;
 import com.sunsigne.reversedrebecca.system.mainloop.Updatable;
@@ -30,7 +31,7 @@ public class GroundRendering implements Updatable, TickFree, CameraDependency {
 	public boolean isDownLayer() {
 		return layer.getName().contains("down");
 	}
-	
+
 	////////// PHYSICS ////////////
 
 	@Override
@@ -58,25 +59,13 @@ public class GroundRendering implements Updatable, TickFree, CameraDependency {
 		if (layer.getName().contains("destiny") == false)
 			new TransluantLayer().drawGray(g, width, height);
 
-		// BufferedImage optimized_img = getOptimizedImage(img, ratio);
-		BufferedImage optimized_img = img;
-		g.drawImage(optimized_img, 0, 0, width, height, null);
-	}
+		Color gray = new Color(64, 64, 64);
+		g.setColor(gray);
 
-	// weirdly, it causes lag to use this
-	@SuppressWarnings("unused")
-	private BufferedImage getOptimizedImage(BufferedImage img, int ratio) {
-		BufferedImage optimized_img = new BufferedImage(img.getWidth(), img.getHeight(), BufferedImage.TYPE_INT_ARGB);
-		Graphics2D g2d = optimized_img.createGraphics();
-
-		int x = -(int) CAMERA.getX() / ratio;
-		int y = -(int) CAMERA.getY() / ratio;
-
-		g2d.setClip(x - 25, y - 25, 350, 215);
-		g2d.drawImage(img, 0, 0, null);
-		g2d.dispose();
-
-		return optimized_img;
+		if (SystemAnalyzer.isSystemUnderPerformant() == false || world.getLayer(false) == layer)
+			g.drawImage(img, 0, 0, width, height, null);
+		else
+			g.fillRect(0, 0, width, height);
 	}
 
 }

@@ -15,6 +15,7 @@ import java.util.logging.Logger;
 import com.sunsigne.reversedrebecca.Infos;
 import com.sunsigne.reversedrebecca.pattern.GameTimer;
 import com.sunsigne.reversedrebecca.system.Conductor;
+import com.sunsigne.reversedrebecca.system.SystemAnalyzer;
 import com.sunsigne.reversedrebecca.system.Window;
 import com.sunsigne.reversedrebecca.system.camera.Camera;
 import com.sunsigne.reversedrebecca.system.controllers.gamepad.GamepadAdapter;
@@ -203,16 +204,9 @@ public class Game extends Canvas implements Runnable {
 		if (Infos.IS_DEV_VERSION == false)
 			return;
 
-		final long BYTE_TO_MB_CONVERSION_VALUE = 1024 * 1024;
-		final int MAX_ACCEPTABLE_VALUE = 80;
-
-		Runtime runtime = Runtime.getRuntime();
-		long usedMemory = (runtime.totalMemory() - runtime.freeMemory()) / BYTE_TO_MB_CONVERSION_VALUE;
-
-		if (usedMemory < MAX_ACCEPTABLE_VALUE)
-			System.out.println("Used memory : " + usedMemory + " MB");
-		else
-			System.err.println("Used memory : " + usedMemory + " MB");
+		SystemAnalyzer analyzer = new SystemAnalyzer();
+		System.out.println("RAM totale : " + analyzer.getTotalRAM() + " MB");
+		System.out.println("RAM disponible : " + analyzer.getFreeRAM() + " MB");
 	}
 
 	public void forceLoop() {

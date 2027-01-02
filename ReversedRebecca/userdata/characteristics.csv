@@ -11,14 +11,14 @@ AlcoholStartLvl=NULL
 AlcoholCriticalChance=10%
 
 BombMaxLvl=CYAN
-BombStartLvl=NULL
+BombStartLvl=CYAN
 BombCriticalChance=10%
 
 CowboyMaxLvl=RED
 CowboyStartLvl=RED
 CowboyCriticalChance=0%
 
-KeyMaxLvl=GREEN
+KeyMaxLvl=CYAN
 KeyStartLvl=GREEN
 KeyCriticalChance=10%
 
