@@ -17,7 +17,7 @@
 
 	à vérifier : 
 		- lien "signaler un bug" (attendre retour de Max)
-		- plus on monte les étage de la tour, plus ça lag (à tester avec les 2 modif sur groundrendering et handler sur un ordinateur lent)
+		- créer nouveau build SystemAnalyzer avec Gaëtan
 	
 	patreon :
 		musique : erika, blast-X, madman

@@ -3,6 +3,7 @@ package com.sunsigne.reversedrebecca.physic.natural.independant;
 import java.awt.Graphics;
 
 import com.sunsigne.reversedrebecca.ressources.layers.LAYER;
+import com.sunsigne.reversedrebecca.system.SystemAnalyzer;
 import com.sunsigne.reversedrebecca.system.mainloop.Updatable;
 import com.sunsigne.reversedrebecca.world.World;
 
@@ -60,7 +61,11 @@ public class UpdateLayersLaw extends IndependantLaw {
 			if (!tempLayer.isMapLayer())
 				continue;
 
+			boolean hideForPerformance = SystemAnalyzer.isSystemUnderPerformant() && world.getLayer(true) != tempLayer;
+
 			tempLayer.getHandler().setHideRendering(hideRendering);
+			if (tempLayer.getName().contains("content") && hideForPerformance)
+				tempLayer.getHandler().setHideRendering(true);
 
 			if (world.getLightLayer() == tempLayer)
 				hideRendering = true;

@@ -34,7 +34,7 @@ public class SystemAnalyzer {
 			return isSystemUnderPerformant;
 
 		systemMesured = true;
-		isSystemUnderPerformant = new SystemAnalyzer().getTotalRAM() > 8000; // under 8 Go RAM
+		isSystemUnderPerformant = new SystemAnalyzer().getTotalRAM() < 8000; // under 8 Go RAM
 		return isSystemUnderPerformant;
 	}
 

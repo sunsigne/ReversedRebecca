@@ -16,6 +16,7 @@ import com.sunsigne.reversedrebecca.pattern.list.ListCloner;
 import com.sunsigne.reversedrebecca.pattern.player.PlayerClone;
 import com.sunsigne.reversedrebecca.physic.debug.FastWorldMode;
 import com.sunsigne.reversedrebecca.system.Size;
+import com.sunsigne.reversedrebecca.system.SystemAnalyzer;
 import com.sunsigne.reversedrebecca.system.camera.CameraDependency;
 
 public class Handler extends GameList<Updatable> implements CameraDependency {
@@ -317,8 +318,8 @@ public class Handler extends GameList<Updatable> implements CameraDependency {
 		var list = new ListCloner().deepClone(this);
 		for (Updatable tempObject : list.getList()) {
 
-			// if (skipRenderingIfOutOfScreen(tempObject))
-			// continue;
+			if (SystemAnalyzer.isSystemUnderPerformant() && skipRenderingIfOutOfScreen(tempObject))
+				continue;
 
 			renderDependency(g, true);
 			tempObject.applyPhysics(g, 2);
@@ -328,8 +329,6 @@ public class Handler extends GameList<Updatable> implements CameraDependency {
 		}
 	}
 
-	// weirdly, it causes lag to use this
-	@SuppressWarnings("unused")
 	private boolean skipRenderingIfOutOfScreen(Updatable object) {
 		if (isCameraDependant() == false)
 			return false;
