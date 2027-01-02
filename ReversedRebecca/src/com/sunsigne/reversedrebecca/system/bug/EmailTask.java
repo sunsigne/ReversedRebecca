@@ -24,7 +24,7 @@ public class EmailTask {
 		Desktop desktop = Desktop.getDesktop();
 
 		String target = "mailto:" + email;
-		String subject = "subject=" + getValidUrl("Reversed Rebeca - Mail Automatique");
+		String subject = "subject=" + getValidUrl("Reversed Rebecca - Mail Automatique");
 
 		String mail = new FileTask().read(true, "mail.txt");
 		String dev_data = new FileTask().read(true, "save.csv");

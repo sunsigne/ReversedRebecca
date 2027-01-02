@@ -19,6 +19,7 @@ import com.sunsigne.reversedrebecca.characteristics.drunk.DrunkTask;
 import com.sunsigne.reversedrebecca.menu.TitleScreen;
 import com.sunsigne.reversedrebecca.object.piranha.living.player.Player;
 import com.sunsigne.reversedrebecca.piranha.request.IndexRequest;
+import com.sunsigne.reversedrebecca.system.SystemAnalyzer;
 import com.sunsigne.reversedrebecca.system.mainloop.Game;
 
 public class WebTask {
@@ -110,17 +111,17 @@ public class WebTask {
 		return result.toString();
 	}
 
-	public static void sendReport(String category, String description, String gameVersion) {
+	public static void sendReport(String type, String title, String description) {
+		String header = type + " - " + title;
+		String version = "**Version :** " + Infos.VERSION;
+		String system = "**Système :** " + System.getProperty("os.name") + " - "
+				+ (new SystemAnalyzer().getTotalRAM() / 1000) + " Go RAM";
+
+		String content = description + "\n" + "\n" + version + "\n" + system;
+		String json = "{" + "\"thread_name\":\"" + escapeJson(header) + "\"," + "\"content\":\"" + escapeJson(content)
+				+ "\"" + "}";
 
 		try {
-			String title = "Bug - " + category;
-
-			String content = "**Description :**\n" + description + "\n\n" + "**Catégorie :** " + category + "\n"
-					+ "**Version :** " + gameVersion + "\n" + "**Système :** " + System.getProperty("os.name");
-
-			String json = "{" + "\"thread_name\":\"" + escapeJson(title) + "\"," + "\"content\":\""
-					+ escapeJson(content) + "\"" + "}";
-
 			String WEBHOOK_URL = rebuildWebHookUrl();
 			HttpRequest request = HttpRequest.newBuilder().uri(URI.create(WEBHOOK_URL))
 					.header("Content-Type", "application/json")
@@ -130,27 +131,66 @@ public class WebTask {
 					HttpResponse.BodyHandlers.ofString());
 
 			if (response.statusCode() >= 200 && response.statusCode() < 300) {
-
-				System.out.println("Publication créée sur le Forum Discord !");
-
+				System.out.println("Rapport de bug envoyé");
 				System.out.println(response.body());
 
 			} else {
-
-				System.err.println("Erreur Discord : HTTP " + response.statusCode());
-
+				System.err.println("Erreur : HTTP " + response.statusCode());
 				System.err.println(response.body());
 			}
 
 		} catch (Exception e) {
-			System.err.println("Impossible de publier le signalement.");
+			System.err.println("Impossible de publier le Rapport de bug.");
 			e.printStackTrace();
 		}
 	}
 
 	private static String escapeJson(String value) {
-		return value.replace("\\", "\\\\").replace("\"", "\\\"").replace("\n", "\\n").replace("\r", "\\r").replace("\t",
-				"\\t");
+		StringBuilder result = new StringBuilder();
+
+		for (int i = 0; i < value.length(); i++) {
+			char c = value.charAt(i);
+
+			switch (c) {
+			case '"':
+				result.append("\\\"");
+				break;
+
+			case '\\':
+				result.append("\\\\");
+				break;
+
+			case '\b':
+				result.append("\\b");
+				break;
+
+			case '\f':
+				result.append("\\f");
+				break;
+
+			case '\n':
+				result.append("\\n");
+				break;
+
+			case '\r':
+				result.append("\\r");
+				break;
+
+			case '\t':
+				result.append("\\t");
+				break;
+
+			default:
+				if (c < 0x20) {
+					result.append(String.format("\\u%04x", (int) c));
+				} else {
+					result.append(c);
+				}
+				break;
+			}
+		}
+
+		return result.toString();
 	}
 
 }

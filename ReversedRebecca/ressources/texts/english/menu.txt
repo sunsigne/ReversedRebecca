@@ -119,6 +119,13 @@ VolumeMusic = music
 VolumeSound = sound
 VolumeVoice = voice
 
+///// BUG /////
+
+Bug = Bug
+Suggestion = Suggestion
+Translation = Translation
+SendButton = Send
+
 ///// BONUS /////
 
 PixelArtButton = pixel art

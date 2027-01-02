@@ -16,8 +16,16 @@
 	////////// EN COURS ////////////
 
 	à vérifier : 
-		- lien "signaler un bug" (attendre retour de Max)
-		- créer nouveau build SystemAnalyzer avec Gaëtan
+		- nouveau build SystemAnalyzer avec Gaëtan
+		
+	menu bug :
+		- créer un message de remerciemment
+		- créer une route de secorus dans le cas où le système ne marche pas :
+			- pas d'internet ?
+			- lien vers serveur discord ?
+		- créer l'envoie REEL de données
+		- envoyer un crashRepport ?
+		- faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux	
 	
 	patreon :
 		musique : erika, blast-X, madman
@@ -68,7 +76,6 @@
 
 	fins : trouver un moyen de tuyauter le joueur sur le moyen d'obtenir les différentes fins (succés ? pas convaincu que c'est une bonne idée d'utiliser ce système. Peut-être Dave ?)
 
-	10h - faire en sorte que les crash_report s'efface lorsqu'ils y en a trop et/ou qu'ils sont trop vieux	
 	réorganiser le dossier "$working"
 	
 	////////// EXPERIENCE UTILISATEUR /////////

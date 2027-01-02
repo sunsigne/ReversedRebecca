@@ -2,6 +2,7 @@ package com.sunsigne.reversedrebecca.menu;
 
 import com.sunsigne.reversedrebecca.characteristics.tools.ToolList;
 import com.sunsigne.reversedrebecca.menu.submenu.BonusScreen;
+import com.sunsigne.reversedrebecca.menu.submenu.BugReportScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.LanguageScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.achievement.AchievementsScreen;
 import com.sunsigne.reversedrebecca.menu.submenu.options.OptionsScreen;
@@ -120,7 +121,7 @@ public class TitleScreen extends MenuScreen {
 	}
 
 	private void createCrashButton() {
-		GenericListener onPress = () -> crashRequest();
+		GenericListener onPress = () -> new BugReportScreen();
 		ButtonObject button = new CrashButton(onPress, null);
 		LAYER.MENU.addObject(button);
 	}
@@ -191,18 +192,6 @@ public class TitleScreen extends MenuScreen {
 				new PlayerFinder().setUserAllowedToControlPlayer(true);
 		};
 		new GameTimer(time * Game.SEC, listener);
-	}
-
-	private void crashRequest() {
-		WebTask.sendReport("Gameplay", "Le personnage traverse les murs.", "1.0.0");
-		/*
-		 * String crash_link = WebTask.CRASH_LINK_ENG;
-		 * 
-		 * String lang = Language.getInstance().getLang(); if
-		 * (lang.equalsIgnoreCase("french")) crash_link = WebTask.CRASH_LINK_FR;
-		 * 
-		 * new WebTask().openHtml(crash_link);
-		 */
 	}
 
 	private void supportRequest() {
