@@ -125,6 +125,8 @@ Bug = Bug
 Suggestion = Suggestion
 Translation = Traduction
 SendButton = Envoyer
+Title = Titre
+Description = Description
 
 ///// BONUS /////
 

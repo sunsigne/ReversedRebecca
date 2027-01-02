@@ -29,7 +29,7 @@ import com.sunsigne.reversedrebecca.system.controllers.mouse.MousePos;
 public class EnterKeyButton extends TitleScreenText implements KeyboardEvent {
 
 	public EnterKeyButton(int x, int y, Key key, boolean actionKey, boolean ingame) {
-		super("...", x, y, 150, 80);
+		super("...", x, y, 150, 80, true);
 
 		this.key = key;
 		this.actionKey = actionKey;

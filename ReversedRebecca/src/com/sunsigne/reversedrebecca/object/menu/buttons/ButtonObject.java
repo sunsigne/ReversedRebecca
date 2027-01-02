@@ -17,7 +17,12 @@ import com.sunsigne.reversedrebecca.system.mainloop.TickFree;
 public abstract class ButtonObject extends GameObject implements TickFree, Facing, MouseUserEvent {
 
 	public ButtonObject(String text, int x, int y, int w, int h, GenericListener onPress, GenericListener onRelease) {
+		this(text, x, y, w, h, onPress, onRelease, false);
+	}
+	
+	public ButtonObject(String text, int x, int y, int w, int h, GenericListener onPress, GenericListener onRelease, boolean autoUpperCase) {
 		super(x, y, w, h);
+		this.autoUpperCase = autoUpperCase;
 		this.text = text;
 		
 		this.onPress = onPress;
@@ -60,6 +65,12 @@ public abstract class ButtonObject extends GameObject implements TickFree, Facin
 		return text;
 	}
 	
+	private boolean autoUpperCase;
+
+	public boolean isAutoUpperCase() {
+		return autoUpperCase;
+	}
+
 	////////// SOUND ////////////
 
 	public String getSound() {

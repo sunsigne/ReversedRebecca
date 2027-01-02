@@ -14,7 +14,7 @@ public class TitleScreenTextSelectable extends TitleScreenText {
 	}
 	
 	public TitleScreenTextSelectable(String text, int x, int y, int w, int h) {
-		super(text, x, y, w, h);
+		super(text, x, y, w, h, true);
 	}
 	
 	////////// SOUND ////////////

@@ -4,6 +4,7 @@ import com.sunsigne.reversedrebecca.menu.MenuScreen;
 import com.sunsigne.reversedrebecca.menu.TitleScreen;
 import com.sunsigne.reversedrebecca.object.characteristics.Facing.DIRECTION;
 import com.sunsigne.reversedrebecca.object.menu.buttons.ButtonObject;
+import com.sunsigne.reversedrebecca.object.menu.buttons.TextInputButton;
 import com.sunsigne.reversedrebecca.object.menu.buttons.TitleScreenButton;
 import com.sunsigne.reversedrebecca.object.menu.buttons.TitleScreenText;
 import com.sunsigne.reversedrebecca.pattern.listener.GenericListener;
@@ -21,6 +22,7 @@ public class BugReportScreen extends SubMenuScreen {
 
 		createLeftArrowButton(DIRECTION.LEFT);
 		createRightArrowButton(DIRECTION.RIGHT);
+		createTextInputButtons();
 		createSendButton();
 	}
 
@@ -43,8 +45,17 @@ public class BugReportScreen extends SubMenuScreen {
 	private TitleScreenText bug;
 
 	private void loadText() {
-		bug = new TitleScreenText(translate(bug_type.getName()), 325 + 416 - 269 + gap, 309);
+		bug = new TitleScreenText(translate(bug_type.getName()), 325 + 416 - 269 + gap, 308);
 		LAYER.MENU.addObject(bug);
+
+		TitleScreenText title = new TitleScreenText(translate("title") + " : ", 192 + gap, 406);
+		title.setFacing(DIRECTION.LEFT);
+		LAYER.MENU.addObject(title);
+
+		TitleScreenText description = new TitleScreenText(translate("description") + " : ", 192 + gap, 406 + 80);
+		description.setFacing(DIRECTION.LEFT);
+		description.setFontSize(24f);
+		LAYER.MENU.addObject(description);
 	}
 
 	////////// BUTTONS ////////////
@@ -67,9 +78,25 @@ public class BugReportScreen extends SubMenuScreen {
 		createArrowButton(">", direction, 450 + gap, -104 - 14, onPress);
 	}
 
+	private TextInputButton titleInput;
+	private TextInputButton descriptionInput;
+
+	private void createTextInputButtons() {
+		int offset = 333;
+		descriptionInput = new TextInputButton(525 + gap - offset, 406 + 80, 1000, 260, 5, 41, offset, 27);
+		descriptionInput.setFontSize(24f);
+		LAYER.MENU.addObject(descriptionInput);
+		
+		offset = 278;
+		titleInput = new TextInputButton(470 + gap - offset, 406, 1000, 80, 1, 20, offset, 20);
+		LAYER.MENU.addObject(titleInput);
+
+	}
+
 	private void createSendButton() {
 		GenericListener onPress = () -> sendReport();
-		ButtonObject button = new TitleScreenButton(translate("SendButton"), 325 + 416 - 269 + gap, 775, 415, 80, onPress, null) {
+		ButtonObject button = new TitleScreenButton(translate("SendButton"), 325 + 416 - 269 + gap, 775, 415, 80,
+				onPress, null) {
 
 			@Override
 			public String getSound() {
@@ -95,19 +122,7 @@ public class BugReportScreen extends SubMenuScreen {
 	}
 
 	private void sendReport() {
-
-	}
-
-	private void crashRequest() {
-		WebTask.sendReport("Bug", "Le personnage traverse les murs.", "En fait pas vraiment... Je suis en train de tester le lien entre le jeu et le serveur discord.");
-		/*
-		 * String crash_link = WebTask.CRASH_LINK_ENG;
-		 * 
-		 * String lang = Language.getInstance().getLang(); if
-		 * (lang.equalsIgnoreCase("french")) crash_link = WebTask.CRASH_LINK_FR;
-		 * 
-		 * new WebTask().openHtml(crash_link);
-		 */
+		new WebTask().sendReport(bug_type, titleInput.getInputText(), descriptionInput.getInputText());
 	}
 
 	////////// GAMEPAD ////////////

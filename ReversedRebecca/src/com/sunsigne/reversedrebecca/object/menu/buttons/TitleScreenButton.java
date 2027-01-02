@@ -18,7 +18,12 @@ public class TitleScreenButton extends ButtonObject {
 
 	public TitleScreenButton(String text, int x, int y, int w, int h, GenericListener onPress,
 			GenericListener onRelease) {
-		super(text.toUpperCase(), x, y, w, h, onPress, onRelease);
+		this(text.toUpperCase(), x, y, w, h, onPress, onRelease, true);
+	}
+
+	public TitleScreenButton(String text, int x, int y, int w, int h, GenericListener onPress,
+			GenericListener onRelease, boolean autoUpperCase) {
+		super(autoUpperCase ? text.toUpperCase() : text, x, y, w, h, onPress, onRelease, autoUpperCase);
 		rectsize = RECTSIZE.X_SMALL;
 	}
 
