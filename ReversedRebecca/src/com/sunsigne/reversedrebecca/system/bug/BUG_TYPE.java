@@ -2,10 +2,13 @@ package com.sunsigne.reversedrebecca.system.bug;
 
 public enum BUG_TYPE {
 
-	BUG("bug"), SUGGESTION("suggestion"), TRANSLATION("translation");
+	BUG("bug", "Bug", "1517094929937993728"), SUGGESTION("suggestion", "idée", "1517094954093248522"),
+	TRANSLATION("translation", "traduction", "1588878179928510605");
 
-	BUG_TYPE(String name) {
+	BUG_TYPE(String name, String reportName, String reportTag) {
 		this.name = name;
+		this.reportName = reportName;
+		this.reportTag = reportTag;
 	}
 
 	private String name;
@@ -38,4 +41,15 @@ public enum BUG_TYPE {
 		return BUG_TYPE.BUG;
 	}
 
+	private String reportName;
+
+	public String getReportName() {
+		return reportName;
+	}
+
+	public String reportTag;
+
+	public String getReportTag() {
+		return reportTag;
+	}
 }

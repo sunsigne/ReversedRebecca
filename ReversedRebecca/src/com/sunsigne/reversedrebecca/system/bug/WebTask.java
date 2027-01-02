@@ -19,6 +19,7 @@ import com.sunsigne.reversedrebecca.characteristics.drunk.DrunkTask;
 import com.sunsigne.reversedrebecca.menu.TitleScreen;
 import com.sunsigne.reversedrebecca.object.piranha.living.player.Player;
 import com.sunsigne.reversedrebecca.piranha.request.IndexRequest;
+import com.sunsigne.reversedrebecca.ressources.lang.Language;
 import com.sunsigne.reversedrebecca.system.SystemAnalyzer;
 import com.sunsigne.reversedrebecca.system.mainloop.Game;
 
@@ -70,9 +71,9 @@ public class WebTask {
 
 	////////// BUG REPPORT ////////////
 
-	private static final String EXPECTED_HASH = "5bcde4c5c9c7a680e938229e91811943501902a5f86cfabc140f2b71ceacec65";
+	private final String EXPECTED_HASH = "5bcde4c5c9c7a680e938229e91811943501902a5f86cfabc140f2b71ceacec65";
 
-	private static String rebuildWebHookUrl() throws Exception {
+	private String rebuildWebHookUrl() throws Exception {
 		String url = "https://discord.com/api/webhooks/1586937729462173848/";
 
 		String[] data = { IndexRequest.DATUM, BugFinder.DATUM, DrunkTask.DATUM, Player.DATUM, TitleScreen.DATUM,
@@ -99,7 +100,7 @@ public class WebTask {
 		return url;
 	}
 
-	private static String sha256(String input) throws Exception {
+	private String sha256(String input) throws Exception {
 		MessageDigest digest = MessageDigest.getInstance("SHA-256");
 
 		byte[] hash = digest.digest(input.getBytes(StandardCharsets.UTF_8));
@@ -111,15 +112,21 @@ public class WebTask {
 		return result.toString();
 	}
 
-	public static void sendReport(String type, String title, String description) {
-		String header = type + " - " + title;
+	private String frenchTag = "1588879047918878752";
+	private String notFrenchTag = "1588879079887601705";
+
+	public void sendReport(BUG_TYPE bug_type, String title, String description) {
+		String header = bug_type.getReportName() + " - " + title;
 		String version = "**Version :** " + Infos.VERSION;
 		String system = "**Système :** " + System.getProperty("os.name") + " - "
 				+ (new SystemAnalyzer().getTotalRAM() / 1000) + " Go RAM";
 
 		String content = description + "\n" + "\n" + version + "\n" + system;
+		String languageTag = Language.getInstance().getLang().equalsIgnoreCase("french") ? frenchTag : notFrenchTag;
+
 		String json = "{" + "\"thread_name\":\"" + escapeJson(header) + "\"," + "\"content\":\"" + escapeJson(content)
-				+ "\"" + "}";
+				+ "\"," + "\"applied_tags\":[" + "\"" + bug_type.getReportTag() + "\"," + "\"" + languageTag + "\""
+				+ "]" + "}";
 
 		try {
 			String WEBHOOK_URL = rebuildWebHookUrl();
@@ -145,7 +152,7 @@ public class WebTask {
 		}
 	}
 
-	private static String escapeJson(String value) {
+	private String escapeJson(String value) {
 		StringBuilder result = new StringBuilder();
 
 		for (int i = 0; i < value.length(); i++) {
